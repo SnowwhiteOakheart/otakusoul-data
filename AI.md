@@ -31,6 +31,7 @@ recommended_models.json         Startmodelle für den Einrichtungsassistenten, k
 recommended_models_mobile.json  Modell-Katalog der Android-App (OtakuSoul-Android), keine Modellgewichte
 inochi2d_registry.json          Inochi2D-Puppen zum Laden (nur Quelle + SHA-256, keine Modelldateien)
 motion_packs_registry.json      Bewegungspakete (VRMA) zum Laden, Dateien in avatars/motions/ (SHA-256)
+accessories_registry.json       Zubehör (GLB, Halo, Hut …) fürs Desktop-Pet, Dateien in avatars/accessories/ (SHA-256)
 avatars_registry.json           Hub-Kategorie „Avatare“: VRM- und Live2D-Modelle (Dateien + SHA-256 oder Link zur Quellseite)
 locales/de.json / ru.json        Spieltexte der App (Schlüssel = englischer Text)
 locales/ui_registry.json         Index der Oberflächensprachen (id, Name, version)
@@ -39,6 +40,7 @@ avatars/                        zusätzliche Avatar-Dateien
 avatars/vrm/lizenzen.txt         Herkunft und Bedingungen der VRM-Modelle
 avatars/live2d/                  Live2D-Modelle (Mao Pro, Shizuku) mit lizenzen.txt
 avatars/motions/                 Bewegungen (VRMA) der Bewegungspakete mit lizenzen.txt
+avatars/accessories/             Zubehör (GLB), erzeugt von tools/make_accessories.py, mit lizenzen.txt
 presets/<paket>/                 zusammengehörige Inhalte
   <figur>.json / <figur>.png     Profil und eingebettete PNG-Karte
   expressions/<figur>/          Emotionsbilder und Promptnachweise
