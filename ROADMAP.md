@@ -1,3 +1,76 @@
+# 🎭 Offene VRM-1.0-Avatar-Produktion (VRoid Studio + Blender)
+
+> **Stand (13.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
+> - Im App-Bundle (`OtakuSoul/assets/vrm/`): `Shiori Amane.vrm`, `Sota Minase.vrm`, `Lirwen.vrm`, `Faelion.vrm` (plus `Seed-san.vrm` als CC0-Testmodell).
+> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`).
+> - Nachladen fehlender Hub-VRMs sowie Update-Fallback für bereits bearbeitete Starter-Karten in `OtakuSoul` steht unter **`B8`** in `OtakuSoul/roadmap.md`.
+
+### Empfohlener Produktions-Workflow (Sammlungs-Batches à 3–5 Figuren)
+
+1. **Batch in VRoid Studio (1 Sammlung = 2–6 Figuren):** Basiskörper, Gesichter, Haare und Grund-Outfits aller Figuren eines Pakets am Stück bauen (erhält Stilkonstanz und spart Context-Wechsel; bei Geschwistern/Schuluniformen lässt sich die Basis direkt wiederverwenden) → `.vroid`-Dateien speichern.
+2. **Gebündelter Export durch den Nutzer:** Alle 2–6 `.vroid`-Dateien des Pakets in einer kurzen Export-Session hintereinander als **VRM 1.0** exportieren (kein ständiges Hin- und Herspringen pro Einzelfigur).
+3. **Batch in Blender 5.3 + Texturen:** UV-Custom-Texturen (Pillow/NumPy) und 3D-Accessoires je Figur generieren, mit 7-Ansichten-Render prüfen und mit **CC BY 4.0** (bzw. bei Fan-Modellen sauber getrenntem Fan-Hinweis) exportieren.
+4. **Gemeinsame Integration & Veröffentlichung:** VRMs in `avatars/vrm/` + `avatars_registry.json` (`lizenzen.txt`) einpflegen, alle zugehörigen Karten (`custom_vrm` in JSON **und** PNG-`chara`-Chunk) aktualisieren, `revision` in `soul_registry.json` erhöhen, `tools/validate_content.py` prüfen und geschlossen pushen.
+
+---
+
+### Stufe 1 – Eigene Originalfiguren (CC BY 4.0, rechtssicher, höchste Priorität)
+
+*29 gut mit VRoid Studio + Blender umsetzbare Figuren + 2 Sonderfälle (`Bo`, `Gromak`), die stärkere Blender-Skulptur erfordern:*
+
+- [ ] **Starter-Set `aobane-highschool` (2 — idealer erster Schnell-Batch):**
+  - [ ] `Aoi Mizuno` *(Schuluniform, passendes Alltags-Pendant zu Ren)*
+  - [ ] `Ren Takahashi` *(Schüler, Alltags-Outfit)*
+- [ ] **Gebündelte 5e-Starter `OtakuSoul/presets/crypt-of-shadows/` (4):**
+  - [ ] `Althea Sonnwind` *(Menschen-Klerikerin, Robe/Rüstung + Amulett/Streitkolben)*
+  - [ ] `Lyra Sternenhain` *(Hochelfen-Magierin, Zauberrobe + Stab/Buch)*
+  - [ ] `Finn Flinkfuß` *(Halbling-Schurke, Lederwams/Umhang + Dolche, kleinere Proportionen)*
+  - [ ] `Thorin Eisenbart` *(Zwergenkrieger — braucht stämmige Proportionen sowie Blender-Vollbart, Plattenpanzer & Axt)*
+- [ ] **Solo-Originalfigur `snowwhite-oakheart` (1):**
+  - [ ] `Snowwhite Oakheart` *(Cosplay-/Werkstatt- & MMO-Look nach Referenzkarte)*
+- [ ] **Alltags- & Fantasy-Originalpakete (12):**
+  - [ ] `cafe-zwischen-den-tagen` (3): `Jonas Berg`, `Mira Falk`, `Leo Winter`
+  - [ ] `begegnungen-am-fluss` (3): `Elias Hartmann`, `Noah Sommer`, `Sami Rahman`
+  - [ ] `fundbuero-unmoeglicher-dinge` (3): `Vera Lenz`, `Oskar Reed`, `Nia Quill`
+  - [ ] `gleis-null` (3): `Ada Kern`, `Ben Ortiz`, `Ruth Seidel`
+- [ ] **Sci-Fi-Paket `sternenbruch` (6):**
+  - [ ] `Mara Venn`, `Juno Serrat`, `Saeli`, `Kian Rook`, `Dr. Idris Vale`
+  - [ ] `IVO` *(Android/Synthetik — Basis-Body aus VRoid + Blender-Visor/Paneele)*
+- [ ] **Eigene Fan-Charaktere `world-of-warcraft` (3+2):**
+  - [ ] `Liora Sonnenfaden` (Blut-/Hochelfin), `Vaelis Morgenpfad` (Blutelf), `Mira Dämmerfrost` (Untote/Elfen-Look über blasse Hauttextur)
+  - [ ] *Zurückgestellt (nicht direkt VRoid-tauglich, eigenes Blender-Sculpt nötig):* `Bo Wolkenkrug` (Pandaren), `Gromak Aschenfaust` (Orc)
+- *(Optional im separaten 18+-Repo `otakusoul-data-nsfw`: `Aoi Shirahama`, `Ren Kisaragi` — strikt ohne VRoid-Hub-Verknüpfung, nur eigene Originalmodelle)*
+
+---
+
+### Stufe 2 – Optionale Fan-Charaktere (nur `otakusoul-data`, deutlich als inoffizielle Fan-Modelle markieren)
+
+*58 gut mit VRoid Studio + Blender umsetzbare Figuren + 7 Sonder-/Kinder-/Skelett-Modelle (`Beatrice`, `Anya Forger`, `Senshi`, `Shiro`, `Izuna Hatsuse`, `Ainz Ooal Gown`, plus Non-Human-Details):*
+
+- [ ] **Beliebte Einzel-Favoriten (6):**
+  - [ ] `Frieren` *(Elfenohren + Zöpfe + Magierrobe/Stab in Blender)*
+  - [ ] `Marin Kitagawa` *(Schuluniform, Ohrringe/Choker)*
+  - [ ] `Hayase Nagatoro` *(Schuluniform; existiert bereits als Inochi2D-Puppe)*
+  - [ ] `Megumin` *(Hexenhut + Umhang + Augenklappe + Stab in Blender)*
+  - [ ] `Kaguya Shinomiya` *(Schuluniform + rote Haarschleife)*
+  - [ ] `Lucy` *(Kaede/Nyu — Diclonius-Hörnchen in Blender)*
+- [ ] **`quintessential-quintuplets` (6 — sehr effizienter Batch dank gemeinsamer Schul-/Schwestern-Basis):**
+  - [ ] `Futaro Uesugi`, `Ichika Nakano`, `Nino Nakano`, `Miku Nakano` *(Kopfhörer)*, `Yotsuba Nakano` *(Haarband)*, `Itsuki Nakano` *(Haarsterne)*
+- [ ] **`lycoris-recoil` (4):** `Chisato Nishikigi`, `Takina Inoue`, `Kurumi`, `Mizuki Nakahara`
+- [ ] **`steins-gate` (4):** `Okabe Rintarou` *(Laborkittel)*, `Mayuri Shiina`, `Suzuha Amane`, `Itaru Hashida`
+- [ ] **`re-zero` (5+1):** `Emilia`, `Rem`, `Ram`, `Subaru Natsuki`, `Echidna` · *Sonderfall kleiner Körper:* `Beatrice`
+- [ ] **`sword-art-online` (4):** `Asuna Yuuki`, `Kirito (Kazuto Kirigaya)`, `Lisbeth (Rika Shinozaki)`, `Klein (Ryoutarou Tsuboi)`
+- [ ] **`final-fantasy-vii` (4):** `Tifa Lockhart`, `Aerith Gainsborough`, `Cloud Strife`, `Sephiroth` *(Buster-/Masamune-Requisiten in Blender)*
+- [ ] **`spy-x-family` (2+1):** `Yor Forger`, `Loid Forger` · *Sonderfall Kinderproportion:* `Anya Forger`
+- [ ] **`studio-39` (3):** `Hatsune Miku`, `Kagamine Rin`, `Megurine Luka`
+- [ ] **`sakura-succubus-3` (6):** `Cosmos`, `Ayu Ikue`, `Marina Wakatsuki`, `Hazel Williams`, `Hifumi Yamamoto`, `Yue`
+- [ ] **`neverness-to-everness` (8):** `Mint`, `Iroi`, `Lacrimosa`, `Nanally Colucci`, `Linko`, `Esper Zero (Female)`, `Esper Zero (Male)`, `Shinku`
+- [ ] **`dungeon-meshi` (3+1):** `Marcille Donato`, `Laios Touden`, `Chilchuck Tims` · *Zurückgestellt (Zwerg + Vollbart):* `Senshi`
+- [ ] **`no-game-no-life` (5+2):** `Sora`, `Stephanie Dola`, `Chlammy Zell`, `Fiel Nirvalen`, `Jibril` *(Flügel/Halo in Blender)* · *Kinderkörper:* `Shiro`, `Izuna Hatsuse`
+- [ ] **`overlord` (2+1):** `Albedo` *(Hörner & schwarze Flügel in Blender)*, `Shalltear Bloodfallen` · *Ungeeignet für VRoid:* `Ainz Ooal Gown` *(Skelett — reines Blender-Modell)*
+
+---
+
 ## Snowwhite Oakheart · 13.11.2026
 
 - Eigenständige Hub-Karte für die 29-jährige Cosplayerin und MMO-Spielerin. Drei Einstiege zwischen Werkstatt, Aion 2 und World of Warcraft: Forever, DE/EN/RU/JA, Stimmbeschreibung, Musik-Leitmotiv und 15 fotorealistische SFW-Emotionsporträts.
