@@ -127,6 +127,14 @@
       },
       "otakusoul_music": {
         "theme": "golden arcane harp shimmer"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "curious": 75,
+          "shy": 25
+        },
+        "favorite": "tea",
+        "disliked": "onigiri"
       }
     }
   }

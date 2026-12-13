@@ -123,6 +123,14 @@
       },
       "otakusoul_music": {
         "theme": "mischievous glockenspiel and kazoo, telepathic giggles"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 60,
+          "curious": 40
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }

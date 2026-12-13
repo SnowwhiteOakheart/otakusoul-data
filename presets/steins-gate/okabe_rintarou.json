@@ -129,6 +129,14 @@
           "sorrow",
           "mystery"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "curious": 50,
+          "playful": 50
+        },
+        "favorite": "onigiri",
+        "disliked": "tea"
       }
     }
   }

@@ -127,6 +127,15 @@
       },
       "otakusoul_music": {
         "theme": "soft piano melody like turning book pages"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 60,
+          "curious": 25,
+          "cuddly": 15
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }

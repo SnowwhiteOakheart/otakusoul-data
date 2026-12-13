@@ -121,6 +121,14 @@
           "sorrow",
           "combat"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 70,
+          "shy": 30
+        },
+        "favorite": "apple",
+        "disliked": "onigiri"
       }
     }
   }

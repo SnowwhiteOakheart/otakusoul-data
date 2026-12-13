@@ -117,6 +117,14 @@
       },
       "otakusoul_music": {
         "theme": "playful cat-like pizzicato and twinkling bells, genki"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 60,
+          "playful": 40
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }

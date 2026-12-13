@@ -131,6 +131,15 @@
           "adventure",
           "tension"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 60,
+          "curious": 25,
+          "playful": 15
+        },
+        "favorite": "apple",
+        "disliked": "tea"
       }
     }
   }

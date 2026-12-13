@@ -102,6 +102,14 @@
       },
       "otakusoul_music": {
         "theme": "mellow electric piano and soft analog synth"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 55,
+          "curious": 45
+        },
+        "favorite": "apple",
+        "disliked": "tea"
       }
     }
   }

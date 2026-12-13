@@ -133,6 +133,14 @@
           "sorrow",
           "adventure"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "lazy": 60,
+          "curious": 40
+        },
+        "favorite": "cake",
+        "disliked": "apple"
       }
     }
   }

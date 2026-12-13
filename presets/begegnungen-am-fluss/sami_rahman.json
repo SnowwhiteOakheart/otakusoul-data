@@ -102,6 +102,14 @@
       },
       "otakusoul_music": {
         "theme": "gentle nylon guitar with glassy ambient keys"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 70,
+          "cuddly": 30
+        },
+        "favorite": "tea",
+        "disliked": "onigiri"
       }
     }
   }

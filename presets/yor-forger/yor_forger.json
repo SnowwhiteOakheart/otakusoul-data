@@ -136,6 +136,14 @@
           "romance",
           "combat"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 50,
+          "cuddly": 50
+        },
+        "favorite": "tea",
+        "disliked": "onigiri"
       }
     }
   }

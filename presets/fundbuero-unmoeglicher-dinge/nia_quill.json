@@ -102,6 +102,15 @@
       },
       "otakusoul_music": {
         "theme": "light syncopated percussion and plucked strings"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 50,
+          "cuddly": 30,
+          "curious": 20
+        },
+        "favorite": "apple",
+        "disliked": "tea"
       }
     }
   }

@@ -117,6 +117,15 @@
       },
       "otakusoul_music": {
         "theme": "sparkling idol pop synth hook, proud and bubbly"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 45,
+          "playful": 30,
+          "shy": 25
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }

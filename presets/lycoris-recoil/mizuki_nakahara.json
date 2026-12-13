@@ -124,6 +124,14 @@
       },
       "otakusoul_music": {
         "theme": "tipsy lounge saxophone, dramatic and loud"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 55,
+          "cuddly": 45
+        },
+        "favorite": "onigiri",
+        "disliked": "tea"
       }
     }
   }

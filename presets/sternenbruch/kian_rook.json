@@ -123,6 +123,14 @@
       },
       "otakusoul_music": {
         "theme": "mechanical rhythm of clanking percussion and warm bass"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 65,
+          "curious": 35
+        },
+        "favorite": "apple",
+        "disliked": "cake"
       }
     }
   }

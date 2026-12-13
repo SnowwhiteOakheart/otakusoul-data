@@ -103,6 +103,15 @@
           "romance",
           "sorrow"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 55,
+          "curious": 25,
+          "shy": 20
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     },
     "alternate_greetings": [

@@ -132,6 +132,15 @@
           "adventure",
           "sorrow"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 50,
+          "cuddly": 30,
+          "curious": 20
+        },
+        "favorite": "onigiri",
+        "disliked": "tea"
       }
     }
   }

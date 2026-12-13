@@ -119,6 +119,15 @@
         "aroused": "expressions/snowwhite_oakheart/aroused.webp",
         "ecstasy": "expressions/snowwhite_oakheart/ecstasy.webp",
         "afterglow": "expressions/snowwhite_oakheart/afterglow.webp"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 50,
+          "playful": 30,
+          "shy": 20
+        },
+        "favorite": "apple",
+        "disliked": "onigiri"
       }
     }
   }

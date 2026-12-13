@@ -102,6 +102,14 @@
       },
       "otakusoul_music": {
         "theme": "muted trumpet and plucked double bass"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "curious": 65,
+          "shy": 35
+        },
+        "favorite": "tea",
+        "disliked": "cake"
       }
     }
   }

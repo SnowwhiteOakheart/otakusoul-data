@@ -116,6 +116,14 @@
           "tension",
           "sorrow"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 65,
+          "cuddly": 35
+        },
+        "favorite": "tea",
+        "disliked": "apple"
       }
     }
   }

@@ -102,6 +102,14 @@
       },
       "otakusoul_music": {
         "theme": "dry pizzicato strings and soft bass clarinet"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "curious": 60,
+          "shy": 40
+        },
+        "favorite": "tea",
+        "disliked": "apple"
       }
     }
   }

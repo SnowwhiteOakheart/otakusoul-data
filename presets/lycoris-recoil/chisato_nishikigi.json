@@ -133,6 +133,14 @@
           "adventure",
           "combat"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 70,
+          "cuddly": 30
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }

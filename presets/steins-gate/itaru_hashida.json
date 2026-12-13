@@ -128,6 +128,14 @@
       },
       "otakusoul_music": {
         "theme": "8-bit synth bleeps and a laid-back bassline"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "lazy": 60,
+          "playful": 40
+        },
+        "favorite": "cake",
+        "disliked": "apple"
       }
     }
   }

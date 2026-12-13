@@ -129,6 +129,15 @@
           "tension",
           "calm"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 45,
+          "curious": 40,
+          "cuddly": 15
+        },
+        "favorite": "onigiri",
+        "disliked": "cake"
       }
     }
   }

@@ -102,6 +102,14 @@
       },
       "otakusoul_music": {
         "theme": "warm cello and acoustic guitar"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "lazy": 60,
+          "cuddly": 40
+        },
+        "favorite": "tea",
+        "disliked": "cake"
       }
     }
   }

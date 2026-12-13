@@ -117,6 +117,15 @@
       },
       "otakusoul_music": {
         "theme": "graceful koto melody, calm and refined"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 55,
+          "lazy": 35,
+          "playful": 10
+        },
+        "favorite": "tea",
+        "disliked": "apple"
       }
     }
   }

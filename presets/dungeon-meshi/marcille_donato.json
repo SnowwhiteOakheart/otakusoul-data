@@ -128,6 +128,15 @@
       },
       "otakusoul_music": {
         "theme": "bright elven harp with a fussy flute flourish"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 40,
+          "playful": 35,
+          "curious": 25
+        },
+        "favorite": "cake",
+        "disliked": "onigiri"
       }
     }
   }

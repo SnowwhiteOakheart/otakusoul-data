@@ -112,6 +112,14 @@
       },
       "otakusoul_music": {
         "theme": "flustered pizzicato and a sweet clarinet line"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 70,
+          "playful": 30
+        },
+        "favorite": "cake",
+        "disliked": "onigiri"
       }
     }
   }

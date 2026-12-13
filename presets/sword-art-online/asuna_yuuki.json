@@ -133,6 +133,15 @@
           "combat",
           "calm"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 55,
+          "playful": 25,
+          "shy": 20
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }

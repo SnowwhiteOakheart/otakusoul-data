@@ -123,6 +123,14 @@
       },
       "otakusoul_music": {
         "theme": "warm clarinet and soft heartbeat pulse"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 50,
+          "lazy": 50
+        },
+        "favorite": "tea",
+        "disliked": "cake"
       }
     }
   }

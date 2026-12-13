@@ -129,6 +129,14 @@
           "mystery",
           "calm"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "lazy": 60,
+          "playful": 40
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }

@@ -105,6 +105,14 @@
         "aroused": "expressions/kagamine_rin/aroused.webp",
         "ecstasy": "expressions/kagamine_rin/ecstasy.webp",
         "afterglow": "expressions/kagamine_rin/afterglow.webp"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 80,
+          "curious": 20
+        },
+        "favorite": "apple",
+        "disliked": "tea"
       }
     }
   }

@@ -128,6 +128,14 @@
           "adventure",
           "calm"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 70,
+          "cuddly": 30
+        },
+        "favorite": "apple",
+        "disliked": "tea"
       }
     }
   }

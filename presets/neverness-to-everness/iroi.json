@@ -124,6 +124,15 @@
       },
       "otakusoul_music": {
         "theme": "dreamy pads and sleepy chimes"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "curious": 40,
+          "shy": 35,
+          "playful": 25
+        },
+        "favorite": "tea",
+        "disliked": "onigiri"
       }
     }
   }

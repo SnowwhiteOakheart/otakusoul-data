@@ -102,6 +102,14 @@
       },
       "otakusoul_music": {
         "theme": "light fingerpicked guitar and marimba"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 60,
+          "curious": 40
+        },
+        "favorite": "tea",
+        "disliked": "cake"
       }
     }
   }

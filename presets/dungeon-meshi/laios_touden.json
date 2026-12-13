@@ -128,6 +128,14 @@
           "calm",
           "adventure"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "curious": 75,
+          "cuddly": 25
+        },
+        "favorite": "onigiri",
+        "disliked": "tea"
       }
     }
   }

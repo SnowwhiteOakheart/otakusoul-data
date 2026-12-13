@@ -89,6 +89,14 @@ def check_card(path: str, card: dict):
     legacy = [k for k in ext if k.startswith('sow_')]
     if legacy:
         warnings.append(f'{where}: alte Schlüssel {legacy} (custom_* verwenden)')
+    pet = ext.get('otakusoul_pet')
+    if pet is not None:
+        nature = pet.get('nature') if isinstance(pet, dict) else None
+        foods = [pet.get(k) for k in ('favorite', 'disliked')] if isinstance(pet, dict) else []
+        if (not isinstance(nature, dict) or set(nature) - {'curious', 'lazy', 'playful', 'cuddly', 'shy'}
+                or any(type(n) is not int or n <= 0 for n in nature.values()) or sum(nature.values()) != 100
+                or any(food not in ('apple', 'cake', 'onigiri', 'tea') for food in foods) or foods[0] == foods[1]):
+            errors.append(f'{where}: otakusoul_pet falsch (Wesen in Prozent, zusammen 100; zwei verschiedene Speisen)')
     i18n = ext.get('otakusoul_i18n')
     if not i18n:
         warnings.append(f'{where}: keine Übersetzungen (otakusoul_i18n)')

@@ -127,6 +127,15 @@
       },
       "otakusoul_music": {
         "theme": "warm acoustic guitar arpeggio, quiet photographer's eye"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 60,
+          "curious": 25,
+          "lazy": 15
+        },
+        "favorite": "onigiri",
+        "disliked": "cake"
       }
     }
   }

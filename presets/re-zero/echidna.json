@@ -120,6 +120,14 @@
           "mystery",
           "tension"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "curious": 70,
+          "playful": 30
+        },
+        "favorite": "tea",
+        "disliked": "apple"
       }
     }
   }

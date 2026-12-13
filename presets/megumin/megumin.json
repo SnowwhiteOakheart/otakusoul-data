@@ -132,6 +132,14 @@
           "adventure",
           "combat"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 75,
+          "cuddly": 25
+        },
+        "favorite": "apple",
+        "disliked": "tea"
       }
     }
   }

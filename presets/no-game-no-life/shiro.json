@@ -112,6 +112,15 @@
       },
       "otakusoul_music": {
         "theme": "quiet music box melody, precise and fragile"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 45,
+          "cuddly": 35,
+          "lazy": 20
+        },
+        "favorite": "onigiri",
+        "disliked": "cake"
       }
     }
   }

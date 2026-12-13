@@ -116,6 +116,14 @@
       },
       "otakusoul_music": {
         "theme": "crisp, aloof flute line"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 55,
+          "lazy": 45
+        },
+        "favorite": "tea",
+        "disliked": "cake"
       }
     }
   }

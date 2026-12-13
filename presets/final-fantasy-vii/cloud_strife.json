@@ -116,6 +116,14 @@
           "sorrow",
           "tension"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 75,
+          "cuddly": 25
+        },
+        "favorite": "onigiri",
+        "disliked": "cake"
       }
     }
   }

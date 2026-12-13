@@ -120,6 +120,15 @@
       },
       "otakusoul_music": {
         "theme": "easygoing jazz piano, big-sister warmth"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "lazy": 40,
+          "playful": 35,
+          "cuddly": 25
+        },
+        "favorite": "tea",
+        "disliked": "onigiri"
       }
     }
   }

@@ -109,6 +109,15 @@
       },
       "otakusoul_music": {
         "theme": "bright virtual idol instrumental, glassy synth lead, syncopated electronic drums, soft electric piano, late-night rehearsal warmth"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 50,
+          "curious": 35,
+          "cuddly": 15
+        },
+        "favorite": "apple",
+        "disliked": "tea"
       }
     }
   }

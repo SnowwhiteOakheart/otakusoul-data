@@ -102,6 +102,15 @@
       },
       "otakusoul_music": {
         "theme": "soft irregular percussion and muted electric strings"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 45,
+          "shy": 35,
+          "curious": 20
+        },
+        "favorite": "onigiri",
+        "disliked": "tea"
       }
     }
   }

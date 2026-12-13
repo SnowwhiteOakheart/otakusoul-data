@@ -128,6 +128,14 @@
       },
       "otakusoul_music": {
         "theme": "nimble plucked lute, wary and dry-humored"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 65,
+          "lazy": 35
+        },
+        "favorite": "apple",
+        "disliked": "cake"
       }
     }
   }

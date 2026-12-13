@@ -64,6 +64,7 @@ Die vier neueren Kampagnenpakete haben Hintergründe und Charakterkarten im Pake
 - Platzhalter wie `{{char}}`, `{{user}}` und `{{original}}` unverändert erhalten. IDs, URLs, Dateipfade und technische Emotionsschlüssel nicht übersetzen.
 - Erweiterungen über vorhandene `custom_*`-Schlüssel pflegen; keine neuen `sow_*`-Schlüssel erzeugen.
 - Stimme: `data.extensions.otakusoul_voice.description` – eine englische Stimmbeschreibung (Geschlecht, Alter, Klangfarbe, Tempo, Sprechweise) für Qwen3-TTS VoiceDesign und OpenAI-Sprachausgabe; nicht übersetzen. Jede Karte trägt eine; neue Figuren bekommen sie gleich mit. Gesetzt mit `tools/set_card_voices.py` (hält JSON, Preset- und Gateway-PNG synchron).
+- Desktop-Pet: `extensions.otakusoul_pet` – wer die Figur am Desktop ist: `nature` in ganzen Prozenten (`curious` neugierig, `lazy` gemütlich, `playful` verspielt, `cuddly` anhänglich, `shy` schüchtern; zusammen 100, meist zwei davon), `favorite` und `disliked` aus `apple`, `cake`, `onigiri`, `tea`. Nach der Persönlichkeit vergeben, nicht übersetzen; neue Figuren bekommen es gleich mit (ohne Eintrag liest die App das Wesen aus dem Text). Setzen mit `tools/set_card_pets.py` (`--check` prüft nur, `--bump` erhöht die Registry-Revisionen, `--root` für den 18+-Hub).
 - Musik: `extensions.otakusoul_music` (Englisch, nicht übersetzen; Schema in `docs/stage_music.md` der App). Szenen tragen `set` (eine Sammlung = ein Set, die Sammlungs-ID), `style` und `moods.<stimmung>` mit ACE-Step-`caption` (optional `lyrics` + `vocal_language` für leisen Gesang, `bpm`, `duration`, `count`); Lorebooks die Klangwelt `style`, Karten ein Leitmotiv `theme` (optional `moods`). Alle Szenen einer Sammlung haben denselben Abschnitt. Gepflegt in `tools/music_settings.json`, geschrieben mit `tools/set_music.py` (Szenen nach Titel, Lorebooks nach Name, Karten nach `data.name`: JSON, Preset- und Gateway-PNG; erhöht `revision`/`updated` der geänderten Registry-Einträge selbst). Neue Szenen, Lorebooks und Figuren dort eintragen; Captions beschreiben nur Musik, auch bei 18+-Inhalten nicht explizit. Fertige Titel liegen unter `music/<set>/<stimmung>/` und werden in `tracks` der Szenen eingetragen (Pfad + SHA-256).
 - PNG-Karten tragen dasselbe vollständige JSON als Base64-kodiertes UTF-8-JSON im PNG-`tEXt`-Eintrag `chara`. Nach Textänderungen immer JSON und eingebettete PNG-Definition synchronisieren.
 - Preset-PNG muss mit der zugehörigen JSON-Karte übereinstimmen. Gateway-PNG muss alle Profiltexte und Übersetzungen erhalten; nur benötigte Bildpfade auf öffentliche Repository-URLs umstellen.
@@ -265,6 +266,7 @@ python3 tools/validate_content.py
 python3 tools/validate_aobane.py
 python3 tools/package_campaign_expressions.py dungeon-meshi laios_touden
 python3 tools/set_card_voices.py stimmen.json --check
+python3 tools/set_card_pets.py wesen.json --check
 python3 tools/set_music.py tools/music_settings.json --check
 ```
 

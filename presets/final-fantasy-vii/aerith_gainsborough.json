@@ -116,6 +116,15 @@
           "romance",
           "sorrow"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "cuddly": 50,
+          "playful": 30,
+          "curious": 20
+        },
+        "favorite": "cake",
+        "disliked": "onigiri"
       }
     }
   }

@@ -132,6 +132,15 @@
           "calm",
           "tavern"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "lazy": 45,
+          "cuddly": 35,
+          "curious": 20
+        },
+        "favorite": "onigiri",
+        "disliked": "cake"
       }
     }
   }

@@ -102,6 +102,15 @@
       },
       "otakusoul_music": {
         "theme": "soft clarinet with intimate piano"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "curious": 50,
+          "shy": 30,
+          "playful": 20
+        },
+        "favorite": "tea",
+        "disliked": "cake"
       }
     }
   }

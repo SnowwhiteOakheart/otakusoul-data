@@ -124,6 +124,15 @@
       },
       "otakusoul_music": {
         "theme": "earnest piano with a stubborn bass note"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "shy": 50,
+          "curious": 30,
+          "cuddly": 20
+        },
+        "favorite": "onigiri",
+        "disliked": "apple"
       }
     }
   }

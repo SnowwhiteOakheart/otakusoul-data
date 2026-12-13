@@ -131,6 +131,14 @@
           "calm",
           "romance"
         ]
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 75,
+          "cuddly": 25
+        },
+        "favorite": "cake",
+        "disliked": "tea"
       }
     }
   }

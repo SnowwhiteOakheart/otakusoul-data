@@ -105,6 +105,14 @@
         "aroused": "expressions/megurine_luka/aroused.webp",
         "ecstasy": "expressions/megurine_luka/ecstasy.webp",
         "afterglow": "expressions/megurine_luka/afterglow.webp"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "lazy": 50,
+          "cuddly": 50
+        },
+        "favorite": "tea",
+        "disliked": "onigiri"
       }
     }
   }

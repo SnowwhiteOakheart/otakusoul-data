@@ -112,6 +112,15 @@
       },
       "otakusoul_music": {
         "theme": "airy elven flute, playful and sly"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 45,
+          "cuddly": 30,
+          "lazy": 25
+        },
+        "favorite": "tea",
+        "disliked": "onigiri"
       }
     }
   }

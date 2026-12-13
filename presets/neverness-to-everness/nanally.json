@@ -124,6 +124,14 @@
       },
       "otakusoul_music": {
         "theme": "jazzy mafia swing with a kitten bounce"
+      },
+      "otakusoul_pet": {
+        "nature": {
+          "playful": 65,
+          "cuddly": 35
+        },
+        "favorite": "cake",
+        "disliked": "apple"
       }
     }
   }
