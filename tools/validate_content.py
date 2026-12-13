@@ -91,12 +91,16 @@ def check_card(path: str, card: dict):
         warnings.append(f'{where}: alte Schlüssel {legacy} (custom_* verwenden)')
     pet = ext.get('otakusoul_pet')
     if pet is not None:
-        nature = pet.get('nature') if isinstance(pet, dict) else None
-        foods = [pet.get(k) for k in ('favorite', 'disliked')] if isinstance(pet, dict) else []
-        if (not isinstance(nature, dict) or set(nature) - {'curious', 'lazy', 'playful', 'cuddly', 'shy'}
-                or any(type(n) is not int or n <= 0 for n in nature.values()) or sum(nature.values()) != 100
-                or any(food not in ('apple', 'cake', 'onigiri', 'tea') for food in foods) or foods[0] == foods[1]):
-            errors.append(f'{where}: otakusoul_pet falsch (Wesen in Prozent, zusammen 100; zwei verschiedene Speisen)')
+        # Each part is optional: the app's editor saves only what was chosen.
+        nature = pet.get('nature') if isinstance(pet, dict) else {}
+        foods = [pet[k] for k in ('favorite', 'disliked') if k in pet] if isinstance(pet, dict) else []
+        natures = {'curious', 'lazy', 'playful', 'cuddly', 'shy'}
+        if nature is not None and (not isinstance(nature, dict) or not nature or set(nature) - natures
+                                   or any(type(n) is not int or n <= 0 for n in nature.values())
+                                   or sum(nature.values()) != 100):
+            errors.append(f'{where}: otakusoul_pet.nature falsch (ganze Prozente aus {sorted(natures)}, zusammen 100)')
+        if any(food not in ('apple', 'cake', 'onigiri', 'tea') for food in foods) or len(set(foods)) != len(foods):
+            errors.append(f'{where}: otakusoul_pet: favorite/disliked falsch (zwei verschiedene aus apple, cake, onigiri, tea)')
     i18n = ext.get('otakusoul_i18n')
     if not i18n:
         warnings.append(f'{where}: keine Übersetzungen (otakusoul_i18n)')
