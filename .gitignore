@@ -21,3 +21,5 @@ venv/
 # Avatare (VRM-Modelle nicht im Git-Repository versionieren, Quellen in avatars/vrm/lizenzen.txt)
 avatars/vrm/*.vrm
 !avatars/vrm/Hinata Sakurai.vrm
+!avatars/vrm/Aoi Mizuno.vrm
+!avatars/vrm/Ren Takahashi.vrm

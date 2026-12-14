@@ -1,8 +1,8 @@
 # 🎭 Offene VRM-1.0-Avatar-Produktion (VRoid Studio + Blender)
 
-> **Stand (13.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
+> **Stand (14.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
 > - Im App-Bundle (`OtakuSoul/assets/vrm/`): `Shiori Amane.vrm`, `Sota Minase.vrm`, `Lirwen.vrm`, `Faelion.vrm` (plus `Seed-san.vrm` als CC0-Testmodell).
-> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`).
+> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`).
 > - Nachladen fehlender Hub-VRMs sowie Update-Fallback für bereits bearbeitete Starter-Karten in `OtakuSoul` steht unter **`B8`** in `OtakuSoul/roadmap.md`.
 
 ### Empfohlener Produktions-Workflow (Sammlungs-Batches à 3–5 Figuren)
@@ -18,9 +18,9 @@
 
 *29 gut mit VRoid Studio + Blender umsetzbare Figuren + 2 Sonderfälle (`Bo`, `Gromak`), die stärkere Blender-Skulptur erfordern:*
 
-- [ ] **Starter-Set `aobane-highschool` (2 — idealer erster Schnell-Batch):**
-  - [ ] `Aoi Mizuno` *(Schuluniform, passendes Alltags-Pendant zu Ren)*
-  - [ ] `Ren Takahashi` *(Schüler, Alltags-Outfit)*
+- [x] **Starter-Set `aobane-highschool` (2 — idealer erster Schnell-Batch):**
+  - [x] `Aoi Mizuno` *(Schuluniform, passendes Alltags-Pendant zu Ren)*
+  - [x] `Ren Takahashi` *(Schüler, Alltags-Outfit)*
 - [ ] **Gebündelte 5e-Starter `OtakuSoul/presets/crypt-of-shadows/` (4):**
   - [ ] `Althea Sonnwind` *(Menschen-Klerikerin, Robe/Rüstung + Amulett/Streitkolben)*
   - [ ] `Lyra Sternenhain` *(Hochelfen-Magierin, Zauberrobe + Stab/Buch)*

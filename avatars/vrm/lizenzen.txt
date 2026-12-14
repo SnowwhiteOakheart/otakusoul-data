@@ -14,6 +14,18 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
    - Herkunft / Source: Erstellt mit VRoid Studio unter Verwendung offizieller Standard-Presets von pixiv Inc. (https://vroid.com/en/studio/guidelines).
    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModification`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
+2. **Aoi Mizuno.vrm** (VRM 1.0)
+   - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Haarspange, eingesteckte Hemdkante).
+   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+3. **Ren Takahashi.vrm** (VRM 1.0)
+   - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Kamera-Reverspin).
+   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
 ---
 
 ## Community-Modelle (VRoid Hub)

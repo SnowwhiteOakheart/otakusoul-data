@@ -52,6 +52,56 @@
       }
     },
     {
+      "id": "vrm-aoi-mizuno",
+      "kind": "vrm",
+      "name": "Aoi Mizuno",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Aoi Mizuno.vrm",
+      "files": [
+        {
+          "path": "Aoi Mizuno.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Aoi%20Mizuno.vrm",
+          "sha256": "846600c07a66367f630acd38d725ccba4d4539dd8cd87aecdf6faba2c602a248",
+          "size_bytes": 14719836
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Aoi Mizuno in der Aobane-Schuluniform mit hellblauer Haarspange (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Aoi Mizuno in Aobane High School uniform with pale-blue hairpin (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Аой Мидзуно в школьной форме Аобанэ со светло-голубой заколкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "水野葵のオリジナル VRM 1.0 モデル（青羽高校制服・水色のヘアピン付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-ren-takahashi",
+      "kind": "vrm",
+      "name": "Ren Takahashi",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Ren Takahashi.vrm",
+      "files": [
+        {
+          "path": "Ren Takahashi.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Ren%20Takahashi.vrm",
+          "sha256": "ad6cfca9746b893afbf19bb17fbe8c3f51e09075b5747fef1bab40a2bbb08be4",
+          "size_bytes": 13685720
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Ren Takahashi in der Aobane-Schuluniform mit silbernem Kamera-Reverspin (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Ren Takahashi in Aobane High School uniform with silver camera lapel pin (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Рэна Такахаси в школьной форме Аобанэ с серебряным значком-камерой на лацкане (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "高橋蓮のオリジナル VRM 1.0 モデル（青羽高校制服・銀のカメラ型ラペルピン付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "live2d-mao_pro",
       "kind": "live2d",
       "name": "Niziiro Mao (PRO)",
