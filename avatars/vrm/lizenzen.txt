@@ -50,6 +50,30 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (geflochtener Kupferbart, Nasalhelm, Schulterplatten, Ledergürtel und doppelschneidige Rückenaxt).
    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
+8. **Snowwhite Oakheart.vrm** (VRM 1.0)
+   - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (türkis-goldene Korsett-Rüstung, Sommersprossen und Gesichtsbemalung, Federflügel, Schulterfedern und Kristallschmuck).
+   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+9. **Mira Falk.vrm** (VRM 1.0)
+   - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (weinroter Rippen-Cardigan, Sommersprossen, runde Messingbrille, Medaillon und Ohrhänger).
+   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+10. **Jonas Berg.vrm** (VRM 1.0)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (olivgrünes Hemd, Bartschatten, graue Schläfen und zimtbraune Barista-Schürze mit Messingschnallen).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+11. **Leo Winter.vrm** (VRM 1.0)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (3D-Lockenkrone, gelber Bleistift am linken Ohr, Leberfleck, Bartschatten, senfgelbes Überhemd und marineblaues Shirt).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
 ---
 
 ## Community-Modelle (VRoid Hub)

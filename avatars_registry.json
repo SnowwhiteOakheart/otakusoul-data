@@ -202,6 +202,106 @@
       }
     },
     {
+      "id": "vrm-snowwhite-oakheart",
+      "kind": "vrm",
+      "name": "Snowwhite Oakheart",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Snowwhite Oakheart.vrm",
+      "files": [
+        {
+          "path": "Snowwhite Oakheart.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Snowwhite%20Oakheart.vrm",
+          "sha256": "36b0a2760c5554c208a78a9bea21ac9a152c061393a5a0a67b97c09c6d215ed8",
+          "size_bytes": 17877924
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Snowwhite Oakheart im Himmelswächterin-Cosplay: pink-violette Wellenperücke, Sommersprossen und arkane Gesichtsbemalung, türkis-goldene Korsett-Rüstung, indigoblau-magentafarbene Federflügel, Schulterfedern und Kristallschmuck (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Snowwhite Oakheart in Sky Guardian cosplay: pink-violet wavy hair, freckles and arcane face markings, turquoise-and-gold armored corset, indigo-to-magenta feathered wings, shoulder plumes and crystal jewelry (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Snowwhite Oakheart в косплее Небесной Стражницы: розово-сиреневые волнистые волосы, веснушки и светящиеся узоры на лице, бирюзово-золотой корсет, перьевые крылья и кристаллы (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "スノーホワイト・オークハート（天空の守護者コスプレ）のオリジナル VRM 1.0 モデル（ピンク紫のウェーブヘア・そばかすと魔導フェイスペイント・青緑と金の鎧コルセット・羽翼・結晶装飾付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-mira-falk",
+      "kind": "vrm",
+      "name": "Mira Falk",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Mira Falk.vrm",
+      "files": [
+        {
+          "path": "Mira Falk.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Mira%20Falk.vrm",
+          "sha256": "1f1623a7b1fd4c85a450e0a91a2b984a2b21905626b0431487cbfc5c84a79e5a",
+          "size_bytes": 14632816
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Mira Falk (Buchhändlerin in Lindenhafen) mit dunkelrotem Bob, Sommersprossen, runder Messingbrille, weinroter Strickjacke über cremefarbener Bluse und Messing-Medaillon (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Mira Falk (Lindenhafen bookseller) with dark-red bob, freckles, round brass glasses, burgundy knit cardigan over cream blouse and brass locket (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Миры Фальк (владелицы книжного магазина) с тёмно-рыжим каре, веснушками, круглыми латунными очками, бордовым кардиганом и медальоном (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ミラ・ファルク（書店の店主）のオリジナル VRM 1.0 モデル（暗赤色のボブ・そばかす・丸い真鍮眼鏡・えんじ色のカーディガンとロケットペンダント付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-jonas-berg",
+      "kind": "vrm",
+      "name": "Jonas Berg",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Jonas Berg.vrm",
+      "files": [
+        {
+          "path": "Jonas Berg.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Jonas%20Berg.vrm",
+          "sha256": "d6be4424ce4d146559c03baa04e8abaaaee0380e42558ae73adb29d6a7bf2bd3",
+          "size_bytes": 13536272
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Jonas Berg (Café-Inhaber) mit kastanienbraunem Haar und grauen Schläfen, Dreitagebart, olivgrünem Hemd und zimtbrauner Barista-Schürze mit Messingschnallen und Taschen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Jonas Berg (café owner) with chestnut hair and silver temples, stubble, olive-green shirt and cinnamon barista apron with brass buckles and pockets (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Йонаса Берга (владельца кафе) с каштановыми волосами с проседью, щетиной, оливковой рубашкой и коричневым фартуком бариста (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ヨナス・ベルク（カフェ店主）のオリジナル VRM 1.0 モデル（こめかみに白髪混じりの栗色ヘア・無精髭・オリーブ色シャツ・真鍮バックル付きシナモン色のエプロン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-leo-winter",
+      "kind": "vrm",
+      "name": "Leo Winter",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Leo Winter.vrm",
+      "files": [
+        {
+          "path": "Leo Winter.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Leo%20Winter.vrm",
+          "sha256": "ee404a14f71421917636a1b04c361b54c87dd6311bca89d2be02b92ad177eb4a",
+          "size_bytes": 13214744
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Leo Winter (Illustrator) mit kurzen schwarzen 3D-Locken, gelbem Bleistift am linken Ohr, leichtem Bartschatten & Leberfleck sowie senfgelbem Überhemd über dunkelblauem Shirt (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Leo Winter (illustrator) with short black 3D curls, yellow pencil tucked over his left ear, light stubble & beauty mark and mustard overshirt over navy tee (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Лео Винтера (иллюстратора) с короткими чёрными кудрями, жёлтым карандашом за ухом, родинкой, горчичной верхней рубашкой и тёмно-синей футболкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "レオ・ヴィンター（イラストレーター）のオリジナル VRM 1.0 モデル（黒のショートカール・左耳の黄色い鉛筆・ほくろ・からし色オーバーシャツと紺Tシャツ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "live2d-mao_pro",
       "kind": "live2d",
       "name": "Niziiro Mao (PRO)",

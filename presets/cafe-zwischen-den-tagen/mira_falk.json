@@ -111,7 +111,8 @@
         },
         "favorite": "tea",
         "disliked": "cake"
-      }
+      },
+      "custom_vrm": "vrm/Mira Falk.vrm"
     }
   }
 }
