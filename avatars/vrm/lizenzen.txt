@@ -26,6 +26,30 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Kamera-Reverspin).
    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
+4. **Althea Sonnwind.vrm** (VRM 1.0)
+   - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (weißer Sonnen-Wappenrock, Schultermantel und goldenes Sonnenamulett).
+   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+5. **Lyra Sternenhain.vrm** (VRM 1.0)
+   - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Sternenrobe, Elfenohren, Saphir-Ohrhänger und Sternbrosche).
+   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+6. **Finn Flinkfuß.vrm** (VRM 1.0)
+   - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Schnürlederweste, Ausrüstungsgürtel, Diebeswerkzeug-Tasche und Zwillingsdolche).
+   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+7. **Thorin Eisenbart.vrm** (VRM 1.0)
+   - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (geflochtener Kupferbart, Nasalhelm, Schulterplatten, Ledergürtel und doppelschneidige Rückenaxt).
+   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
 ---
 
 ## Community-Modelle (VRoid Hub)

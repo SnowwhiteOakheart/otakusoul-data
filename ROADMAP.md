@@ -1,8 +1,8 @@
 # 🎭 Offene VRM-1.0-Avatar-Produktion (VRoid Studio + Blender)
 
-> **Stand (14.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
+> **Stand (15.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
 > - Im App-Bundle (`OtakuSoul/assets/vrm/`): `Shiori Amane.vrm`, `Sota Minase.vrm`, `Lirwen.vrm`, `Faelion.vrm` (plus `Seed-san.vrm` als CC0-Testmodell).
-> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`).
+> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`).
 > - Nachladen fehlender Hub-VRMs sowie Update-Fallback für bereits bearbeitete Starter-Karten in `OtakuSoul` steht unter **`B8`** in `OtakuSoul/roadmap.md`.
 
 ### Empfohlener Produktions-Workflow (Sammlungs-Batches à 3–5 Figuren)
@@ -21,11 +21,11 @@
 - [x] **Starter-Set `aobane-highschool` (2 — idealer erster Schnell-Batch):**
   - [x] `Aoi Mizuno` *(Schuluniform, passendes Alltags-Pendant zu Ren)*
   - [x] `Ren Takahashi` *(Schüler, Alltags-Outfit)*
-- [ ] **Gebündelte 5e-Starter `OtakuSoul/presets/crypt-of-shadows/` (4):**
-  - [ ] `Althea Sonnwind` *(Menschen-Klerikerin, Robe/Rüstung + Amulett/Streitkolben)*
-  - [ ] `Lyra Sternenhain` *(Hochelfen-Magierin, Zauberrobe + Stab/Buch)*
-  - [ ] `Finn Flinkfuß` *(Halbling-Schurke, Lederwams/Umhang + Dolche, kleinere Proportionen)*
-  - [ ] `Thorin Eisenbart` *(Zwergenkrieger — braucht stämmige Proportionen sowie Blender-Vollbart, Plattenpanzer & Axt)*
+- [x] **Gebündelte 5e-Starter `OtakuSoul/presets/crypt-of-shadows/` (4):**
+  - [x] `Althea Sonnwind` *(Menschen-Klerikerin, Robe/Wappenrock + Schultermantel + Sonnenamulett)*
+  - [x] `Lyra Sternenhain` *(Hochelfen-Magierin, Sternenrobe + Elfenohren + Ohrhänger/Sternbrosche)*
+  - [x] `Finn Flinkfuß` *(Halbling-Schurke, Lederweste/Kapuzenmantel + Diebeswerkzeug-Gürtel + Zwillingsdolche, kleinere Proportionen)*
+  - [x] `Thorin Eisenbart` *(Zwergenkrieger — stämmige Proportionen sowie Blender-Vollbart, Nasalhelm, Schulterplatten, Ledergürtel & Rückenaxt)*
 - [ ] **Solo-Originalfigur `snowwhite-oakheart` (1):**
   - [ ] `Snowwhite Oakheart` *(Cosplay-/Werkstatt- & MMO-Look nach Referenzkarte)*
 - [ ] **Alltags- & Fantasy-Originalpakete (12):**

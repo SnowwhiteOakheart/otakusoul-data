@@ -102,6 +102,106 @@
       }
     },
     {
+      "id": "vrm-althea-sonnwind",
+      "kind": "vrm",
+      "name": "Althea Sonnwind",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Althea Sonnwind.vrm",
+      "files": [
+        {
+          "path": "Althea Sonnwind.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Althea%20Sonnwind.vrm",
+          "sha256": "2e86e060ca3d73ac4a0b03631fc8b009a20eeecb9a820b1544dba8a312c8549f",
+          "size_bytes": 15764028
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Althea Sonnwind (Klerikerin der Morgensonne) im weißen Wappenrock mit goldenem Sonnen-Emblem, Schulterumhang und Sonnenamulett (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Althea Sonnwind (Cleric of the Morning Sun) in white tabard with golden sun emblem, shoulder mantle and sun amulet (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Алтеи Зоннвинд (жрицы Утреннего Солнца) в белой накидке с золотым символом солнца, плаще и амулете (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "アルセア・ゾンヴィント（朝日のクレリック）のオリジナル VRM 1.0 モデル（金の太陽紋章入り白い陣羽織・肩マント・太陽のアミュレット付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-lyra-sternenhain",
+      "kind": "vrm",
+      "name": "Lyra Sternenhain",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Lyra Sternenhain.vrm",
+      "files": [
+        {
+          "path": "Lyra Sternenhain.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Lyra%20Sternenhain.vrm",
+          "sha256": "d8c5c369d406ebb6cdc8ff7df3183f08c4a4a02476a21195256721ed5edc7216",
+          "size_bytes": 14661656
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Lyra Sternenhain (Hochelfen-Magierin) in mitternachtsblauer Sternenrobe mit Elfenohren, Saphir-Ohrhängern und Sternbrosche (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Lyra Sternenhain (High Elf Wizard) in midnight-indigo starry robe with elf ears, sapphire drop earrings and star brooch (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Лиры Штерненхайн (высшей эльфийки-волшебницы) в полуночно-синей звёздной мантии с эльфийскими ушами, сапфировыми серьгами и звёздной брошью (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "リラ・シュテルンハイン（ハイエルフのウィザード）のオリジナル VRM 1.0 モデル（星空の紺碧ローブ・エルフ耳・サファイアのピアスと星のブローチ付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-finn-flinkfuss",
+      "kind": "vrm",
+      "name": "Finn Flinkfuß",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Finn Flinkfuß.vrm",
+      "files": [
+        {
+          "path": "Finn Flinkfuß.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Finn%20Flinkfu%C3%9F.vrm",
+          "sha256": "182b611347bdb7a353c60ab5395f066e6ea1d70c1d64788b01e9e5e34f64b464",
+          "size_bytes": 15826208
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Finn Flinkfuß (Halbling-Schurke) in waldgrünem Kapuzenmantel und Schnürlederweste mit Ausrüstungsgürtel, Diebeswerkzeug-Tasche und Zwillingsdolchen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Finn Flinkfuß (Halfling Rogue) in forest-green hooded cloak and laced leather vest with utility belt, thieves' tools pouch and twin daggers (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Финна Флинкфусса (полурослика-плута) в лесно-зелёном плаще с капюшоном и кожаном жилете с поясом, мешочком отмычек и парными кинжалами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "フィン・フリンクフース（ハーフリングのローグ）のオリジナル VRM 1.0 モデル（森緑のフードマント・編み上げ革ベスト・盗賊道具ポーチと双剣短剣付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-thorin-eisenbart",
+      "kind": "vrm",
+      "name": "Thorin Eisenbart",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Thorin Eisenbart.vrm",
+      "files": [
+        {
+          "path": "Thorin Eisenbart.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Thorin%20Eisenbart.vrm",
+          "sha256": "edea18bc707c355b47ca0543779f4077dee51f3b201e2d9f67a41c1010356bb7",
+          "size_bytes": 14899120
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Thorin Eisenbart (Zwergenkrieger) mit geflochtenem Kupferbart, Eisen-Bronze-Nasalhelm, Schulterplatten, Gürteltaschen und doppelschneidiger Zwergenaxt auf dem Rücken (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Thorin Eisenbart (Dwarf Fighter) with braided copper beard, steel-and-bronze nasal helm, layered pauldrons, leather belt and double-headed dwarven battle-axe on his back (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Торина Айзенбарта (дворфа-воина) с заплетённой рыжей бородой, стальным наносным шлемом с бронзой, наплечниками, поясом и двусторонней секирой за спиной (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "トーリン・アイゼンバルト（ドワーフのファイター）のオリジナル VRM 1.0 モデル（編み込みの赤髭・青銅縁の鉄兜・肩当て・革ベルト・背中の両刃戦斧付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "live2d-mao_pro",
       "kind": "live2d",
       "name": "Niziiro Mao (PRO)",
