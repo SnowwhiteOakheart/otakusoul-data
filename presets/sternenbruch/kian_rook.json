@@ -27,6 +27,7 @@
     "extensions": {
       "custom_title": "Ingenieur",
       "custom_avatar": "kian_rook.png",
+      "custom_vrm": "vrm/Kian Rook.vrm",
       "expressions": {
         "neutral": "expressions/kian_rook/neutral.webp",
         "happy": "expressions/kian_rook/happy.webp",

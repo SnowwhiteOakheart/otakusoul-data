@@ -128,6 +128,42 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silberweißer Seitenzopf, dezente Lachfalten, weinrote Zopfmuster-Strickjacke über olivgrauem Oberteil, dunkler Blumenschal und kleine Gold-Creolen).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
+21. **Mara Venn.vrm** (VRM 1.0)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (dunkles Kurzhaar mit silberner Schläfensträhne, petrolfarbene Kommandanten-Bordjacke, Bronzekragen-Rangpins und magnetische Bordstiefel).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+22. **Juno Serrat.vrm** (VRM 1.0)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kupferrote Locken, Sommersprossen, senfgelbe Fliegerjacke mit Crew-Abzeichen, Fluggeschirr mit Funkmodul und schwerer Werkzeuggürtel).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+23. **Saeli.vrm** (VRM 1.0)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (perlmuttgraue Haut, irisierende Schläfenfächer, goldbestickte tiefviolette Robe, gefaltete Schalkrause und durchbrochenes Messing-Astrolabium).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+24. **Kian Rook.vrm** (VRM 1.0)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (dunkles Technikhemd, Leder-Brustgeschirr mit Werkzeugtasche sowie olivgrüne bionische Unterarm-Prothese mit Stahlhydraulik und Handrücken-Panzerung).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+25. **Dr. Idris Vale.vrm** (VRM 1.0)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Stoppelbart, cremeweiße Mediziner-Tunika, umgehängtes Stethoskop mit Edelstahl-Bruststück sowie Diagnose-Lichtstift).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+26. **IVO.vrm** (VRM 1.0)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (elfenbeinhelle Kunsthaut mit Graphit- und Cyan-Gesichtsnähten, heller Trenchcoat, leuchtender cyanfarbener Kragenring und Bronze-Sternkompass-Anstecker).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
 ---
 
 ## Community-Modelle (VRoid Hub)

@@ -527,6 +527,156 @@
       }
     },
     {
+      "id": "vrm-mara-venn",
+      "kind": "vrm",
+      "name": "Mara Venn",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Mara Venn.vrm",
+      "files": [
+        {
+          "path": "Mara Venn.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Mara%20Venn.vrm",
+          "sha256": "e205876e9c8b2cf6c31fae0e2c283da3dc70914bd967f649806609eeb7d067ca",
+          "size_bytes": 13468564
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Mara Venn (Kommandantin der Morgenstern) mit dunklem Kurzhaar und silberner Schläfensträhne, petrolfarbener Kommandanten-Bordjacke, Bronzekragen-Rangpins und Mag-Stiefeln (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Mara Venn (Commander of the Morgenstern) with short dark hair and silver temple streak, petrol-teal ship jacket, bronze collar rank pips and mag boots (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Мары Венн (командира «Моргенштерна») с короткими тёмными волосами и серебряной прядью у виска, сине-зелёной курткой с бронзовыми знаками различия и магнитными ботинками (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "マーラ・ヴェン（モルゲンシュテルン号船長）のオリジナル VRM 1.0 モデル（銀のメッシュ入りショート黒髪・ペトロールブルーの船内ジャケット・ブロンズ襟章・マグブーツ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-juno-serrat",
+      "kind": "vrm",
+      "name": "Juno Serrat",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Juno Serrat.vrm",
+      "files": [
+        {
+          "path": "Juno Serrat.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Juno%20Serrat.vrm",
+          "sha256": "f4efed23bbbc0d295c0c15bb57768776a5cf510e1fb45589b4c139aa7d83eb5b",
+          "size_bytes": 13609648
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Juno Serrat (Pilotin der Morgenstern) mit kupferroten Locken, Sommersprossen, senfgelber Fliegerjacke, Fluggeschirr mit Funkmodul sowie schwerem Werkzeuggürtel (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Juno Serrat (pilot of the Morgenstern) with copper curls, freckles, mustard flight jacket, shoulder flight harness with comms clip and utility belt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Джуно Серрат (пилота «Моргенштерна») с медными кудрями, веснушками, горчичной лётной курткой, плечевой обвязкой со связью и поясом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ジュノ・セラット（モルゲンシュテルン号パイロット）のオリジナル VRM 1.0 モデル（赤銅色の巻き毛・そばかす・からし色のフライトジャケット・通信機付きハーネスとユーティリティベルト、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-saeli",
+      "kind": "vrm",
+      "name": "Saeli",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Saeli.vrm",
+      "files": [
+        {
+          "path": "Saeli.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Saeli.vrm",
+          "sha256": "d18faf5a070aadbbd39e05db3677d80c033a2c3b2dc9deafff0001ac43740094",
+          "size_bytes": 13984316
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Saeli (Archivarin der Morgenstern) mit perlmuttgrauer Haut, irisierenden Schläfenfächern, tiefvioletter goldbestickter Tunika, gefalteter Schalkrause und Astrolabium-Medaillon (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Saeli (Archivist aboard the Morgenstern) with iridescent pearl-gray skin, translucent fanned temple crests, gold-trimmed deep plum robe, folded shawl collar and brass astrolabe medallion (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Саэли (архивариуса «Моргенштерна») с перламутрово-серой кожей, полупрозрачными височными гребнями, тёмно-сливовой туникой с золотой отделкой, воротником-шалью и латунной астролябией (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "サエリ（モルゲンシュテルン号記録官）のオリジナル VRM 1.0 モデル（真珠灰の肌・半透明の扇状側頭部フィン・金刺繍入り濃紫のローブ・ショール襟と真鍮のアストロラーベ・メダリオン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-kian-rook",
+      "kind": "vrm",
+      "name": "Kian Rook",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Kian Rook.vrm",
+      "files": [
+        {
+          "path": "Kian Rook.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Kian%20Rook.vrm",
+          "sha256": "9b8927337dc390d510fbe573dcb72d7b6c6f82427448f3bcd7dc6c10d27f1236",
+          "size_bytes": 12956436
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Kian Rook (Techniker der Morgenstern) mit dunklem Technikhemd, Leder-Brustgeschirr samt Werkzeugtasche sowie olivgrüner bionischer Unterarm-Prothese mit Stahlhydraulik und Handpanzerung (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Kian Rook (Engineer aboard the Morgenstern) in utility overshirt, leather chest harness with tool holster and olive-steel articulated bionic right forearm and hand gauntlet (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Киана Рука (инженера «Моргенштерна») в тёмной рабочей рубашке, с кожаной портупеей и инструментальной кобурой, а также бионическим предплечьем и перчаткой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "キアン・ルーク（モルゲンシュテルン号機関士）のオリジナル VRM 1.0 モデル（作業用シャツ・工具ホルスター付きレザーハーネス・油圧シリンダー搭載オリーブ＆鋼鉄の義手前腕と手甲、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-idris-vale",
+      "kind": "vrm",
+      "name": "Dr. Idris Vale",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Dr. Idris Vale.vrm",
+      "files": [
+        {
+          "path": "Dr. Idris Vale.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Dr.%20Idris%20Vale.vrm",
+          "sha256": "ab1aef690c6de3d4d97de78aebecb7d47e686a2d5136b340ee5939dc04734a17",
+          "size_bytes": 13705016
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Dr. Idris Vale (Schiffsarzt der Morgenstern) mit Stoppelbart, cremeweißer Mediziner-Tunika, umgehängtem Stethoskop samt Edelstahl-Bruststück sowie Diagnose-Lichtstift (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Dr. Idris Vale (Ship's Doctor aboard the Morgenstern) with short beard stubble, cream medical tunic, chest-draped stethoscope with brushed steel diaphragm and diagnostic pen-light (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 доктора Идриса Вейла (судового врача «Моргенштерна») со щетиной, в кремовой медицинской тунике со стетоскопом и диагностическим фонариком (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "イドリス・ヴェイル医師（モルゲンシュテルン号船医）のオリジナル VRM 1.0 モデル（無精髭・クリーム色の医療用チュニック・聴診器・シアン診断ペンライト、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-ivo",
+      "kind": "vrm",
+      "name": "IVO",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "IVO.vrm",
+      "files": [
+        {
+          "path": "IVO.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/IVO.vrm",
+          "sha256": "cba3271ae96cbb6a0b0a3616786113e2b3e295c4a4407daf81e4c73e7f048890",
+          "size_bytes": 13532708
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von IVO (Synthetischer Navigator der Morgenstern) mit elfenbeinheller Kunsthaut, feinen Graphit- und Cyan-Gesichtsnähten, cremehellem Trenchcoat, leuchtendem Kragenring sowie Bronze-Sternkompass-Anstecker (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of IVO (Synthetic Navigator aboard the Morgenstern) with porcelain synthetic skin, graphite facial seams, cream trench coat, glowing cyan optical collar ring and bronze star-compass lapel clasp (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 ИВО (синтетического навигатора «Моргенштерна») с фарфоровой кожей и графитовыми швами лица, в светлом тренчкоте со светящимся циановым воротником и бронзовым компасом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "IVO（モルゲンシュテルン号合成ナビゲーター）のオリジナル VRM 1.0 モデル（象牙色の合成肌とグラファイトの継ぎ目・クリーム色トレンチコート・シアン光の襟リング・真鍮の星辰コンパスブローチ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "live2d-mao_pro",
       "kind": "live2d",
       "name": "Niziiro Mao (PRO)",

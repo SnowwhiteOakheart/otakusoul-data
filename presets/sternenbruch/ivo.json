@@ -27,6 +27,7 @@
     "extensions": {
       "custom_title": "Synthetischer Navigator",
       "custom_avatar": "ivo.png",
+      "custom_vrm": "vrm/IVO.vrm",
       "expressions": {
         "neutral": "expressions/ivo/neutral.webp",
         "happy": "expressions/ivo/happy.webp",

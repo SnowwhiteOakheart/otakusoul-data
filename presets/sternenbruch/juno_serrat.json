@@ -27,6 +27,7 @@
     "extensions": {
       "custom_title": "Pilotin & Bergungsspezialistin",
       "custom_avatar": "juno_serrat.png",
+      "custom_vrm": "vrm/Juno Serrat.vrm",
       "expressions": {
         "neutral": "expressions/juno_serrat/neutral.webp",
         "happy": "expressions/juno_serrat/happy.webp",

@@ -27,6 +27,7 @@
     "extensions": {
       "custom_title": "Kommandantin",
       "custom_avatar": "mara_venn.png",
+      "custom_vrm": "vrm/Mara Venn.vrm",
       "expressions": {
         "neutral": "expressions/mara_venn/neutral.webp",
         "happy": "expressions/mara_venn/happy.webp",

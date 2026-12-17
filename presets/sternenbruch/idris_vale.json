@@ -27,6 +27,7 @@
     "extensions": {
       "custom_title": "Arzt & Biosystemforscher",
       "custom_avatar": "idris_vale.png",
+      "custom_vrm": "vrm/Dr. Idris Vale.vrm",
       "expressions": {
         "neutral": "expressions/idris_vale/neutral.webp",
         "happy": "expressions/idris_vale/happy.webp",

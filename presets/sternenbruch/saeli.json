@@ -27,6 +27,7 @@
     "extensions": {
       "custom_title": "Xenolinguistin",
       "custom_avatar": "saeli.png",
+      "custom_vrm": "vrm/Saeli.vrm",
       "expressions": {
         "neutral": "expressions/saeli/neutral.webp",
         "happy": "expressions/saeli/happy.webp",
