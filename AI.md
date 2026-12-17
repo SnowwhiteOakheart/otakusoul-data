@@ -32,6 +32,7 @@ recommended_models_mobile.json  Modell-Katalog der Android-App (OtakuSoul-Androi
 inochi2d_registry.json          Inochi2D-Puppen zum Laden (nur Quelle + SHA-256, keine Modelldateien)
 motion_packs_registry.json      Bewegungspakete (VRMA) zum Laden, Dateien in avatars/motions/ (SHA-256)
 accessories_registry.json       Zubehör (GLB, Halo, Hut …) fürs Desktop-Pet, Dateien in avatars/accessories/ (SHA-256)
+games_registry.json             Minispiele (JavaScript für die Sandbox der App), Dateien in games/ (SHA-256, LF-Zeilenenden)
 avatars_registry.json           Hub-Kategorie „Avatare“: VRM- und Live2D-Modelle (Dateien + SHA-256 oder Link zur Quellseite)
 locales/de.json / ru.json        Spieltexte der App (Schlüssel = englischer Text)
 locales/ui_registry.json         Index der Oberflächensprachen (id, Name, version)

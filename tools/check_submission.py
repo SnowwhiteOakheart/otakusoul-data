@@ -8,7 +8,7 @@ Usage (from the repository root):
 
 `--report FILE` writes the result as Markdown (for the issue comment). Exit code 0: no errors,
 1: errors, 2: no package found or not readable. The package is only read, never run: it may come
-from anyone. `--apply` writes the card, scene or lorebook to its gateway folder and adds a registry entry;
+from anyone. `--apply` writes the card, scene, lorebook or mini-game to its folder and adds a registry entry;
 afterwards run `validate_content.py --sync-registry` for the list texts and translations.
 """
 import argparse
@@ -36,10 +36,18 @@ MAX_UNPACKED_BYTES = 40 * 1024 * 1024
 MAX_ENTRIES = 20
 MAX_PICTURE_BYTES = 8 * 1024 * 1024
 CONTENT_PATH = re.compile(
-    r'^(cards_gateway/[A-Za-z0-9_-]{1,80}\.png|(stages|lorebooks)_gateway/[A-Za-z0-9_-]{1,80}\.json)$')
+    r'^(cards_gateway/[A-Za-z0-9_-]{1,80}\.png|(stages|lorebooks)_gateway/[A-Za-z0-9_-]{1,80}\.json'
+    r'|games/[a-z0-9][a-z0-9_-]{0,39}\.(js|json))$')
+# A mini-game script: the app runs it only in its sandbox, and so the check never runs it at all.
+MAX_GAME_CHARS = 100_000
+GAME_ID = re.compile(r'^[a-z0-9][a-z0-9_-]{0,39}$')
 # Where each kind of contribution lives.
-GATEWAY = {'character': 'cards_gateway/', 'story': 'stages_gateway/', 'lorebook': 'lorebooks_gateway/'}
+GATEWAY = {'character': 'cards_gateway/', 'story': 'stages_gateway/', 'lorebook': 'lorebooks_gateway/', 'game': 'games/'}
 EXTRA_FILES = {'EINREICHUNG.json', 'README.txt'}
+LICENSE_NAMES = {'CC0-1.0': 'CC0 1.0', 'CC-BY-4.0': 'CC BY 4.0', 'CC-BY-SA-4.0': 'CC BY-SA 4.0'}
+LICENSE_URLS = {'CC0-1.0': 'https://creativecommons.org/publicdomain/zero/1.0/',
+                'CC-BY-4.0': 'https://creativecommons.org/licenses/by/4.0/',
+                'CC-BY-SA-4.0': 'https://creativecommons.org/licenses/by-sa/4.0/'}
 # Traces of the sender's computer: user folders, drives, local files, VRoid Hub models.
 LOCAL_TRACES = [
     (re.compile(r'(?i)\b[a-z]:[\\/]'), 'einen Laufwerkspfad'),
@@ -112,7 +120,7 @@ def read_package(data: bytes) -> dict[str, bytes] | None:
             continue
         if name not in EXTRA_FILES and not CONTENT_PATH.match(name):
             errors.append(f'`{name}`: unerwartete Datei (erlaubt: eine Karte in `cards_gateway/`, eine '
-                          'Geschichte in `stages_gateway/` oder ein Lorebook in `lorebooks_gateway/`, dazu '
+                          'Geschichte in `stages_gateway/`, ein Lorebook in `lorebooks_gateway/` oder ein Spiel in `games/`, dazu '
                           '`EINREICHUNG.json` und `README.txt`).')
             continue
         files[name] = archive.read(info)
@@ -278,6 +286,43 @@ def check_lorebook(path: str, data: bytes, manifest: dict) -> dict | None:
     return book
 
 
+def check_game(path: str, data: bytes, manifest: dict, files: dict[str, bytes]) -> dict | None:
+    """A game script and its names (`games/<id>.json`); the script is read as text, never run."""
+    try:
+        code = data.decode('utf-8')
+    except UnicodeDecodeError:
+        errors.append(f'`{path}`: keine UTF-8-Textdatei.')
+        return None
+    stem = os.path.splitext(os.path.basename(path))[0]
+    if not GAME_ID.match(stem):
+        errors.append(f'`{path}`: Spiel-ID `{stem}` ungültig (1–40 Kleinbuchstaben, Ziffern, - oder _).')
+    if not code.strip() or len(code) > MAX_GAME_CHARS:
+        errors.append(f'`{path}`: leer oder länger als {MAX_GAME_CHARS} Zeichen.')
+    if not re.search(r'\bgame\b', code):
+        errors.append(f'`{path}`: legt kein Objekt `game` an.')
+    if not re.search(r'id\s*:\s*[\'"]' + re.escape(stem) + r'[\'"]', code):
+        warnings.append(f'`{path}`: `game.id` scheint nicht `{stem}` zu sein; die App nimmt die ID aus dem Skript.')
+    side = f'games/{stem}.json'
+    try:
+        entry = json.loads(files[side].decode('utf-8')) if side in files else None
+    except (UnicodeDecodeError, json.JSONDecodeError) as e:
+        errors.append(f'`{side}`: kein gültiges JSON ({e}).')
+        return None
+    if not isinstance(entry, dict) or not isinstance(entry.get('name'), dict) or not entry['name']:
+        errors.append(f'`{side}` mit den Namen des Spiels fehlt oder ist leer.')
+        return None
+    for lang in ('de', 'en', 'ru', 'ja'):
+        if not str(entry['name'].get(lang) or '').strip():
+            warnings.append(f'Name auf `{lang}` fehlt; bei der Aufnahme bitte ergänzen.')
+    if entry.get('license') != manifest.get('license'):
+        errors.append(f'`{side}`: Lizenz passt nicht zu `EINREICHUNG.json`.')
+    if any(e.get('id') == stem for e in registry_entries('games_registry.json', 'items')):
+        errors.append(f'Ein Spiel `{stem}` gibt es schon im Hub (Aktualisierung? Dann bitte von Hand übernehmen).')
+    local_traces(entry, 'game')
+    warnings.append('Spiele vor dem Mergen einmal in der App spielen (Spieleordner) – die Prüfung liest das Skript nur.')
+    return {'id': stem, 'entry': entry, 'code': code}
+
+
 def check_package(files: dict[str, bytes]) -> tuple[dict, str, object] | None:
     """Checks everything; returns (manifest, content path, card or scene) when it got that far."""
     if 'EINREICHUNG.json' not in files:
@@ -294,6 +339,8 @@ def check_package(files: dict[str, bytes]) -> tuple[dict, str, object] | None:
     content = [p for p in files if p not in EXTRA_FILES]
     wanted = GATEWAY.get(manifest.get('kind'), 'stages_gateway/')
     content = [p for p in content if p.startswith(wanted)]
+    if manifest.get('kind') == 'game':
+        content = [p for p in content if p.endswith('.js')]
     if len(content) != 1:
         errors.append(f'Das Paket braucht genau eine Datei in `{wanted}` (gefunden: {len(content)}).')
         return None
@@ -301,6 +348,9 @@ def check_package(files: dict[str, bytes]) -> tuple[dict, str, object] | None:
     target = os.path.join(ROOT, normalized_path(path))
     if os.path.exists(target):
         errors.append(f'`{normalized_path(path)}` gibt es schon im Repository.')
+    if manifest['kind'] == 'game':
+        item = check_game(path, files[path], manifest, files)
+        return (manifest, path, item) if item is not None else None
     check = {'character': check_character, 'story': check_story, 'lorebook': check_lorebook}[manifest['kind']]
     item = check(path, files[path], manifest)
     return (manifest, path, item) if item is not None else None
@@ -331,6 +381,23 @@ def apply(manifest: dict, path: str, item, files: dict[str, bytes], issue: int |
         entry = {'name': item['data']['name'].strip(), 'author': manifest['author'].strip(),
                  'download_url': url, 'revision': 1, 'updated': today}
         registry, key = 'soul_registry.json', 'characters'
+    elif manifest['kind'] == 'game':
+        with open(os.path.join(ROOT, target), 'wb') as f:
+            f.write(files[path])
+        data = files[path]
+        names = item['entry']
+        entry = {'id': item['id'], 'name': names['name'], 'hint': names.get('hint') or {},
+                 'author': manifest['author'].strip(), 'license': LICENSE_NAMES.get(manifest['license'], manifest['license']),
+                 'license_url': LICENSE_URLS.get(manifest['license'], ''), 'file': os.path.basename(target), 'url': url,
+                 'sha256': hashlib.sha256(data).hexdigest(), 'size_bytes': len(data)}
+        registry_path = os.path.join(ROOT, 'games_registry.json')
+        with open(registry_path, encoding='utf-8') as f:
+            content = json.load(f)
+        content['version'] = int(content.get('version') or 0) + 1
+        content.setdefault('items', []).append(entry)
+        with open(registry_path, 'w', encoding='utf-8') as f:
+            f.write(json.dumps(content, ensure_ascii=False, indent=2) + '\n')
+        return target
     elif manifest['kind'] == 'lorebook':
         with open(os.path.join(ROOT, target), 'w', encoding='utf-8') as f:
             f.write(json.dumps(item, ensure_ascii=False, indent=2) + '\n')
