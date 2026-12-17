@@ -110,7 +110,8 @@
         },
         "favorite": "apple",
         "disliked": "tea"
-      }
+      },
+      "custom_vrm": "vrm/Noah Sommer.vrm"
     }
   }
 }

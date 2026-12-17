@@ -1,8 +1,8 @@
 # 🎭 Offene VRM-1.0-Avatar-Produktion (VRoid Studio + Blender)
 
-> **Stand (15.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
+> **Stand (17.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
 > - Im App-Bundle (`OtakuSoul/assets/vrm/`): `Shiori Amane.vrm`, `Sota Minase.vrm`, `Lirwen.vrm`, `Faelion.vrm` (plus `Seed-san.vrm` als CC0-Testmodell).
-> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`), `Snowwhite Oakheart.vrm` (`vrm-snowwhite-oakheart`), `Mira Falk.vrm` (`vrm-mira-falk`), `Jonas Berg.vrm` (`vrm-jonas-berg`), `Leo Winter.vrm` (`vrm-leo-winter`).
+> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`), `Snowwhite Oakheart.vrm` (`vrm-snowwhite-oakheart`), `Mira Falk.vrm` (`vrm-mira-falk`), `Jonas Berg.vrm` (`vrm-jonas-berg`), `Leo Winter.vrm` (`vrm-leo-winter`), `Elias Hartmann.vrm` (`vrm-elias-hartmann`), `Noah Sommer.vrm` (`vrm-noah-sommer`), `Sami Rahman.vrm` (`vrm-sami-rahman`).
 > - Nachladen fehlender Hub-VRMs sowie Update-Fallback für bereits bearbeitete Starter-Karten in `OtakuSoul` steht unter **`B8`** in `OtakuSoul/roadmap.md`.
 
 ### Empfohlener Produktions-Workflow (Sammlungs-Batches à 3–5 Figuren)
@@ -30,7 +30,7 @@
   - [x] `Snowwhite Oakheart` *(Cosplay-/Himmelswächterin-Look mit Federflügeln, Schulterfedern & Gesichtsbemalung)*
 - [ ] **Alltags- & Fantasy-Originalpakete (12):**
   - [x] `cafe-zwischen-den-tagen` (3): `Jonas Berg` *(Barista-Schürze)*, `Mira Falk` *(Messingbrille & Strickjacke)*, `Leo Winter` *(3D-Lockenkrone & Bleistift am Ohr)*
-  - [ ] `begegnungen-am-fluss` (3): `Elias Hartmann`, `Noah Sommer`, `Sami Rahman`
+  - [x] `begegnungen-am-fluss` (3): `Elias Hartmann` *(tiefer Nackendutt, Stechbeitel & Schürze)*, `Noah Sommer` *(Studio-Kopfhörer & Kreole)*, `Sami Rahman` *(Brille, Zopfmuster-Pullover & Feldjacke)*
   - [ ] `fundbuero-unmoeglicher-dinge` (3): `Vera Lenz`, `Oskar Reed`, `Nia Quill`
   - [ ] `gleis-null` (3): `Ada Kern`, `Ben Ortiz`, `Ruth Seidel`
 - [ ] **Sci-Fi-Paket `sternenbruch` (6):**

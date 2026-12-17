@@ -302,6 +302,81 @@
       }
     },
     {
+      "id": "vrm-elias-hartmann",
+      "kind": "vrm",
+      "name": "Elias Hartmann",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Elias Hartmann.vrm",
+      "files": [
+        {
+          "path": "Elias Hartmann.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Elias%20Hartmann.vrm",
+          "sha256": "77378400536adba41792b28ef4a3e36fb244b3fa92cd8581832c3cc6984774c2",
+          "size_bytes": 14211580
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Elias Hartmann (Möbelrestaurator in Lindenhafen) mit tiefem dunkelblondem Nackendutt, kurzem Bart, indigoblauer Arbeitsjacke mit Stechbeitel und Messing-Anreißer in der Brusttasche, haferfarbenem Henley und Werkstattschürze (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Elias Hartmann (Lindenhafen furniture restorer) with dark-blonde low nape bun, short beard, indigo work jacket with wood chisel and brass scriber in the chest pocket, oatmeal henley and workshop waist apron (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Элиаса Хартманна (реставратора мебели) с низким тёмно-русым пучком, короткой бородой, индиговой рабочей курткой со стамеской и разметочной иглой в нагрудном кармане и поясным фартуком (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "エリアス・ハルトマン（家具修復師）のオリジナル VRM 1.0 モデル（ダークブロンドの低いお団子・短めの髭・胸ポケットに彫刻刀とケガキ針が入った藍色のワークジャケット・腰エプロン付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-noah-sommer",
+      "kind": "vrm",
+      "name": "Noah Sommer",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Noah Sommer.vrm",
+      "files": [
+        {
+          "path": "Noah Sommer.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Noah%20Sommer.vrm",
+          "sha256": "cb0e458770ff5c984777921da8a785969678ff5b89ca8d64340bd43ce7b6a700",
+          "size_bytes": 13404460
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Noah Sommer (Nacht-Radiomoderator) mit Studio-Kopfhörern und Kabel um den Hals, silbernem Kreolen-Ohrring links, Dreitagebart, Leberfleck sowie pflaumenrotem Überhemd über anthrazitfarbenem Shirt (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Noah Sommer (late-night radio host) with studio headphones and cord around his neck, left silver hoop earring, light stubble, beauty mark and plum overshirt over charcoal tee (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Ноа Зоммера (ночного радиоведущего) со студийными наушниками и проводом на шее, серебряной серьгой-кольцом слева, щетиной, родинкой и бордовой верхней рубашкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ノア・ゾマー（深夜ラジオパーソナリティ）のオリジナル VRM 1.0 モデル（首に掛けたスタジオヘッドホンとケーブル・左耳のシルバーフープピアス・無精髭とほくろ・プラム色のオーバーシャツ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-sami-rahman",
+      "kind": "vrm",
+      "name": "Sami Rahman",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Sami Rahman.vrm",
+      "files": [
+        {
+          "path": "Sami Rahman.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Sami%20Rahman.vrm",
+          "sha256": "9c5005e9773c6d33dc7b3a688ecaedd12e7ef27d3d4880aaae9f863347ce246c",
+          "size_bytes": 13896172
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Sami Rahman (Botaniker im Gemeinschaftsgarten) mit rechteckiger Brille, kurzem dunklem Bart, elfenbeinfarbenem Zopfmuster-Pullover und salbeigrüner Feldjacke mit Brusttaschen und Messing-Druckknöpfen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Sami Rahman (community-garden botanist) with rectangular glasses, neat dark beard, ivory cable-knit sweater and sage field jacket with chest pockets and brass snaps (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Сами Рахмана (ботаника общественного сада) в прямоугольных очках, с короткой тёмной бородой, кремовым свитером крупной вязки и оливковой полевой курткой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "サミ・ラーマン（コミュニティガーデンの植物学者）のオリジナル VRM 1.0 モデル（スクエア眼鏡・整えた黒髭・アイボリーのケーブル編みセーター・セージグリーンのフィールドジャケット、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "live2d-mao_pro",
       "kind": "live2d",
       "name": "Niziiro Mao (PRO)",
