@@ -111,7 +111,8 @@
         },
         "favorite": "apple",
         "disliked": "tea"
-      }
+      },
+      "custom_vrm": "vrm/Nia Quill.vrm"
     }
   }
 }

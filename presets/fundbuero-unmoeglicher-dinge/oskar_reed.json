@@ -110,7 +110,8 @@
         },
         "favorite": "tea",
         "disliked": "apple"
-      }
+      },
+      "custom_vrm": "vrm/Oskar Reed.vrm"
     }
   }
 }

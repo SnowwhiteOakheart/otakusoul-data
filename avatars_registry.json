@@ -377,6 +377,81 @@
       }
     },
     {
+      "id": "vrm-vera-lenz",
+      "kind": "vrm",
+      "name": "Vera Lenz",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Vera Lenz.vrm",
+      "files": [
+        {
+          "path": "Vera Lenz.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Vera%20Lenz.vrm",
+          "sha256": "abbe09475a28713353e821eb69308abeddc20529f1a1b513ae5db3114b070259",
+          "size_bytes": 14312616
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Vera Lenz (Leiterin des Fundbüros unmöglicher Dinge) mit feiner Halbbrille, silbergrauer Schläfensträhne, moosgrüner Strickweste über cremeweißem Stehkragenhemd und Messing-Schlüsselbund am Gürtel (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Vera Lenz (head archivist of the Lost & Found of Impossible Things) with thin half-rim glasses, silver-grey temple streak, moss-green knit vest over ivory blouse and brass keyring on her belt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Веры Ленц (заведующей бюро находок невозможных вещей) с полуободковыми очками, серебристой прядью у виска, мшисто-зелёным вязаным жилетом и латунной связкой ключей на поясе (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ヴェラ・レンツ（不可能物遺失物取扱所・所長）のオリジナル VRM 1.0 モデル（ハーフリム眼鏡・こめかみの銀髪メッシュ・モスグリーンのニットベスト・腰ベルトの真鍮キーリング付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-oskar-reed",
+      "kind": "vrm",
+      "name": "Oskar Reed",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Oskar Reed.vrm",
+      "files": [
+        {
+          "path": "Oskar Reed.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Oskar%20Reed.vrm",
+          "sha256": "57698805fa204b4bd3e52fcff39e61d86d087e5489e0481e7cfd1a6ba2f3360c",
+          "size_bytes": 13117648
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Oskar Reed (Fundbüro-Buchhalter & Chronist) mit runder Nickelbrille, silbergrauen Schläfenwellen, brauner Zweireiher-Weste mit silberner Taschenuhr-Kette und Brusttaschen-Füller (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Oskar Reed (archivist bookkeeper & chronicler) with round nickel spectacles, silver temple waves, brown double-breasted waistcoat with silver pocket-watch chain and chest-pocket fountain pen (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Оскара Рида (архивариуса и бухгалтера бюро находок) в круглых никелевых очках, с серебристой проседью на висках, коричневым жилетом, цепочкой карманных часов и перьевой ручкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "オスカー・リード（書記官・年代記編者）のオリジナル VRM 1.0 モデル（丸いニッケル眼鏡・こめかみの銀髪ウェーブ・懐中時計チェーン付きブラウンベスト・胸ポケットの万年筆、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-nia-quill",
+      "kind": "vrm",
+      "name": "Nia Quill",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Nia Quill.vrm",
+      "files": [
+        {
+          "path": "Nia Quill.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Nia%20Quill.vrm",
+          "sha256": "3a1ddeebbeec6f94f32a8dcc17e4d668fa545b9efecf310a65084873057c7836",
+          "size_bytes": 13794136
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Nia Quill (Fundstück-Kurierin) mit asymmetrischen Locken und Sidecut, Gold-Creolen, gelb-marineblauer Regenjacke mit Reflektorstreifen sowie umgehängter Kurier-Umhängetasche (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Nia Quill (unusual-items courier) with asymmetric curly undercut, gold hoop earrings, yellow-and-navy reflective rain jacket and crossbody messenger bag (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Нии Квилл (курьера необычных находок) с асимметричными кудрями и выбритым виском, золотыми серьгами-кольцами, жёлто-тёмно-синей курткой со светоотражающими полосами и сумкой-мессенджером (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ニア・クイル（遺失物クーリエ）のオリジナル VRM 1.0 モデル（アシンメトリーなカーリーアンダーカット・ゴールドフープピアス・反射ライン入りイエロー＆ネイビーのレインジャケット・メッセンジャーバッグ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "live2d-mao_pro",
       "kind": "live2d",
       "name": "Niziiro Mao (PRO)",
