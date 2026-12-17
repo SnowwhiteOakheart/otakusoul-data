@@ -2,7 +2,7 @@
 
 > **Stand (17.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
 > - Im App-Bundle (`OtakuSoul/assets/vrm/`): `Shiori Amane.vrm`, `Sota Minase.vrm`, `Lirwen.vrm`, `Faelion.vrm` (plus `Seed-san.vrm` als CC0-Testmodell).
-> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`), `Snowwhite Oakheart.vrm` (`vrm-snowwhite-oakheart`), `Mira Falk.vrm` (`vrm-mira-falk`), `Jonas Berg.vrm` (`vrm-jonas-berg`), `Leo Winter.vrm` (`vrm-leo-winter`), `Elias Hartmann.vrm` (`vrm-elias-hartmann`), `Noah Sommer.vrm` (`vrm-noah-sommer`), `Sami Rahman.vrm` (`vrm-sami-rahman`), `Vera Lenz.vrm` (`vrm-vera-lenz`), `Oskar Reed.vrm` (`vrm-oskar-reed`), `Nia Quill.vrm` (`vrm-nia-quill`).
+> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`), `Snowwhite Oakheart.vrm` (`vrm-snowwhite-oakheart`), `Mira Falk.vrm` (`vrm-mira-falk`), `Jonas Berg.vrm` (`vrm-jonas-berg`), `Leo Winter.vrm` (`vrm-leo-winter`), `Elias Hartmann.vrm` (`vrm-elias-hartmann`), `Noah Sommer.vrm` (`vrm-noah-sommer`), `Sami Rahman.vrm` (`vrm-sami-rahman`), `Vera Lenz.vrm` (`vrm-vera-lenz`), `Oskar Reed.vrm` (`vrm-oskar-reed`), `Nia Quill.vrm` (`vrm-nia-quill`), `Ada Kern.vrm` (`vrm-ada-kern`), `Ben Ortiz.vrm` (`vrm-ben-ortiz`), `Ruth Seidel.vrm` (`vrm-ruth-seidel`).
 > - Nachladen fehlender Hub-VRMs sowie Update-Fallback für bereits bearbeitete Starter-Karten in `OtakuSoul` steht unter **`B8`** in `OtakuSoul/roadmap.md`.
 
 ### Empfohlener Produktions-Workflow (Sammlungs-Batches à 3–5 Figuren)
@@ -28,11 +28,11 @@
   - [x] `Thorin Eisenbart` *(Zwergenkrieger — stämmige Proportionen sowie Blender-Vollbart, Nasalhelm, Schulterplatten, Ledergürtel & Rückenaxt)*
 - [x] **Solo-Originalfigur `snowwhite-oakheart` (1):**
   - [x] `Snowwhite Oakheart` *(Cosplay-/Himmelswächterin-Look mit Federflügeln, Schulterfedern & Gesichtsbemalung)*
-- [ ] **Alltags- & Fantasy-Originalpakete (12):**
+- [x] **Alltags- & Fantasy-Originalpakete (12):**
   - [x] `cafe-zwischen-den-tagen` (3): `Jonas Berg` *(Barista-Schürze)*, `Mira Falk` *(Messingbrille & Strickjacke)*, `Leo Winter` *(3D-Lockenkrone & Bleistift am Ohr)*
   - [x] `begegnungen-am-fluss` (3): `Elias Hartmann` *(tiefer Nackendutt, Stechbeitel & Schürze)*, `Noah Sommer` *(Studio-Kopfhörer & Kreole)*, `Sami Rahman` *(Brille, Zopfmuster-Pullover & Feldjacke)*
   - [x] `fundbuero-unmoeglicher-dinge` (3): `Vera Lenz` *(Halbbrille, Strickweste & Messing-Schlüsselbund)*, `Oskar Reed` *(Nickelbrille, Zweireiher-Weste, Taschenuhr-Kette & Füller)*, `Nia Quill` *(asymmetrische Lockenkrone, Regenjacke & Kurier-Umhängetasche)*
-  - [ ] `gleis-null` (3): `Ada Kern`, `Ben Ortiz`, `Ruth Seidel`
+  - [x] `gleis-null` (3): `Ada Kern` *(stahlgraues Stufenhaar, marineblaue Uniform & Epauletten)*, `Ben Ortiz` *(Dreitagebart, Arbeitsjacke mit orangefarbenen Nähten & Prüfwerkzeug)*, `Ruth Seidel` *(silberner Seitenzopf, weinrote Strickjacke & dunkler Blumenschal)*
 - [ ] **Sci-Fi-Paket `sternenbruch` (6):**
   - [ ] `Mara Venn`, `Juno Serrat`, `Saeli`, `Kian Rook`, `Dr. Idris Vale`
   - [ ] `IVO` *(Android/Synthetik — Basis-Body aus VRoid + Blender-Visor/Paneele)*

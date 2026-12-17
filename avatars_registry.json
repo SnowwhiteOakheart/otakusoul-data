@@ -452,6 +452,81 @@
       }
     },
     {
+      "id": "vrm-ada-kern",
+      "kind": "vrm",
+      "name": "Ada Kern",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Ada Kern.vrm",
+      "files": [
+        {
+          "path": "Ada Kern.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Ada%20Kern.vrm",
+          "sha256": "caf1e36cc717d5e7c99bf612786604184769cf8257144979beea080fa440f939",
+          "size_bytes": 13892700
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Ada Kern (Nachtschicht-Leiterin am Bahnhof Lindenhafen) mit kurzem stahlgrauem Haar, dunkelblauer Uniformjacke mit goldener Paspelierung, Schulterklappen, Messingknöpfen und Messing-Gürtelschnalle (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Ada Kern (night-shift station chief at Lindenhafen) with short steel-gray hair, navy uniform jacket with gold lapel piping, epaulettes, brass buttons and brass belt buckle (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Ады Керн (начальницы ночной смены вокзала Линденхафена) с короткими стальными волосами, тёмно-синим мундиром с золотым кантом, погонами и латунной пряжкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "アダ・ケルン（リンデンハーフェン駅夜勤責任者）のオリジナル VRM 1.0 モデル（短い鋼灰色の髪・金縁入り紺の制服ジャケット・肩章・真鍮ボタン＆バックル、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-ben-ortiz",
+      "kind": "vrm",
+      "name": "Ben Ortiz",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Ben Ortiz.vrm",
+      "files": [
+        {
+          "path": "Ben Ortiz.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Ben%20Ortiz.vrm",
+          "sha256": "28139fd0c8dba18a3a5a7ff3295ab589acd6bd5209251aae4c12631bc5576b2a",
+          "size_bytes": 12901700
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Ben Ortiz (Signaltechniker am Bahnhof Lindenhafen) mit kurzem schwarzem Haar, Dreitagebart, dunkler Arbeitsjacke mit orangefarbenen Nähten über grauem Henley sowie Prüfwerkzeugen in der Brusttasche (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Ben Ortiz (station signal technician) with short messy black hair, light stubble, dark charcoal work jacket with safety-orange seams over gray henley and chest-pocket inspection tools (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Бена Ортиса (техника-сигналиста) с короткими чёрными волосами, лёгкой щетиной, тёмной рабочей курткой с оранжевой прострочкой и приборами в нагрудном кармане (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ベン・オルティス（信号技師）のオリジナル VRM 1.0 モデル（短い黒髪・無精髭・橙ライン入りの濃い作業ジャケット＆灰色のヘンリーネック・胸ポケットの点検工具、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-ruth-seidel",
+      "kind": "vrm",
+      "name": "Ruth Seidel",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Ruth Seidel.vrm",
+      "files": [
+        {
+          "path": "Ruth Seidel.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Ruth%20Seidel.vrm",
+          "sha256": "dd23a85e0f1cd848852c3f40ef3fec331c6508df32a550b83882d35147454842",
+          "size_bytes": 13395024
+        }
+      ],
+      "description": {
+        "de": "Originales VRM-1.0-Modell von Ruth Seidel (Nachtkiosk-Betreiberin am Bahnhof Lindenhafen) mit silberweißem Seitenzopf, weinroter Zopfmuster-Strickjacke, dunklem Blumenschal und kleinen Gold-Creolen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Original VRM 1.0 model of Ruth Seidel (night-kiosk keeper at Lindenhafen) with silver side braid, burgundy cable-knit cardigan, dark floral scarf and small gold hoop earrings (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Оригинальная модель VRM 1.0 Рут Зайдель (хозяйки ночного киоска) с серебряной косой набок, бордовым вязаным кардиганом, тёмным цветочным шарфом и золотыми серьгами-кольцами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ルート・ザイデル（夜の売店店主）のオリジナル VRM 1.0 モデル（銀髪のサイド三つ編み・ワイン色のケーブル編みカーディガン・濃い花柄スカーフ・小さなゴールドフープピアス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "live2d-mao_pro",
       "kind": "live2d",
       "name": "Niziiro Mao (PRO)",

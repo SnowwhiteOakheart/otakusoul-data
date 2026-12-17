@@ -110,7 +110,8 @@
         },
         "favorite": "tea",
         "disliked": "cake"
-      }
+      },
+      "custom_vrm": "vrm/Ada Kern.vrm"
     }
   }
 }
