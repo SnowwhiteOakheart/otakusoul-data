@@ -677,6 +677,84 @@
       }
     },
     {
+      "id": "vrm-liora-sonnenfaden",
+      "kind": "vrm",
+      "name": "Liora Sonnenfaden",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell im World-of-Warcraft-Universum (keine offizielle Blizzard-Figur); Marken- und Weltrechte liegen bei Blizzard Entertainment. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Liora Sonnenfaden.vrm",
+      "files": [
+        {
+          "path": "Liora Sonnenfaden.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Liora%20Sonnenfaden.vrm",
+          "sha256": "c8830fdcc548e0fe47f31ce96119d41f7862d4dd66bbb9fb08f57f52bf93e30e",
+          "size_bytes": 14598592
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Liora Sonnenfaden (Blutelfenmagierin) mit kupferroten Wellen, langen Blutelfen-Ohren, smaragdgrünen Augen, karmesinrot-goldener Magierrobe, Rubinkragen und Spitzen-Schulterplatten (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Liora Sonnenfaden (Blood Elf mage) with copper-auburn waves, long Sin'dorei elf ears, emerald eyes, crimson-and-gold mage robe, ruby choker collar and layered winged pauldrons (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Лиоры Зонненфаден (магички эльфов крови) с медными волнами, длинными эльфийскими ушами, изумрудными глазами и багрово-золотым одеянием с наплечниками (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "リオラ・ゾンネンファーデン（ブラッドエルフの魔術師）の非公式 VRM 1.0 ファンモデル（銅色のウェーブヘア・長いエルフ耳・翠玉色の瞳・紅と金のローブ・ルビーの襟飾りと肩当て、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-vaelis-morgenpfad",
+      "kind": "vrm",
+      "name": "Vaelis Morgenpfad",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell im World-of-Warcraft-Universum (keine offizielle Blizzard-Figur); Marken- und Weltrechte liegen bei Blizzard Entertainment. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Vaelis Morgenpfad.vrm",
+      "files": [
+        {
+          "path": "Vaelis Morgenpfad.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Vaelis%20Morgenpfad.vrm",
+          "sha256": "d5c487779379699163a74023c69479da726b79f749430e7a9b9491f42b2a250c",
+          "size_bytes": 16024216
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Vaelis Morgenpfad (Blutelfenwaldläufer) mit langem goldenem Haar, spitzen Blutelfen-Ohren, smaragdgrünen Augen, rot-goldener Waldläufer-Rüstung samt Smaragd-Broschen und Rückenköcher mit Pfeilen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Vaelis Morgenpfad (Blood Elf ranger) with long golden hair, pointed Sin'dorei elf ears, emerald eyes, crimson-and-gold ranger coat with emerald gems and back arrow quiver (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Ваэлиса Моргенпфада (следопыта эльфов крови) с длинными золотыми волосами, эльфийскими ушами, изумрудными глазами, багрово-золотым костюмом и колчаном со стрелами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ヴァエリス・モルゲンプファート（ブラッドエルフのレンジャー）の非公式 VRM 1.0 ファンモデル（金色の長髪・長いエルフ耳・翠玉色の瞳・紅金の軽鎧と背中の矢筒、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-mira-daemmerfrost",
+      "kind": "vrm",
+      "name": "Mira Dämmerfrost",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell im World-of-Warcraft-Universum (keine offizielle Blizzard-Figur); Marken- und Weltrechte liegen bei Blizzard Entertainment. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Mira Dämmerfrost.vrm",
+      "files": [
+        {
+          "path": "Mira Dämmerfrost.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Mira%20D%C3%A4mmerfrost.vrm",
+          "sha256": "53e94fb421104e1c088adff9331f11bb5c8cf8e358d2faee689f382bfef1e7b2",
+          "size_bytes": 14161844
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Mira Dämmerfrost (Verlassenenmagierin) mit eingefallener aschgrauer Untotenhaut, kurzen menschlichen Ohren, gelb leuchtenden Augen, strähnigem violettem Haar, gezackten Bronze-Schulterplatten mit Saphir-Kernen und hohem Nekromantenkragen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Mira Dämmerfrost (Forsaken human mage) with gaunt corpse-ash skin, short human ears, glowing amber eyes, jagged tarnished-bronze and plum pauldrons with arcane sapphires, high collar and waist clasp (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Миры Деммерфрост (магички Отрекшихся) с пепельной неживой кожей, короткими человеческими ушами, жёлтыми глазами, высоким воротником и зубчатыми бронзово-сливовыми наплечниками с сапфирами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ミラ・デマーフロスト（フォーセイクンの魔術師）の非公式 VRM 1.0 ファンモデル（灰色の肌と短い人間の耳・琥珀色に光る瞳・高襟・青石を嵌めた古銅色の肩当てと星形腰留め、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "live2d-mao_pro",
       "kind": "live2d",
       "name": "Niziiro Mao (PRO)",

@@ -28,6 +28,7 @@
     "extensions": {
       "custom_title": "Verlassenenmagierin",
       "custom_avatar": "mira_daemmerfrost.png",
+      "custom_vrm": "vrm/Mira Dämmerfrost.vrm",
       "expressions": {
         "neutral": "expressions/mira_daemmerfrost/neutral.webp",
         "happy": "expressions/mira_daemmerfrost/happy.webp",

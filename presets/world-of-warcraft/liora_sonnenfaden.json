@@ -28,6 +28,7 @@
     "extensions": {
       "custom_title": "Blutelfenmagierin",
       "custom_avatar": "liora_sonnenfaden.png",
+      "custom_vrm": "vrm/Liora Sonnenfaden.vrm",
       "expressions": {
         "neutral": "expressions/liora_sonnenfaden/neutral.webp",
         "happy": "expressions/liora_sonnenfaden/happy.webp",

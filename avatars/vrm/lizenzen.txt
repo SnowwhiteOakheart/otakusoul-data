@@ -164,6 +164,24 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (elfenbeinhelle Kunsthaut mit Graphit- und Cyan-Gesichtsnähten, heller Trenchcoat, leuchtender cyanfarbener Kragenring und Bronze-Sternkompass-Anstecker).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
+27. **Liora Sonnenfaden.vrm** (VRM 1.0 — inoffizielles *World-of-Warcraft*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kupferrote Wellen, lange Blutelfen-Ohren, smaragdgrüne Augen, karmesinrot-goldene Magierrobe, Rubinkragen und geflügelte Schulterplatten).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+28. **Vaelis Morgenpfad.vrm** (VRM 1.0 — inoffizielles *World-of-Warcraft*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langes goldenes Haar, lange Blutelfen-Ohren, smaragdgrüne Augen, rot-goldener Waldläufer-Waffenrock mit Smaragd-Broschen und Rückenköcher).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+29. **Mira Dämmerfrost.vrm** (VRM 1.0 — inoffizielles *World-of-Warcraft*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (aschgraue Untotenhaut mit eingefallenen Wangen, kurze menschliche Ohren, gelbe Augen, strähnig-violettes Haar, gezackte Bronze-Schulterplatten mit Saphir-Orbs, hoher Kragen und Stern-Brosche).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
 ---
 
 ## Community-Modelle (VRoid Hub)

@@ -28,6 +28,7 @@
     "extensions": {
       "custom_title": "Blutelfenwaldläufer",
       "custom_avatar": "vaelis_morgenpfad.png",
+      "custom_vrm": "vrm/Vaelis Morgenpfad.vrm",
       "expressions": {
         "neutral": "expressions/vaelis_morgenpfad/neutral.webp",
         "happy": "expressions/vaelis_morgenpfad/happy.webp",

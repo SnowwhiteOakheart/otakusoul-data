@@ -1,8 +1,8 @@
 # 🎭 Offene VRM-1.0-Avatar-Produktion (VRoid Studio + Blender)
 
-> **Stand (17.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*):
+> **Stand (18.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*; Fan-Modelle mit Hinweis):
 > - Im App-Bundle (`OtakuSoul/assets/vrm/`): `Shiori Amane.vrm`, `Sota Minase.vrm`, `Lirwen.vrm`, `Faelion.vrm` (plus `Seed-san.vrm` als CC0-Testmodell).
-> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`), `Snowwhite Oakheart.vrm` (`vrm-snowwhite-oakheart`), `Mira Falk.vrm` (`vrm-mira-falk`), `Jonas Berg.vrm` (`vrm-jonas-berg`), `Leo Winter.vrm` (`vrm-leo-winter`), `Elias Hartmann.vrm` (`vrm-elias-hartmann`), `Noah Sommer.vrm` (`vrm-noah-sommer`), `Sami Rahman.vrm` (`vrm-sami-rahman`), `Vera Lenz.vrm` (`vrm-vera-lenz`), `Oskar Reed.vrm` (`vrm-oskar-reed`), `Nia Quill.vrm` (`vrm-nia-quill`), `Ada Kern.vrm` (`vrm-ada-kern`), `Ben Ortiz.vrm` (`vrm-ben-ortiz`), `Ruth Seidel.vrm` (`vrm-ruth-seidel`), `Mara Venn.vrm` (`vrm-mara-venn`), `Juno Serrat.vrm` (`vrm-juno-serrat`), `Saeli.vrm` (`vrm-saeli`), `Kian Rook.vrm` (`vrm-kian-rook`), `Dr. Idris Vale.vrm` (`vrm-idris-vale`), `IVO.vrm` (`vrm-ivo`).
+> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`), `Snowwhite Oakheart.vrm` (`vrm-snowwhite-oakheart`), `Mira Falk.vrm` (`vrm-mira-falk`), `Jonas Berg.vrm` (`vrm-jonas-berg`), `Leo Winter.vrm` (`vrm-leo-winter`), `Elias Hartmann.vrm` (`vrm-elias-hartmann`), `Noah Sommer.vrm` (`vrm-noah-sommer`), `Sami Rahman.vrm` (`vrm-sami-rahman`), `Vera Lenz.vrm` (`vrm-vera-lenz`), `Oskar Reed.vrm` (`vrm-oskar-reed`), `Nia Quill.vrm` (`vrm-nia-quill`), `Ada Kern.vrm` (`vrm-ada-kern`), `Ben Ortiz.vrm` (`vrm-ben-ortiz`), `Ruth Seidel.vrm` (`vrm-ruth-seidel`), `Mara Venn.vrm` (`vrm-mara-venn`), `Juno Serrat.vrm` (`vrm-juno-serrat`), `Saeli.vrm` (`vrm-saeli`), `Kian Rook.vrm` (`vrm-kian-rook`), `Dr. Idris Vale.vrm` (`vrm-idris-vale`), `IVO.vrm` (`vrm-ivo`), `Liora Sonnenfaden.vrm` (`vrm-liora-sonnenfaden`), `Vaelis Morgenpfad.vrm` (`vrm-vaelis-morgenpfad`), `Mira Dämmerfrost.vrm` (`vrm-mira-daemmerfrost`).
 > - Nachladen fehlender Hub-VRMs sowie Update-Fallback für bereits bearbeitete Starter-Karten in `OtakuSoul` steht unter **`B8`** in `OtakuSoul/roadmap.md`.
 
 ### Empfohlener Produktions-Workflow (Sammlungs-Batches à 3–5 Figuren)
@@ -36,8 +36,10 @@
 - [x] **Sci-Fi-Paket `sternenbruch` (6):**
   - [x] `Mara Venn`, `Juno Serrat`, `Saeli`, `Kian Rook`, `Dr. Idris Vale`
   - [x] `IVO` *(Android/Synthetik — Basis-Body aus VRoid + Blender-Kompass-Anstecker & optischer Kragenring)*
-- [ ] **Eigene Fan-Charaktere `world-of-warcraft` (3+2):**
-  - [ ] `Liora Sonnenfaden` (Blut-/Hochelfin), `Vaelis Morgenpfad` (Blutelf), `Mira Dämmerfrost` (Untote/Elfen-Look über blasse Hauttextur)
+- [x] **Eigene Fan-Charaktere `world-of-warcraft` (3+2):**
+  - [x] `Liora Sonnenfaden` *(Blutelfenmagierin — lange Elfenohren, karmesinrot-goldene Robe, Rubinkragen & Spitzen-Schulterplatten)*
+  - [x] `Vaelis Morgenpfad` *(Blutelfenwaldläufer — lange Elfenohren, rot-goldener Waffenrock, Smaragd-Broschen & Rückenköcher)*
+  - [x] `Mira Dämmerfrost` *(Verlassenenmagierin — aschgraue Untotenhaut, kurze Menschenohren, gezackte Bronze-Schulterplatten, hoher Kragen & Stern-Brosche)*
   - [ ] *Zurückgestellt (nicht direkt VRoid-tauglich, eigenes Blender-Sculpt nötig):* `Bo Wolkenkrug` (Pandaren), `Gromak Aschenfaust` (Orc)
 - *(Optional im separaten 18+-Repo `otakusoul-data-nsfw`: `Aoi Shirahama`, `Ren Kisaragi` — strikt ohne VRoid-Hub-Verknüpfung, nur eigene Originalmodelle)*
 
