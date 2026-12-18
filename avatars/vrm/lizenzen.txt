@@ -634,3 +634,16 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zierlichem Kinderkörper (~116 cm), violett-schwarzem Stufenbob, großen Kitsune-Fuchsohren, flauschigem Fuchsschwanz und weiß-karmesinrotem Miko-Kimono in Blender).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+
+95. **Albedo.vrm** (VRM 1.0 — inoffizielles *Overlord*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Overlord verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (tiefschwarzem bodenlangem Haar mit Ahoge, geschwungenen elfenbeinfarbenen Sukkubus-Hörnern, goldenem Spinnennetz-Schulterkragen, tiefschwarzen Gefiederflügeln an der Hüfte und weißem Seidenkleid in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+96. **Shalltear Bloodfallen.vrm** (VRM 1.0 — inoffizielles *Overlord*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Overlord verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silber-lavendelfarbenem Pferdeschwanz mit großer schwarz-karmesinrot gestreifter Schleife, viktorianischer Spitzenhaube, Rüschenkragen mit Bandschleife und schwarz-karmesinrotem Gotik-Ballkleid in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).

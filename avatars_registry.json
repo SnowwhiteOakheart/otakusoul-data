@@ -2708,6 +2708,58 @@
       }
     },
     {
+      "id": "vrm-albedo",
+      "kind": "vrm",
+      "name": "Albedo",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Overlord (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Albedo.vrm",
+      "files": [
+        {
+          "path": "Albedo.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Albedo.vrm",
+          "sha256": "9087cec013b5070b8153da2cd0bfb8bd1243dfa4fa5e978e69b2fbf7e250a6aa",
+          "size_bytes": 15597556
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Albedo aus Overlord mit langem tiefschwarzem Haar, geschwungenen Hörnern, goldenem Spinnennetz-Kragen, schwarzen Gefieder-Hüftflügeln und weißem Satin-Kleid (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Albedo from Overlord with waist-length jet-black hair and ahoge, curved ivory horns, gold spiderweb shoulder mantle, sweeping jet-black feathered hip wings, and pure-white satin gown (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Альбедо (Overlord) с длинными чёрными волосами, изогнутыми рогами, золотой паутинкой на плечах, чёрными перьевыми крыльями на бёдрах и белым шёлковым платьем (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "オーバーロードのアルベドの非公式 VRM 1.0 ファンモデル（黒髪ロングとアホ毛・象牙色の角・黄金の蜘蛛の巣襟飾り・腰の黒い羽根・純白のサテンドレス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-shalltear-bloodfallen",
+      "kind": "vrm",
+      "name": "Shalltear Bloodfallen",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Overlord (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Shalltear Bloodfallen.vrm",
+      "files": [
+        {
+          "path": "Shalltear Bloodfallen.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Shalltear%20Bloodfallen.vrm",
+          "sha256": "7bd8b6447fe1fb4c0d46a8fd8d5b260c7306f9b3eaae1d931759291abd3e5b2d",
+          "size_bytes": 14759236
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Shalltear Bloodfallen aus Overlord mit silbernem Pferdeschwanz, großer schwarz-roter Streifenschleife, viktorianischer Rüschenhaube und schwarz-karmesinrotem Gotik-Kleid (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Shalltear Bloodfallen from Overlord with pale silver-lavender ponytail, striped red-black hair bow, Victorian ruffled headdress, ribbon choker, and crimson-trimmed black gothic ball gown (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Шалти Бладфоллен (Overlord) с серебристым хвостом, полосатым бантом, викторианским чепцом, высоким воротником и чёрно-алым готическим платьем (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "オーバーロードのシャルティア・ブラッドフォールンの非公式 VRM 1.0 ファンモデル（銀髪ポニーテール・黒赤ストライプリボン・フリルボンネット・黒と深紅のゴシックドレス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",

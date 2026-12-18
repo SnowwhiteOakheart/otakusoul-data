@@ -136,7 +136,8 @@
         },
         "favorite": "tea",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Albedo.vrm"
     }
   }
 }
