@@ -118,7 +118,8 @@
         },
         "favorite": "apple",
         "disliked": "tea"
-      }
+      },
+      "custom_vrm": "vrm/Hatsune Miku.vrm"
     }
   }
 }

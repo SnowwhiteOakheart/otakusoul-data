@@ -1980,6 +1980,84 @@
       }
     },
     {
+      "id": "vrm-hatsune-miku",
+      "kind": "vrm",
+      "name": "Hatsune Miku",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Studio 39 / Vocaloid (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Hatsune Miku.vrm",
+      "files": [
+        {
+          "path": "Hatsune Miku.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Hatsune%20Miku.vrm",
+          "sha256": "08afad4afab166facaf79a95da5465c95e2f82b920990be10fe0b7e02dfd1f2c",
+          "size_bytes": 14342364
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Hatsune Miku mit bodenlangen türkisen Twin-Tails samt quadratischen Spangen, Headset mit Bügelmikrofon, silbergrauer Bluse, türkiser Krawatte und Stulpenärmeln (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Hatsune Miku with flowing turquoise twin-tails, square black-and-magenta hair ties, studio headset with boom mic, sleeveless silver-grey top, teal necktie and detached sleeves (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Хацунэ Мику с длинными бирюзовыми хвостами, квадратными заколками, гарнитурой с микрофоном, серебристой блузой, бирюзовым галстуком и нарукавниками (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "初音ミクの非公式 VRM 1.0 ファンモデル（長い青緑ツインテール・四角い髪留め・インカム付きヘッドセット・銀灰ノースリーブ・青緑ネクタイ・アームカバー付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-kagamine-rin",
+      "kind": "vrm",
+      "name": "Kagamine Rin",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Studio 39 / Vocaloid (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Kagamine Rin.vrm",
+      "files": [
+        {
+          "path": "Kagamine Rin.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Kagamine%20Rin.vrm",
+          "sha256": "2b2a137f1544ea046e36a0c24bbbdd8152c7d12cb2cf8f8e4924965930188bb8",
+          "size_bytes": 14813828
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Kagamine Rin mit kurzem blondem Bob, übergroßer weißer Kopfschleife, zwei weißen Haarspangen, Headset, weiß-schwarzem Matrosenoberteil mit gelbem Band und Shorts (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Kagamine Rin with short blond bob, oversized white ribbon bow, twin diagonal hair clips, white-yellow headphones, black-trimmed sailor blouse with yellow tie and shorts (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Кагамине Рин с коротким светлым каре, большим белым бантом, заколками, наушниками, белой матроской с жёлтым бантом и шортами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "鏡音リンの非公式 VRM 1.0 ファンモデル（金髪ボブ・大きな白いリボン・ヘアピン・白黒ヘッドホン・セーラー風トップスと黄リボン・ショートパンツ付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-megurine-luka",
+      "kind": "vrm",
+      "name": "Megurine Luka",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Studio 39 / Vocaloid (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Megurine Luka.vrm",
+      "files": [
+        {
+          "path": "Megurine Luka.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Megurine%20Luka.vrm",
+          "sha256": "5835c9b7448f642eb27a48f1ec9ab5d6a78563a42a6dedd69aed9b5608d7f97f",
+          "size_bytes": 15179932
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Megurine Luka mit langem rosa Haar, gold-cyanfarbenen Kopfhörern, schwarzem Kleid mit Goldborte, leuchtender Türkis-Brosche, Armstulpen und schwarzen Stiefeln (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Megurine Luka with long pastel pink hair, gold-and-cyan headphones, gold-piped black halter dress with glowing teal brooch, detached sleeves and black-gold boots (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Мегурине Луки с длинными розовыми волосами, золотистыми наушниками, чёрным платьем с золотой отделкой, бирюзовой брошью и нарукавниками (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "巡音ルカの非公式 VRM 1.0 ファンモデル（ピンクロングヘア・金と水色のヘッドホン・黒金のホルター衣装・胸の青いブローチ・アームカバー付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",

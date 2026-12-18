@@ -461,3 +461,22 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Spy x Family verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (pastellrosa Bob-Frisur mit kleinen schwarzen Gold-Hütchen und Ahoge, großen smaragdgrünen Augen sowie schwarzer Eden-Akademie-Schuluniform mit Goldborte und roter Schleife in Blender).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+
+67. **Hatsune Miku.vrm** (VRM 1.0 — inoffizielles *Studio 39 / Vocaloid*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (türkisfarbenen langen Twin-Tails mit schwarz-pinken Haarspangen, Studio-Headset mit Mikrofon, ärmelloser silbergrauer Bluse, türkisfarbener Krawatte, Faltenrock und langen Stulpenärmeln in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+68. **Kagamine Rin.vrm** (VRM 1.0 — inoffizielles *Studio 39 / Vocaloid*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem blondem Bob mit großer weißer Kopfschleife, weiß-gelbem Studio-Headset und zwei Haarspangen sowie ärmellosem Matrosentop mit gelber Krawatte und schwarzen Shorts in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+69. **Megurine Luka.vrm** (VRM 1.0 — inoffizielles *Studio 39 / Vocaloid*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem pastellrosa Haar, gold-cyanfarbenen Studio-Kopfhörern, goldberandetem schwarzem Neckholder-Kleid mit türkiser Oval-Brosche, Stulpenärmeln und goldverzierten Stiefeln in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).

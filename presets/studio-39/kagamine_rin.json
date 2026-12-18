@@ -113,7 +113,8 @@
         },
         "favorite": "apple",
         "disliked": "tea"
-      }
+      },
+      "custom_vrm": "vrm/Kagamine Rin.vrm"
     }
   }
 }
