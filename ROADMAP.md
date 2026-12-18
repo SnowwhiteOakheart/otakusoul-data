@@ -73,6 +73,10 @@
 
 ---
 
+## Snowwhite Oakheart · Flügelrig
+
+- [x] VRM 1.0 mit eigenem Flügelrig und zwei Federketten. Katalogversion 3 führt den Export und kennzeichnet die ursprüngliche Datei per Prüfsumme für die Aktualisierung im Hub. Der aktive Flügelschlag läuft im VRM-Viewer der App.
+
 ## Snowwhite Oakheart · 13.11.2026
 
 - Eigenständige Hub-Karte für die 29-jährige Cosplayerin und MMO-Spielerin. Drei Einstiege zwischen Werkstatt, Aion 2 und World of Warcraft: Forever, DE/EN/RU/JA, Stimmbeschreibung, Musik-Leitmotiv und 15 fotorealistische SFW-Emotionsporträts.
