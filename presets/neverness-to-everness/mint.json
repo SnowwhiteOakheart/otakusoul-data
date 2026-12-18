@@ -133,7 +133,8 @@
         },
         "favorite": "cake",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Mint.vrm"
     }
   }
 }

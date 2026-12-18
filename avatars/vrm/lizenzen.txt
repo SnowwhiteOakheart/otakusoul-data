@@ -517,3 +517,52 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem silbernem Wellenhaar, geschwungenen Obsidians-Hörnern mit Goldbändern und Rubin-Tropfen, Gold-Rubin-Tiara sowie schwarz-goldenem Gotik-Kleid mit Brustrubin in Blender).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+
+76. **Mint.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem türkisfarbenem Pferdeschwanz, schwarzen Katzenohren mit Katzen-Abzeichen, goldener Glöckchen-Kette, ärmelloser weißer Korsettbluse, Faltenrock und Katzen-Umhängetasche in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+77. **Iroi.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (minzgrün-silbernem Langhaar, geschwungenen schwarzen Widderhörnern mit Magenta-Innenseite, langen hängenden Ziegenohren und weiß-magentafarbenem Futurismus-Kleid in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+78. **Lacrimosa.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zweigeteiltem schwarz-weißem Bob, kleinem rotem Hörnchen, roter X-Spange, weißen Schleifen sowie kurzer roter Bomberjacke über weißer Rüschenbluse mit Korsett und schwarzem Faltenrock in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+79. **Nanally Colucci.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (leuchtend magentapinkem Langhaar, runder Brille, schwarzen Katzenohren und Katzenschwanz sowie schwarz-pinker Kurzjacke über weißer Bluse mit Krawatte und pinkem Faltenrock in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+80. **Linko.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem pinkem Haar mit Seitendutt, rundem schwarz-magentafarbenem Ohren-Haarreif mit Kopfhörern, türkis-weiß-pinker Streetwear-Jacke über schwarzem Top und schwarzen Shorts in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+81. **Esper Zero (Female).vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silbergrauem Bob mit schwarzem Haarreif und Ahoge, weißem Hemd mit Lavendel-Krawatte, kurzem schwarzem Bolero, Faltenrock und Beinriemen in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+82. **Esper Zero (Male).vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zerzaustem Silberhaar, offenem dunklem Einsatzmantel über weißem Hemd mit Lavendel-Krawatte, taktischen Brustgurten und schwarzer Einsatzhose in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+83. **Shinku.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem schwarzem Haar mit karmesinrotem Unterglanz, facettierten Drachenhörnern, spitzen Ohren, Drachenschwanz sowie offener weißer Kampfjacke mit schwarzem Bandeau und roten Shorts in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).

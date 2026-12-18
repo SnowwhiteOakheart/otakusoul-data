@@ -141,7 +141,8 @@
         },
         "favorite": "apple",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Linko.vrm"
     }
   }
 }

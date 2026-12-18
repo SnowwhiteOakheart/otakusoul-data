@@ -133,7 +133,8 @@
         },
         "favorite": "tea",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Iroi.vrm"
     }
   }
 }

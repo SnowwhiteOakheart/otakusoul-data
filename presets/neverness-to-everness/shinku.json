@@ -140,7 +140,8 @@
         },
         "favorite": "tea",
         "disliked": "apple"
-      }
+      },
+      "custom_vrm": "vrm/Shinku.vrm"
     }
   }
 }

@@ -2214,6 +2214,214 @@
       }
     },
     {
+      "id": "vrm-mint",
+      "kind": "vrm",
+      "name": "Mint",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Neverness to Everness (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Mint.vrm",
+      "files": [
+        {
+          "path": "Mint.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Mint.vrm",
+          "sha256": "44e10d5d645fe94fb188d98882baa14112c499e86bcb784d4edb383f74e7d79b",
+          "size_bytes": 14871920
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Mint aus Neverness to Everness mit türkisfarbenem Pferdeschwanz, Katzenohren, Glöckchen-Halsband, ärmelloser Korsettbluse, Minirock und Katzen-Umhängetasche (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Mint from Neverness to Everness with high turquoise ponytail, cat ears with kitty badge, gold bell choker, sleeveless white-and-corset shirt, pleated skirt, and cat pouch (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Минт (Neverness to Everness) с бирюзовым хвостом, кошачьими ушками, ошейником с бубенчиком, белой блузой с корсетом и сумочкой-котом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Neverness to Everness のミントの非公式 VRM 1.0 ファンモデル（青緑ポニーテール・猫耳と猫バッジ・鈴付きチョーカー・白いコルセット風シャツ・猫ポーチ付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-iroi",
+      "kind": "vrm",
+      "name": "Iroi",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Neverness to Everness (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Iroi.vrm",
+      "files": [
+        {
+          "path": "Iroi.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Iroi.vrm",
+          "sha256": "4845588a4a08692da3e1ed1a636913778d606e51ec936d3d8d15977252a7f0a1",
+          "size_bytes": 16803696
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Iroi aus Neverness to Everness mit minzsilbernem Haar, schwarz-magenta Widderhörnern, hängenden Ziegenohren und weiß-magentafarbenem Futurismus-Outfit (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Iroi from Neverness to Everness with pastel mint-silver hair, black-and-magenta ram horns, drooping goat ears, and white-and-magenta futuristic dress (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Ирой (Neverness to Everness) с мятно-серебристыми волосами, чёрно-пурпурными рогами, висячими ушками и бело-розовым нарядом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Neverness to Everness のイロイの非公式 VRM 1.0 ファンモデル（ミント銀髪・黒とマゼンタの羊角・垂れ耳・白とマゼンタの未来風衣装、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-lacrimosa",
+      "kind": "vrm",
+      "name": "Lacrimosa",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Neverness to Everness (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Lacrimosa.vrm",
+      "files": [
+        {
+          "path": "Lacrimosa.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Lacrimosa.vrm",
+          "sha256": "fc80e0cd844284482b1a4ce9dd62ea5ce6f62b697b7ffaf23a384b3c79f98f36",
+          "size_bytes": 15801188
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Lacrimosa aus Neverness to Everness mit zweigeteiltem schwarz-weißem Bob, rotem Mini-Horn, weißen Haarschleifen und roter Bomberjacke über Korsettrock (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Lacrimosa from Neverness to Everness with split white-and-black bob, tiny red mini-horn, X-clip, twin white bows, crimson bomber jacket, and corset skirt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Лакримозы (Neverness to Everness) с чёрно-белым каре, красным рожком, белыми бантами, красным бомбером и корсетной юбкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Neverness to Everness のラクリモサの非公式 VRM 1.0 ファンモデル（白黒ツートンボブ・小さな赤い角・白いリボン・赤いジャケットとコルセットスカート、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-nanally-colucci",
+      "kind": "vrm",
+      "name": "Nanally Colucci",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Neverness to Everness (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Nanally Colucci.vrm",
+      "files": [
+        {
+          "path": "Nanally Colucci.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Nanally%20Colucci.vrm",
+          "sha256": "fc17438e45402f9a786737971bc58881ff16e723c4d526bba023f53f4df88dd3",
+          "size_bytes": 16101628
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Nanally Colucci aus Neverness to Everness mit magentapinkem Haar, runder Brille, schwarzen Katzenohren und Schwanz sowie pinkem Faltenrock und Kurzblazer (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Nanally Colucci from Neverness to Everness with vibrant magenta-pink hair, round glasses, black cat ears and tail, cropped black-pink blazer, tie, and hot-pink pleated skirt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Наналли Колуччи (Neverness to Everness) с малиновыми волосами, круглыми очками, кошачьими ушками, хвостом, пиджаком и розовой юбкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Neverness to Everness のナナリー・コルッチの非公式 VRM 1.0 ファンモデル（ピンクロングヘア・丸眼鏡・黒猫耳と尻尾・黒ピンクジャケット・ホットピンクのプリーツスカート、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-linko",
+      "kind": "vrm",
+      "name": "Linko",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Neverness to Everness (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Linko.vrm",
+      "files": [
+        {
+          "path": "Linko.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Linko.vrm",
+          "sha256": "4607810a8f53af889520ec67d5a43ef89484bf9d71682febdc7177c0cc059bef",
+          "size_bytes": 15335320
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Linko aus Neverness to Everness mit pinkem Stufenhaar, rundem Ohren-Haarreif mit Studio-Kopfhörern und türkis-pinker Streetwear-Jacke (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Linko from Neverness to Everness with short pink hair, side bun, circular black-magenta ear headband and headphones, teal-white-pink jacket, black top, and shorts (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Линко (Neverness to Everness) с короткими розовыми волосами, пучком, круглым ободком с ушками, наушниками и бирюзово-розовой курткой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Neverness to Everness のリンコの非公式 VRM 1.0 ファンモデル（ピンクショート・サイドお団子・丸耳カチューシャとヘッドホン・青緑とピンクのジャケット・ショートパンツ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-esper-zero-female",
+      "kind": "vrm",
+      "name": "Esper Zero (Female)",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Neverness to Everness (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Esper Zero (Female).vrm",
+      "files": [
+        {
+          "path": "Esper Zero (Female).vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Esper%20Zero%20%28Female%29.vrm",
+          "sha256": "5f1f1c98b5fb6ac0271b4868078990367e2301ea46c103a8d578f7cc1f964401",
+          "size_bytes": 16489924
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Esper Zero (Female) aus Neverness to Everness mit silbergrauem Bob, schwarzem Haarreif, weißer Bluse samt Lavendel-Krawatte, kurzem Bolero und Faltenrock (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Esper Zero (Female) from Neverness to Everness with silver-grey bob, black studded headband, cropped black bolero over white shirt with lavender necktie, pleated skirt, and thigh strap (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Эспер Зеро (Female) (Neverness to Everness) с серебристым каре, чёрным ободком, укороченным болеро, белой рубашкой с лавандовым галстуком и юбкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Neverness to Everness のエスパーゼロ（女）の非公式 VRM 1.0 ファンモデル（銀灰ボブ・黒カチューシャ・ショートボレロ・白シャツとラベンダーネクタイ・プリーツスカート、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-esper-zero-male",
+      "kind": "vrm",
+      "name": "Esper Zero (Male)",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Neverness to Everness (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Esper Zero (Male).vrm",
+      "files": [
+        {
+          "path": "Esper Zero (Male).vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Esper%20Zero%20%28Male%29.vrm",
+          "sha256": "d6efc968765181bc2da9b77fba6f1ebc8b3be05ebb786e5f7dfc28a196b2521b",
+          "size_bytes": 15648996
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Esper Zero (Male) aus Neverness to Everness mit zerzaustem Silberhaar, dunklem Mantel, Lavendel-Krawatte und taktischen Gurtbeschlägen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Esper Zero (Male) from Neverness to Everness with tousled silver hair, dark tactical coat, white collared shirt, lavender necktie, harness straps, and dark trousers (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Эспер Зеро (Male) (Neverness to Everness) со взъерошенными серебряными волосами, тёмным плащом, лавандовым галстуком и тактическими ремнями (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Neverness to Everness のエスパーゼロ（男）の非公式 VRM 1.0 ファンモデル（銀髪ショート・黒いタクティカルコート・白シャツとラベンダーネクタイ・ベルト装飾、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-shinku",
+      "kind": "vrm",
+      "name": "Shinku",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Neverness to Everness (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Shinku.vrm",
+      "files": [
+        {
+          "path": "Shinku.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Shinku.vrm",
+          "sha256": "f07a85497cce2689620bccbbfc76c179fac22852ff401fd14de8cdeca0768023",
+          "size_bytes": 16083448
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Shinku aus Neverness to Everness mit langem schwarz-rotem Haar, facettierten Drachenhörnern, Drachenschwanz, weißer Kampfjacke und roten Shorts (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Shinku from Neverness to Everness with long black-crimson hair, faceted glowing dragon horns, pointed ears, scaled dragon tail, cropped white jacket, and crimson shorts (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Синку (Neverness to Everness) с длинными чёрно-алыми волосами, драконьими рогами, хвостом, белой курткой и красными шортами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Neverness to Everness のシンクの非公式 VRM 1.0 ファンモデル（黒赤ロングヘア・竜角と竜尾・白いジャケット・クリムゾンのショートパンツ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",
