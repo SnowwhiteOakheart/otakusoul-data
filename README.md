@@ -565,7 +565,7 @@ The repository's [LICENSE](LICENSE) specifies **GNU GPL v3.0 only (`GPL-3.0-only
 | Recommended language models | Per-model terms, separate from this repository; weights are not included | [Desktop catalog](recommended_models.json), [mobile catalog](recommended_models_mobile.json); consult each linked model card |
 | Optional 5e rule references | The app's SRD 5.1 material is attributed under CC BY 4.0 | Wizards of the Coast LLC; see [repository notices](LICENSE) and the [app's SRD data](https://github.com/SnowwhiteOakheart/OtakuSoul/tree/main/presets/srd5) |
 
-The model catalog explicitly records **Rocinante-X 12B** and **Cydonia 24B v4.3** with an **unknown license**. Their base-model licenses are not presented as permission for the fine-tuned releases. Check each model's own terms before using or redistributing its weights.
+The model catalog explicitly records **Rocinante-X 12B**, **Cydonia 24B v4.3** and **Orion 26B-A4B v1.1** with an **unknown license**. Their base-model licenses are not presented as permission for the fine-tuned releases. Check each model's own terms before using or redistributing its weights.
 
 Piapro character credits: **Hatsune Miku** and **Kagamine Rin**, © Crypton Future Media, Inc. 2007; **Megurine Luka**, © Crypton Future Media, Inc. 2009. Based on works at [piapro.net/license](https://piapro.net/license), with [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/) notices. The official illustration license does not automatically cover music, voice recordings or other creators' artwork.
 
