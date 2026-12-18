@@ -1694,6 +1694,110 @@
       }
     },
     {
+      "id": "vrm-asuna-yuuki",
+      "kind": "vrm",
+      "name": "Asuna Yuuki",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sword Art Online (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Asuna Yuuki.vrm",
+      "files": [
+        {
+          "path": "Asuna Yuuki.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Asuna%20Yuuki.vrm",
+          "sha256": "ac8adbe0d0f3bcd701c6310b2786bbd00badd0f1c63cc38b6fb5b9c2077f2236",
+          "size_bytes": 16637020
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Asuna Yuuki mit langem kastanienbraunem Haar, geflochtenem Haarkranz, rot-weißer Uniform der Ritter des Blutschwurs, Armbändern und Rapier Lambent Light an der Hüfte (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Asuna Yuuki with long chestnut hair, braided half-up crown, crimson-and-white Knights of the Blood Oath uniform, arm straps and Lambent Light rapier scabbard at her hip (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Асуны Юки с длинными каштановыми волосами, плетёным венцом, красно-белой формой Рыцарей Крови и рапирой Сияющий свет на поясе (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "アスナ（結城明日奈）の非公式 VRM 1.0 ファンモデル（栗色のロングヘアと編み込み、紅白の血盟騎士団制服、腰のランベントライト細剣付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-kirito",
+      "kind": "vrm",
+      "name": "Kirito",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sword Art Online (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Kirito.vrm",
+      "files": [
+        {
+          "path": "Kirito.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Kirito.vrm",
+          "sha256": "75c633b229c37ed70f1897252dd0e7834fa4cedc2c4181cbea1fb01bf25a4736",
+          "size_bytes": 16734784
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Kirito mit zerzaustem schwarzem Haar, mattschwarzem Mantel mit silbernen Borten, diagonalem Brustgurt mit Dreiring-Schnalle und Breitschwert Elucidator auf dem Rücken (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Kirito with tousled black hair, matte black coat with crisp silver piping, diagonal harness strap with tri-ring buckle and Elucidator sword slung across his back (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Кирито с чёрными вихрастыми волосами, чёрным плащом с серебристой окантовкой, диагональной портупеей и мечом Элюсидатор за спиной (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "キリト（桐ヶ谷和人）の非公式 VRM 1.0 ファンモデル（黒の黒衣剣士コートと銀ライン、胸の3連バックルベルト、背中のエリュシデータ大剣付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-lisbeth",
+      "kind": "vrm",
+      "name": "Lisbeth",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sword Art Online (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Lisbeth.vrm",
+      "files": [
+        {
+          "path": "Lisbeth.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Lisbeth.vrm",
+          "sha256": "5a61c2d816f4a28d46caa4b250d7ce9371ebfd028077ffa51fd03af2a7aa01e2",
+          "size_bytes": 15292236
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Lisbeth mit kurzem rosa Haar und weißer Spange, weinrotem Schmiedekleid mit weißer Schürze, rot-goldener Halsschleife und braunem Werkzeuggürtel mit Tasche (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Lisbeth with short pink bob and white hairpin, burgundy puff-sleeve smithing dress with white apron, crimson-and-gold neck bow and brown leather tool belt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Лисбет с короткой розовой стрижкой и заколкой, бордовым платьем кузнеца с белым передником, бантом на шее и кожаным поясом с сумкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "リズベット（篠崎里香）の非公式 VRM 1.0 ファンモデル（ピンクボブと白いヘアピン、深紅のエプロンドレス、赤金リボン、腰の革製ツールベルト付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-klein",
+      "kind": "vrm",
+      "name": "Klein",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sword Art Online (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Klein.vrm",
+      "files": [
+        {
+          "path": "Klein.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Klein.vrm",
+          "sha256": "1a8c02012053a71f8f7e5885b394c877a9e07a80c616f8f15fcc0eae102ffbb9",
+          "size_bytes": 15514328
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Klein mit rostbraunem Stachelhaar, Kinnbart-Stoppeln, rotem Hachimaki-Stirnband, rotem Samurai-Brustpanzer samt Schulterplatten und Katana an der Hüfte (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Klein with spiky russet hair, chin stubble, red-and-cream hachimaki headband, crimson samurai chestplate and shoulder pauldrons with katana at his waist (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Кляйна с рыже-каштановыми волосами, щетиной, красной повязкой хатимаки, самурайским нагрудником и наплечниками, а также катаной на поясе (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "クライン（壺井遼太郎）の非公式 VRM 1.0 ファンモデル（赤茶の逆立て髪・無精髭・赤い鉢巻・紅の胴丸と大袖鎧・腰の刀付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",

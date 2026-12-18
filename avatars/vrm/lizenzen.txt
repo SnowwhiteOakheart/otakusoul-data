@@ -392,3 +392,28 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
    - Ersteller / Creator: VRoid Hub Modell 3661778864028306547
    - VRoid Hub: https://hub.vroid.com/en/characters/3990471198787218878/models/3661778864028306547
    - Lizenz / Bedingungen: Weiterverbreitung untersagt (`redistribution: disallow`), Modifikation untersagt (`modification: disallow`), nur nicht-kommerzielle Nutzung. Nur Direkt-Download über VRoid Hub.
+
+
+56. **Asuna Yuuki.vrm** (VRM 1.0 — inoffizielles *Sword Art Online*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem kastanienbraunem Haar mit geflochtener Halbkronen-Tresse, rot-weißer Ritter-des-Blutschwurs-Uniform mit Goldborte, Kreuz-Armbändern und Rapier Lambent Light an der Hüfte in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+57. **Kirito.vrm** (VRM 1.0 — inoffizielles *Sword Art Online*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zerzaustem schwarzem Haar, mattschwarzem Mantel mit silberweißer Paspelierung, diagonalem Brustgurt mit Dreiring-Schnalle und dem Breitschwert Elucidator auf dem Rücken in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+58. **Lisbeth.vrm** (VRM 1.0 — inoffizielles *Sword Art Online*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem rosa Bob mit weißer Haarspange, weinrotem Puffärmel-Kleid mit weißer Schürze, rot-goldener Halsschleife, Armband und braunem Schmiede-Werkzeuggürtel in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+59. **Klein.vrm** (VRM 1.0 — inoffizielles *Sword Art Online*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (stacheligem rostbraunem Haar, Kinnbart-Stoppeln, rotem Hachimaki-Stirnband mit weißem Streifen, oliv-anthrazitfarbenem Kosode, roter Samurai-Rüstung mit Rautenwappen und Katana in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).

@@ -136,7 +136,8 @@
         },
         "favorite": "cake",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Lisbeth.vrm"
     }
   }
 }
