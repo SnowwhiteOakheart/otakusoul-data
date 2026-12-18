@@ -1902,6 +1902,84 @@
       }
     },
     {
+      "id": "vrm-yor-forger",
+      "kind": "vrm",
+      "name": "Yor Forger",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Spy x Family (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Yor Forger.vrm",
+      "files": [
+        {
+          "path": "Yor Forger.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Yor%20Forger.vrm",
+          "sha256": "b3ef943c42936820c84dd2ecc9e83b2b015c0510222c7114ada60c5405120485",
+          "size_bytes": 14923548
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Yor Forger mit schwarzem Haar samt Zopfdutt, goldenem Rosen-Haarreif, Tropfen-Ohrringen, langen schwarzen Handschuhen, schwarzem Kleid mit rotem Unterrock und goldverzierten Stiefeln (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Yor Forger with jet-black braided chignon, gold rose headband with stiletto pins, gold drop earrings, long gloves, black-and-gold halter dress with crimson lining and gold-filigree boots (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Йор Форджер с чёрным пучком, золотым обручем с розами, длинными перчатками, чёрным платьем с алой подкладкой и сапогами с золотой отделкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ヨル・フォージャーの非公式 VRM 1.0 ファンモデル（黒髪のお団子・金の薔薇カチューシャと簪・いばら姫風の黒金ドレス・金装飾ブーツ付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-loid-forger",
+      "kind": "vrm",
+      "name": "Loid Forger",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Spy x Family (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Loid Forger.vrm",
+      "files": [
+        {
+          "path": "Loid Forger.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Loid%20Forger.vrm",
+          "sha256": "533e622780e85eddfc422f04690513074a7c6ac979fba892eb830bae7ff2762a",
+          "size_bytes": 15185716
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Loid Forger mit kurzem blondem Haar, eisblauen Augen, salbeigrünem Dreiteiler-Anzug samt Weste, weißem Einstecktuch, roter Krawatte und goldener Reversnadel (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Loid Forger with neat layered blond hair, ice-blue eyes, sage-olive three-piece suit with matching waistcoat, crisp pocket square, crimson necktie and gold WISE lapel pin (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Лойда Форджера со светлыми волосами, серо-зелёным костюмом-тройкой, белым платком, красным галстуком и золотым значком на лацкане (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ロイド・フォージャーの非公式 VRM 1.0 ファンモデル（金髪ショート・氷青の瞳・若草色のスリーピーススーツ・赤いネクタイ・胸のWISEピンバッジ付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-anya-forger",
+      "kind": "vrm",
+      "name": "Anya Forger",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Spy x Family (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Anya Forger.vrm",
+      "files": [
+        {
+          "path": "Anya Forger.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Anya%20Forger.vrm",
+          "sha256": "93a54cf632c8287e55bbb8b619e4e9406e6402ce386e4fa6019235cc1b145c1b",
+          "size_bytes": 14673672
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Anya Forger in kleiner Kinderproportion (~119 cm) mit rosa Bob, zwei typischen schwarz-goldenen Haarkegeln, smaragdgrünen Augen und goldverzierter Eden-Schuluniform (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Anya Forger in petite child proportions (~119 cm) with pastel pink bob, twin black-and-gold hair cones, bright green eyes and gold-trimmed Eden Academy uniform (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Ани Форджер (~119 см) с розовым каре, чёрно-золотыми рожками-заколками, зелёными глазами и чёрно-золотой формой академии Эдем (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "アーニャ・フォージャーの非公式 VRM 1.0 ファンモデル（約119cmの小柄体型・桜色ボブと黒金の髪飾り・エメラルドの瞳・イーデン校制服付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",

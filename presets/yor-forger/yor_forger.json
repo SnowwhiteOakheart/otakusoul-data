@@ -144,7 +144,8 @@
         },
         "favorite": "tea",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Yor Forger.vrm"
     }
   }
 }

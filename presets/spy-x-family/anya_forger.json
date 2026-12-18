@@ -131,7 +131,8 @@
         },
         "favorite": "cake",
         "disliked": "tea"
-      }
+      },
+      "custom_vrm": "vrm/Anya Forger.vrm"
     }
   }
 }

@@ -135,7 +135,8 @@
         },
         "favorite": "tea",
         "disliked": "apple"
-      }
+      },
+      "custom_vrm": "vrm/Loid Forger.vrm"
     }
   }
 }
