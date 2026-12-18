@@ -134,7 +134,8 @@
         },
         "favorite": "tea",
         "disliked": "apple"
-      }
+      },
+      "custom_vrm": "vrm/Yue.vrm"
     }
   }
 }

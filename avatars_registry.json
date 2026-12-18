@@ -2058,6 +2058,162 @@
       }
     },
     {
+      "id": "vrm-cosmos",
+      "kind": "vrm",
+      "name": "Cosmos",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sakura Succubus 3 (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Cosmos.vrm",
+      "files": [
+        {
+          "path": "Cosmos.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Cosmos.vrm",
+          "sha256": "744b3d0e8d86adab5646738fe5ed41ac28f5d7be6424207c1623bf835f1c8218",
+          "size_bytes": 15137056
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Cosmos aus Sakura Succubus 3 mit rosafarbenem Haar, Katzenohren, weißem Maid-Haarreif, Pfoten-Spange und schwarz-weißem Dienstmädchenkleid (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Cosmos from Sakura Succubus 3 with wavy pink bob, fluffy cat ears, white maid frill headband, paw hair clip, and black-and-white maid dress (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Космос (Sakura Succubus 3) с розовым каре, кошачьими ушками, белым кружевным ободком, заколкой-лапкой и чёрно-белым платьем горничной (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Sakura Succubus 3 のコスモスの非公式 VRM 1.0 ファンモデル（ピンクボブ・猫耳・白いフリルカチューシャ・肉球ヘアピン・メイド服、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-ayu-ikue",
+      "kind": "vrm",
+      "name": "Ayu Ikue",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sakura Succubus 3 (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Ayu Ikue.vrm",
+      "files": [
+        {
+          "path": "Ayu Ikue.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Ayu%20Ikue.vrm",
+          "sha256": "5b44a272284a9a9679bbb9f519faa5744aa4c8319af52e942940e5cee5d84c67",
+          "size_bytes": 15366068
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Ayu Ikue aus Sakura Succubus 3 mit hellblonden Zwillingszöpfen, rosa Schleifen, elfenbeinfarbenen Widderhörnern und rosa Idol-Kleid samt hellblauer Schleife (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Ayu Ikue from Sakura Succubus 3 with blond twin-tails, pastel pink bows, curved ivory ram horns, and pink dessert idol dress with light-blue chest bow (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Аю Икуэ (Sakura Succubus 3) со светлыми хвостиками, розовыми бантами, бараньими рожками и розовым платьем идола с голубым бантом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Sakura Succubus 3 の育江あゆの非公式 VRM 1.0 ファンモデル（金髪ツインテール・ピンクのリボン・白い羊角・ピンクのアイドルドレスと水色リボン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-marina-wakatsuki",
+      "kind": "vrm",
+      "name": "Marina Wakatsuki",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sakura Succubus 3 (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Marina Wakatsuki.vrm",
+      "files": [
+        {
+          "path": "Marina Wakatsuki.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Marina%20Wakatsuki.vrm",
+          "sha256": "b3955b141861cc2cbf261d68ddff4c5fad87b6ce3e2c2415719761f472b1feff",
+          "size_bytes": 15069244
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Marina Wakatsuki aus Sakura Succubus 3 mit langem dunklem Haar, bernsteinfarbenen Augen, schwarzen Dämonenhörnern und schwarzem Business-Anzug über cremefarbener Bluse (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Marina Wakatsuki from Sakura Succubus 3 with long dark espresso hair, amber eyes, glossy black demon horns, matte-black business blazer, and cream blouse (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Марины Вакацуки (Sakura Succubus 3) с длинными тёмными волосами, янтарными глазами, чёрными рогами, деловым пиджаком и кремовой блузкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Sakura Succubus 3 の若月マリナの非公式 VRM 1.0 ファンモデル（黒ロングヘア・琥珀色の瞳・艶やかな黒の悪魔角・黒のビジネススーツとクリーム色ブラウス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-hazel-williams",
+      "kind": "vrm",
+      "name": "Hazel Williams",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sakura Succubus 3 (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Hazel Williams.vrm",
+      "files": [
+        {
+          "path": "Hazel Williams.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Hazel%20Williams.vrm",
+          "sha256": "306e9c322d9637205332bb38230d8e0ec96e359bcd180c7503612f06a896d219",
+          "size_bytes": 13141596
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Hazel Williams aus Sakura Succubus 3 mit sonnengebräunter Haut, hohem Pferdeschwanz, kurzen Elfenbein-Hörnern und weißem Tennis-Outfit mit Marinekragen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Hazel Williams from Sakura Succubus 3 with sun-kissed tan skin, honey-brown ponytail, green eyes, short ivory horns, and navy-trimmed white tennis outfit (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Хейзел Уильямс (Sakura Succubus 3) с загорелой кожей, высоким хвостом, короткими рожками и белой теннисной формой с синей отделкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Sakura Succubus 3 のヘイゼル・ウィリアムズの非公式 VRM 1.0 ファンモデル（日焼け肌・ポニーテール・短い象牙色の角・白と紺ラインのテニスウェア、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-hifumi-yamamoto",
+      "kind": "vrm",
+      "name": "Hifumi Yamamoto",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sakura Succubus 3 (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Hifumi Yamamoto.vrm",
+      "files": [
+        {
+          "path": "Hifumi Yamamoto.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Hifumi%20Yamamoto.vrm",
+          "sha256": "54d45171e739806b01749cf2419df370e79c6c6f633d72cfc0267f608a06d06b",
+          "size_bytes": 15803160
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Hifumi Yamamoto aus Sakura Succubus 3 mit schwarzem Langhaar, elfenbeinfarbenen Oni-Hörnern und karmesinrot-goldenem Kirschblüten-Kimono samt dunkelgrünem Obi (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Hifumi Yamamoto from Sakura Succubus 3 with long sleek black hair, upward ivory oni horns, and crimson-gold sakura kimono with dark forest-green obi sash (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Хифуми Ямамото (Sakura Succubus 3) с длинными чёрными волосами, рожками они и малиново-золотым кимоно с сакурой и тёмно-зелёным оби (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Sakura Succubus 3 の山本ひふみの非公式 VRM 1.0 ファンモデル（黒髪ロング・上向きの一対の鬼角・深紅と金の桜着物・深緑の帯、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-yue",
+      "kind": "vrm",
+      "name": "Yue",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sakura Succubus 3 (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Yue.vrm",
+      "files": [
+        {
+          "path": "Yue.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Yue.vrm",
+          "sha256": "416f35f82227adc754cbfe4a8fe319bcc234f5174e930462b59ca62a1695843e",
+          "size_bytes": 16075124
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Yue aus Sakura Succubus 3 mit welligem Silberhaar, goldverzierten Obsidians-Hörnern, Rubin-Tiara und schwarz-goldenem Gotik-Gewand samt Rubinanhänger (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Yue from Sakura Succubus 3 with wavy silver hair, gold-banded obsidian horns, ruby tiara crest, drop earrings, and black-and-gold gothic gown with crimson ruby pendant (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Юэ (Sakura Succubus 3) с волнистыми серебряными волосами, обсидиановыми рогами с золотом и рубинами, тиарой и чёрно-золотым готическим платьем (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "Sakura Succubus 3 のユエの非公式 VRM 1.0 ファンモデル（ウェーブ銀髪・金とルビー装飾の黒角・ティアラ・ルビーのピアス・黒金のゴシックドレスと胸元のルビー、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",
