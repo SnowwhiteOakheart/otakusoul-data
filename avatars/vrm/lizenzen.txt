@@ -279,6 +279,31 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (warmbraunem welligem Haar, runder roter Brille, cremefarbenem Hemd und espressobrauner LycoReco-Caféschürze in Blender).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
+
+46. **Okabe Rintarou.vrm** (VRM 1.0 — inoffizielles *Steins;Gate*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (hochgekämmtem zerzaustem dunkelbraunem Haar, leichtem Kinnbart, grauem T-Shirt, weißem Laborkittel mit rotem Kugelschreiber in der Brusttasche und dunkler Stoffhose in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+47. **Mayuri Shiina.vrm** (VRM 1.0 — inoffizielles *Steins;Gate*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem abgestuftem schwarzem Haar, himmelblauen Augen, hellblauem Sommerkleid mit Puffärmeln, Taillenschleife und breitem Sonnenhut mit Band und Blüte in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+48. **Suzuha Amane.vrm** (VRM 1.0 — inoffizielles *Steins;Gate*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kastanienbraunen geflochtenen Vorderzöpfen, offener Khaki-Jacke mit Ärmeltasche, schwarzem Shirt, dunklen Shorts und Ledergürtel in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+49. **Itaru Hashida.vrm** (VRM 1.0 — inoffizielles *Steins;Gate*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kräftiger Statur, struppigem braunem Haar, eckiger Brille, senfgelber Baseballcap mit Roboter-Emblem, olivgrünem T-Shirt und dunkler Cargohose in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
 ---
 
 ## Community-Modelle (VRoid Hub)

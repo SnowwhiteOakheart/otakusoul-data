@@ -1434,6 +1434,110 @@
       }
     },
     {
+      "id": "vrm-okabe-rintarou",
+      "kind": "vrm",
+      "name": "Okabe Rintarou",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Steins;Gate (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Okabe Rintarou.vrm",
+      "files": [
+        {
+          "path": "Okabe Rintarou.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Okabe%20Rintarou.vrm",
+          "sha256": "e3990602ae7b4a5029446567cd24a2660a61395c5cf8ba029bc200f08abe4cd5",
+          "size_bytes": 15211244
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Okabe Rintarou mit zerzaustem dunkelbraunem Haar, leichtem Kinnbart, grauem T-Shirt, weißem Laborkittel mit rotem Kugelschreiber in der Brusttasche und dunkler Hose (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Okabe Rintarou with tousled dark-brown hair, light chin stubble, heather-grey crew tee, crisp white lab coat with red pocket pen and dark slacks (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Ринтаро Окабэ с растрёпанными тёмно-каштановыми волосами, лёгкой щетиной, серой футболкой, белым лабораторным халатом с красной ручкой в нагрудном кармане и тёмными брюками (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "岡部倫太郎の非公式 VRM 1.0 ファンモデル（無造作な黒茶髪・うっすら無精髭・グレーTシャツ・胸ポケットの赤ペン付き白衣・黒スラックス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-mayuri-shiina",
+      "kind": "vrm",
+      "name": "Mayuri Shiina",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Steins;Gate (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Mayuri Shiina.vrm",
+      "files": [
+        {
+          "path": "Mayuri Shiina.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Mayuri%20Shiina.vrm",
+          "sha256": "486fe16b08b6244f8b6ed3e5c9d4ebef97cf1daabc1568ea3a0c11ef3932d99a",
+          "size_bytes": 14006604
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Mayuri Shiina mit kurzem abgestuftem schwarzem Bob, blauen Augen, himmelblauem Sommerkleid mit Puffärmeln, Taillenschleife und breitem welligem Sonnenhut (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Mayuri Shiina with short flared black bob, cerulean-blue eyes, sky-blue puff-sleeve sundress, dark waist ribbon and wide wavy sun hat (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Маюри Сиины с коротким чёрным каре, голубыми глазами, небесно-голубым сарафаном с рукавами-фонариками, бантом на талии и широкополой шляпкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "椎名まゆりの非公式 VRM 1.0 ファンモデル（外ハネ黒髪ボブ・青い瞳・パフスリーブの水色ワンピース・ウエストリボン・つば広の青い帽子、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-suzuha-amane",
+      "kind": "vrm",
+      "name": "Suzuha Amane",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Steins;Gate (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Suzuha Amane.vrm",
+      "files": [
+        {
+          "path": "Suzuha Amane.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Suzuha%20Amane.vrm",
+          "sha256": "5ac024bf95bffb666b1daaf4b964cd87129f7aff55fcf42d1f994325113249bd",
+          "size_bytes": 15208032
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Suzuha Amane mit kastanienbraunen geflochtenen Vorderzöpfen, offener Khaki-Jacke über schwarzem Shirt, olivgrauen Shorts und Ledergürtel (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Suzuha Amane with twin chestnut braided pigtails, open khaki utility jacket over black tee, dark olive shorts and leather waist belt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Судзухи Аманэ с двумя передними каштановыми косичками, расстёгнутой курткой цвета хаки поверх чёрной футболки, тёмными шортами и кожаным ремнём (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "阿万音鈴羽の非公式 VRM 1.0 ファンモデル（栗色の三つ編みおさげ・黒Tシャツにカーキジャケット・濃いオリーブ色のショートパンツと革ベルト、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-itaru-hashida",
+      "kind": "vrm",
+      "name": "Itaru Hashida",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Steins;Gate (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Itaru Hashida.vrm",
+      "files": [
+        {
+          "path": "Itaru Hashida.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Itaru%20Hashida.vrm",
+          "sha256": "f57a7b79c38c1cc9dec87e32cb07c9c5b3022a7e3dc2c844cf7315786e6cfb35",
+          "size_bytes": 14475964
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Itaru Hashida (Daru) mit kräftiger Statur, olivgrünem T-Shirt, dunkler Cargohose, eckiger Brille und senfgelber Baseballcap mit Roboter-Emblem (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Itaru Hashida (Daru) with stocky build, olive-drab tee, dark cargo pants, rectangular glasses and mustard baseball cap with pixel-robot emblem (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Итару Хасиды (Дару) в оливковой футболке, тёмных брюках-карго, прямоугольных очках и горчичной бейсболке с эмблемой робота (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "橋田至（ダル）の非公式 VRM 1.0 ファンモデル（がっしり体型・オリーブ色Tシャツ・黒カーゴパンツ・スクエア眼鏡・ロボロゴ入り山吹色キャップ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",

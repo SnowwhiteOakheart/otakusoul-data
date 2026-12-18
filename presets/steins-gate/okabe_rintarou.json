@@ -137,7 +137,8 @@
         },
         "favorite": "onigiri",
         "disliked": "tea"
-      }
+      },
+      "custom_vrm": "vrm/Okabe Rintarou.vrm"
     }
   }
 }
