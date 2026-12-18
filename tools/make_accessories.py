@@ -191,7 +191,164 @@ def round_glasses() -> bytes:
     return glb(parts, "round_glasses")
 
 
-ITEMS = {"halo.glb": halo, "cat_ears.glb": cat_ears, "witch_hat.glb": witch_hat, "round_glasses.glb": round_glasses}
+def ball(radius: float, seg: int = 16, ring: int = 10) -> list[Tri]:
+    """A sphere around the origin."""
+
+    def at(i: int, j: int) -> Vec:
+        u, v = 2 * math.pi * i / seg, math.pi * j / ring
+        return (radius * math.sin(v) * math.cos(u), radius * math.cos(v), radius * math.sin(v) * math.sin(u))
+
+    tris: list[Tri] = []
+    for i in range(seg):
+        for j in range(ring):
+            a, b, c, d = at(i, j), at(i + 1, j), at(i + 1, j + 1), at(i, j + 1)
+            if j > 0:
+                tris.append((a, b, c))
+            if j < ring - 1:
+                tris.append((a, c, d))
+    return tris
+
+
+def stretch(tris: list[Tri], x: float, y: float, z: float) -> list[Tri]:
+    return move(tris, lambda p: (p[0] * x, p[1] * y, p[2] * z))
+
+
+def bunny_ears() -> bytes:
+    """Two long ears, one with a bent tip."""
+    parts = []
+    for side in (-1, 1):
+        outer = offset(stretch(ball(1.0, 20, 14), 0.13, 0.42, 0.06), (0.0, 0.36, 0.0))
+        inner = offset(stretch(ball(1.0, 20, 14), 0.075, 0.31, 0.03), (0.0, 0.36, 0.04))
+        for tris, color in ((outer, srgb("#f6f1ee")), (inner, srgb("#f4a6c0"))):
+            if side == 1:
+                # The tip leans over to the side, more the higher it is.
+                tris = move(tris, lambda p: (p[0] + 0.9 * max(0.0, p[1] - 0.42) ** 2, p[1] - 0.5 * max(0.0, p[1] - 0.42) ** 2, p[2]))
+            placed = move(tris, lambda p, s=side: rot_z(p, math.radians(-12 * s)))
+            parts.append((offset(placed, (0.2 * side, 0.86, -0.04)), color))
+    return glb(parts, "bunny_ears")
+
+
+def crown() -> bytes:
+    """A small golden crown, worn a little to the back, with points, pearls and gems."""
+    gold, dark, pearl = srgb("#f2c14e"), srgb("#c9932f"), srgb("#fff4d6")
+    radius, points, seg = 0.34, 8, 64
+    wall: list[Tri] = []
+
+    def edge(i: int) -> float:
+        phase = (i / seg * points) % 1.0
+        return 0.14 + 0.16 * abs(1 - 2 * phase)
+
+    for i in range(seg):
+        u0, u1 = 2 * math.pi * i / seg, 2 * math.pi * (i + 1) / seg
+        b0, b1 = (radius * math.cos(u0), 0.0, radius * math.sin(u0)), (radius * math.cos(u1), 0.0, radius * math.sin(u1))
+        flare = 1.1
+        t0 = (b0[0] * flare, edge(i), b0[2] * flare)
+        t1 = (b1[0] * flare, edge(i + 1), b1[2] * flare)
+        wall += [(b0, t0, t1), (b0, t1, b1)]
+    band = offset(torus(radius, 0.028, 48, 8), (0.0, 0.02, 0.0))
+    pearls: list[Tri] = []
+    gems: list[Tri] = []
+    for k in range(points):
+        u = 2 * math.pi * k / points
+        pearls += offset(ball(0.032, 10, 6), (radius * 1.1 * math.cos(u), 0.32, radius * 1.1 * math.sin(u)))
+        g = 2 * math.pi * (k + 0.5) / points
+        gems += offset(ball(0.03, 8, 6), (radius * 1.04 * math.cos(g), 0.09, radius * 1.04 * math.sin(g)))
+    place = lambda tris: offset(move(tris, lambda p: rot_x(p, math.radians(-8))), (0.0, 0.94, -0.06))  # noqa: E731
+    return glb(
+        [(place(wall), gold), (place(band), dark), (place(pearls), pearl), (place(gems), srgb("#d6336c"))],
+        "crown",
+    )
+
+
+def horns() -> bytes:
+    """Two small curved horns, darker at the root."""
+    root: list[Tri] = []
+    tip: list[Tri] = []
+    steps, seg = 14, 14
+    for side in (-1, 1):
+
+        def ring(k: int, s: int = side) -> list[Vec]:
+            t = k / steps
+            a = math.radians(100 * t)
+            # A quarter turn outwards and up again; thinner towards the tip.
+            cx, cy = 0.2 * math.sin(a) * s, 0.26 * (1 - math.cos(a)) + 0.12 * t
+            r = 0.085 * (1 - t) ** 0.8
+            lean = math.radians(90) - a
+            out = []
+            for i in range(seg):
+                u = 2 * math.pi * i / seg
+                d = r * math.cos(u)
+                out.append((0.3 * s + cx + d * math.sin(lean) * s, 0.8 + cy + d * -math.cos(lean), 0.12 + r * math.sin(u)))
+            return out
+
+        for k in range(steps):
+            a, b = ring(k), ring(k + 1)
+            target = root if k < 5 else tip
+            for i in range(seg):
+                j = (i + 1) % seg
+                target += [(a[i], b[i], b[j]), (a[i], b[j], a[j])]
+    return glb([(root, srgb("#4a1622")), (tip, srgb("#a3263b"))], "horns")
+
+
+def ribbon() -> bytes:
+    """A big bow at the side of the head."""
+    loops: list[Tri] = []
+    tails: list[Tri] = []
+    for side in (-1, 1):
+        # A loop: a flattened ball, narrow at the knot and wide outside.
+        loop = move(ball(1.0, 20, 12), lambda p: (p[0], p[1] * (0.45 + 0.55 * (p[0] + 1) / 2), p[2]))
+        loop = offset(stretch(loop, 0.17, 0.16, 0.06), (0.17, 0.02, 0.0))
+        loops += move(loop, lambda p, s=side: (p[0] * s, p[1], p[2]))
+        tail = offset(box(0.09, 0.26, 0.02), (0.0, -0.15, -0.02))
+        tails += move(tail, lambda p, s=side: rot_z(p, math.radians(26 * s)))
+    knot = stretch(ball(1.0, 14, 10), 0.065, 0.075, 0.07)
+    place = lambda tris: offset(move(tris, lambda p: rot_y(rot_z(p, math.radians(-24)), math.radians(28))), (0.36, 0.84, 0.14))  # noqa: E731
+    return glb(
+        [(place(loops), srgb("#e0436b")), (place(tails), srgb("#c22f56")), (place(knot), srgb("#a82448"))],
+        "ribbon",
+    )
+
+
+def flower_crown() -> bytes:
+    """A wreath of leaves with blossoms, lying around the head."""
+    green = offset(torus(0.46, 0.028, 48, 8), (0.0, 0.0, 0.0))
+    leaves: list[Tri] = []
+    petals: dict[str, list[Tri]] = {"#ffffff": [], "#f7a8c4": [], "#b79af0": []}
+    hearts: list[Tri] = []
+    colors, count = list(petals), 12
+    for k in range(count):
+        turn = 2 * math.pi * k / count
+
+        def put(tris: list[Tri], a: float) -> list[Tri]:
+            # From "on the front of the wreath" to its place around it.
+            return move(offset(tris, (0.0, 0.0, 0.48)), lambda p: rot_y(p, a))
+
+        size = 1.15 if k % 2 == 0 else 0.85
+        for n in range(5):
+            petal = offset(stretch(ball(1.0, 10, 6), 0.036, 0.05, 0.016), (0.0, 0.05, 0.0))
+            petal = move(petal, lambda p, n=n: rot_z(p, 2 * math.pi * n / 5))
+            petals[colors[k % 3]] += put(stretch(petal, size, size, size), turn)
+        hearts += put(offset(ball(0.026 * size, 10, 6), (0.0, 0.0, 0.014)), turn)
+        leaf = move(stretch(ball(1.0, 8, 6), 0.075, 0.03, 0.014), lambda p, k=k: rot_z(p, math.radians(30 if k % 2 else -30)))
+        leaves += put(leaf, turn + math.pi / count)
+    place = lambda tris: offset(move(tris, lambda p: rot_x(p, math.radians(-10))), (0.0, 0.8, -0.02))  # noqa: E731
+    parts = [(place(green), srgb("#4f7d46")), (place(leaves), srgb("#6fa35a"))]
+    parts += [(place(tris), srgb(color)) for color, tris in petals.items()]
+    parts.append((place(hearts), srgb("#f2c14e")))
+    return glb(parts, "flower_crown")
+
+
+ITEMS = {
+    "halo.glb": halo,
+    "cat_ears.glb": cat_ears,
+    "witch_hat.glb": witch_hat,
+    "round_glasses.glb": round_glasses,
+    "bunny_ears.glb": bunny_ears,
+    "crown.glb": crown,
+    "horns.glb": horns,
+    "ribbon.glb": ribbon,
+    "flower_crown.glb": flower_crown,
+}
 
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)

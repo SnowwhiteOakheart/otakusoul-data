@@ -16,3 +16,8 @@ head. The app scales and turns it per figure. Colours are unlit (KHR_materials_u
 | `cat_ears.glb` | Katzenohren / Cat ears | `cat-ears` |
 | `witch_hat.glb` | Hexenhut / Witch hat | `witch-hat` |
 | `round_glasses.glb` | Runde Brille / Round glasses | `round-glasses` |
+| `bunny_ears.glb` | Hasenohren / Bunny ears | `bunny-ears` |
+| `crown.glb` | Krone / Crown | `crown` |
+| `horns.glb` | Teufelshörner / Little horns | `horns` |
+| `ribbon.glb` | Haarschleife / Hair bow | `ribbon` |
+| `flower_crown.glb` | Blumenkranz / Flower crown | `flower-crown` |
