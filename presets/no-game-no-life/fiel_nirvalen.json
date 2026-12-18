@@ -121,7 +121,8 @@
         },
         "favorite": "tea",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Fiel Nirvalen.vrm"
     }
   }
 }

@@ -125,7 +125,8 @@
         },
         "favorite": "tea",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Jibril.vrm"
     }
   }
 }

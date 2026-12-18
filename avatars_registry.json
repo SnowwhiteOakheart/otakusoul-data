@@ -2526,6 +2526,188 @@
       }
     },
     {
+      "id": "vrm-sora",
+      "kind": "vrm",
+      "name": "Sora",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu No Game No Life (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Sora.vrm",
+      "files": [
+        {
+          "path": "Sora.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Sora.vrm",
+          "sha256": "b63d9531397b425fa22d9623781361a84a0665a33bdb7f33128449b08f58c650",
+          "size_bytes": 14086180
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Sora aus No Game No Life mit stacheligem bordeauxrotem Haar, schräger Goldkrone, gelb-lila Shirt und rotem Armband (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Sora from No Game No Life with spiky dark-crimson hair, tilted golden crown, golden-yellow T-shirt over purple sleeves, and red wristband (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Соры (No Game No Life) с вихрястыми тёмно-бордовыми волосами, золотой короной, жёлто-фиолетовой футболкой и красным браслетом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ノーゲーム・ノーライフの空の非公式 VRM 1.0 ファンモデル（逆立った濃赤髪・傾いた王冠・黄と紫の重ね着シャツ・赤いリストバンド、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-stephanie-dola",
+      "kind": "vrm",
+      "name": "Stephanie Dola",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu No Game No Life (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Stephanie Dola.vrm",
+      "files": [
+        {
+          "path": "Stephanie Dola.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Stephanie%20Dola.vrm",
+          "sha256": "cbccae785f90c430bd855e3f7d7f7c06295974eb59d51111424194447c3dd0dd",
+          "size_bytes": 16240484
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Stephanie Dola aus No Game No Life mit magentapinkem Wellenhaar, weiß-violetter Haarblüte, Prinzessinnenkleid mit Goldverzierung und roter Brustschleife (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Stephanie Dola from No Game No Life with magenta wavy hair, large white-and-violet flower hairpiece, lavender-white royal dress, and crimson chest bow with sapphire brooch (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Стефани Долы (No Game No Life) с малиновыми волнистыми волосами, цветком в волосах, королевским платьем и красным бантом с брошью (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ノーゲーム・ノーライフのステファニー・ドーラの非公式 VRM 1.0 ファンモデル（マゼンタのウェーブ髪・白い花飾り・王女ドレスと赤い胸リボン・青いブローチ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-chlammy-zell",
+      "kind": "vrm",
+      "name": "Chlammy Zell",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu No Game No Life (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Chlammy Zell.vrm",
+      "files": [
+        {
+          "path": "Chlammy Zell.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Chlammy%20Zell.vrm",
+          "sha256": "ceca6b3db721846417a4831d14e47c0c10629ef0b1a89d9672a11e1e9009c966",
+          "size_bytes": 15516760
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Chlammy Zell aus No Game No Life mit schwarzem Bob, königsblauer Adelsweste mit Goldrand, weißem Rüschen-Jabot und Rubinbrosche (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Chlammy Zell from No Game No Life with blunt black bob, violet eyes, royal-blue and maroon gold-trimmed noble vest, white ruffled jabot, and ruby collar brooch (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Крами Целл (No Game No Life) с чёрным каре, королевским сине-бордовым жилетом с золотом, белым жабо и рубиновой брошью (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ノーゲーム・ノーライフのクラミー・ツェルの非公式 VRM 1.0 ファンモデル（黒ボブ・金縁の青紫ベスト・白いフリルジャボとルビーブローチ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-fiel-nirvalen",
+      "kind": "vrm",
+      "name": "Fiel Nirvalen",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu No Game No Life (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Fiel Nirvalen.vrm",
+      "files": [
+        {
+          "path": "Fiel Nirvalen.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Fiel%20Nirvalen.vrm",
+          "sha256": "96b1e8ba3d729ac3f3521e6dab56adf6ef23f2f9cb375fbbda885ccfe1feb1f5",
+          "size_bytes": 16432288
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Fiel Nirvalen aus No Game No Life mit langem goldblondem Haar, spitzen Elfenohren, Stirnkristall und fliederweißem Elfenkleid (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Fiel Nirvalen from No Game No Life with long golden hair, pointed elf ears, forehead crystal gem, and lilac-and-white elven dress (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Филь Нирвален (No Game No Life) с длинными золотистыми волосами, эльфийскими ушами, кристаллом во лбу и сиренево-белым платьем (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ノーゲーム・ノーライフのフィール・ニルヴァレンの非公式 VRM 1.0 ファンモデル（金髪ロング・尖ったエルフ耳・額の宝石・白と藤色のエルフ衣装、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-jibril",
+      "kind": "vrm",
+      "name": "Jibril",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu No Game No Life (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Jibril.vrm",
+      "files": [
+        {
+          "path": "Jibril.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Jibril.vrm",
+          "sha256": "215e3262da27cee924cf8cdb4132a90d4843ee2137fc7e178386c72c2b75b490",
+          "size_bytes": 17015480
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Jibril aus No Game No Life mit langem rosafarbenem Haar, geometrischem Flügel-Halo, gefiederten Kopf- und Hüftflügeln sowie weiß-violettem Gewand (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Jibril from No Game No Life with long rose-pink hair, glowing geometric Flügel halo, feathered head ear-wings, twin feathered hip wings, and white-violet robe (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Джибрил (No Game No Life) с длинными розовыми волосами, геометрическим нимбом, перьевыми крыльями на голове и бёдрах и бело-лиловым нарядом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ノーゲーム・ノーライフのジブリールの非公式 VRM 1.0 ファンモデル（ローズピンク長髪・幾何学ヘイロー・頭と腰の羽根・白紫の天翼種衣装、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-shiro",
+      "kind": "vrm",
+      "name": "Shiro",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu No Game No Life (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Shiro.vrm",
+      "files": [
+        {
+          "path": "Shiro.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Shiro.vrm",
+          "sha256": "de99c5d0f44916bb40812d4c25159c41eb257fc3739fa2538ac3b57684459c85",
+          "size_bytes": 16315116
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Shiro aus No Game No Life mit zierlichem Kinderkörper (~118 cm), bodenlangem pastellweiß-rosa Haar, kleiner Goldkrone und violetter Matrosenuniform (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Shiro from No Game No Life with petite ~118 cm proportions, floor-length pastel sky-to-pink hair, tilted golden queen crown, and violet sailor uniform with golden tie (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Сиро (No Game No Life) с миниатюрным детским телосложением (~118 см), длинными пастельными волосами, маленькой короной и фиолетовой матроской (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ノーゲーム・ノーライフの白の非公式 VRM 1.0 ファンモデル（約118cmの小柄体型・パステルグラデのロングヘア・小さな金王冠・紫のセーラー服、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-izuna-hatsuse",
+      "kind": "vrm",
+      "name": "Izuna Hatsuse",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu No Game No Life (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Izuna Hatsuse.vrm",
+      "files": [
+        {
+          "path": "Izuna Hatsuse.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Izuna%20Hatsuse.vrm",
+          "sha256": "9c16a9ccd991aaa1aa88d68584a7d12bbed1eb1ecb3bc062b6f1ae4f6700e150",
+          "size_bytes": 16197452
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Izuna Hatsuse aus No Game No Life mit ~116 cm Kinderkörper, Fuchsohren, Fuchsschwanz und weiß-rotem Miko-Kimono (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Izuna Hatsuse from No Game No Life with petite ~116 cm proportions, dark-violet bob, large kitsune fox ears, fluffy fox tail, and white-crimson shrine kimono (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Идзуны Хацусэ (No Game No Life) с миниатюрным детским телосложением (~116 см), лисьими ушками, хвостом и бело-красным кимоно (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ノーゲーム・ノーライフの初瀬いづなの非公式 VRM 1.0 ファンモデル（約116cmの小柄体型・紫黒ボブ・大きな狐耳と尻尾・白赤の巫女着物、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",

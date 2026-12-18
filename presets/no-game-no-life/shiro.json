@@ -121,7 +121,8 @@
         },
         "favorite": "onigiri",
         "disliked": "cake"
-      }
+      },
+      "custom_vrm": "vrm/Shiro.vrm"
     }
   }
 }

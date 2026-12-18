@@ -124,7 +124,8 @@
         },
         "favorite": "tea",
         "disliked": "apple"
-      }
+      },
+      "custom_vrm": "vrm/Chlammy Zell.vrm"
     }
   }
 }
