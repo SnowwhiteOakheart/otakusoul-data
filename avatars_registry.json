@@ -1017,6 +1017,162 @@
       }
     },
     {
+      "id": "vrm-frieren",
+      "kind": "vrm",
+      "name": "Frieren",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Sousou no Frieren (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Frieren.vrm",
+      "files": [
+        {
+          "path": "Frieren.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Frieren.vrm",
+          "sha256": "f2c4459914dad6c45537738de79274633f8ae1204a46cb622fedd5495b32db5f",
+          "size_bytes": 15993108
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Frieren mit silbernen Zöpfen, breiten Elfenohren, roten Tropfenohrringen, weiß-goldener Magierrobe und Rubinschließen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Frieren with silver twintails, horizontal elf ears, red teardrop earrings, white-and-gold mage robe and ruby clasps (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Фрирен с серебряными хвостиками, эльфийскими ушами, красными серьгами-каплями и бело-золотым плащом с рубинами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "フリーレンの非公式 VRM 1.0 ファンモデル（銀髪のツインテール・水平のエルフ耳・赤い雫のイヤリング・白と金の魔法使い衣装とルビー留め具、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-marin-kitagawa",
+      "kind": "vrm",
+      "name": "Marin Kitagawa",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu My Dress-Up Darling (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Marin Kitagawa.vrm",
+      "files": [
+        {
+          "path": "Marin Kitagawa.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Marin%20Kitagawa.vrm",
+          "sha256": "e0009774b1fd0384a5296b6e41714db0f4cd353df72698a9cd4272ad56579464",
+          "size_bytes": 15720936
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Marin Kitagawa mit blondem Haar und pinken Spitzen, braun-blauer Schuluniform samt Strickjacke, schwarzem Choker und Ohrringen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Marin Kitagawa with pink-tipped blonde hair, school uniform cardigan with blue necktie, black O-ring choker and silver earrings (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Марин Китагавы со светлыми волосами и розовыми кончиками, школьным кардиганом, чёрным чокером и серьгами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "喜多川海夢の非公式 VRM 1.0 ファンモデル（毛先ピンクの金髪・紺カーディガンと青いネクタイの制服・黒チョーカーと銀ピアス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-hayase-nagatoro",
+      "kind": "vrm",
+      "name": "Hayase Nagatoro",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Don't Toy with Me, Miss Nagatoro (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Hayase Nagatoro.vrm",
+      "files": [
+        {
+          "path": "Hayase Nagatoro.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Hayase%20Nagatoro.vrm",
+          "sha256": "b985d1130ef2fa9d06465c1057753a5912518c8d43eb31de325ffe4e8544de91",
+          "size_bytes": 14953676
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Hayase Nagatoro mit gebräunter Haut, dunklem Haar samt weißen Haarspangen, weißer Sommerbluse mit blauem Kragenrand und Faltenrock (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Hayase Nagatoro with tanned skin, short dark hair with twin white hair clips, white summer blouse with blue collar trim and pleated skirt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Хаясэ Нагаторо с загорелой кожей, тёмными волосами с белыми заколками, белой блузкой и плиссированной юбкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "長瀞早瀬の非公式 VRM 1.0 ファンモデル（日焼け肌・白いヘアピン付きの黒髪・青縁白ブラウスとプリーツスカート、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-megumin",
+      "kind": "vrm",
+      "name": "Megumin",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu KonoSuba (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Megumin.vrm",
+      "files": [
+        {
+          "path": "Megumin.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Megumin.vrm",
+          "sha256": "9195d0df77e3fa2f032cd9544f9f260208fb0b9f3671dd1ac56a73b25cfd84ae",
+          "size_bytes": 16352840
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Megumin mit karmesinroter Erzmagier-Robe, braunem Schulterumhang, goldener Augenklappe und gebogenem Hexenhut (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Megumin with crimson mage dress, espresso shoulder capelet, gold-trimmed eyepatch and bent witch hat (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Мегумин с багровым платьем архимага, коричневой накидкой, повязкой на глаз и изогнутой ведьминской шляпой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "めぐみんの非公式 VRM 1.0 ファンモデル（紅魔族の紅ドレス・肩マント・金縁眼帯・曲がった魔女帽子、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-kaguya-shinomiya",
+      "kind": "vrm",
+      "name": "Kaguya Shinomiya",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Kaguya-sama: Love Is War (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Kaguya Shinomiya.vrm",
+      "files": [
+        {
+          "path": "Kaguya Shinomiya.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Kaguya%20Shinomiya.vrm",
+          "sha256": "724b8486a2b52e569c6f4b659ec0dd5334e3bdaf5eacfd5ff4cbaa06de5f6994",
+          "size_bytes": 14431468
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Kaguya Shinomiya in schwarzer Shuchiin-Schuluniform mit weißem Kragen, roter Brustschleife und roter Zopf-Haarschleife (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Kaguya Shinomiya in black Shuchiin uniform with white V-collar, crimson chest bow and crimson-black hair ribbon (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Кагуи Синомии в чёрной форме Сютиин с белым воротником, красным бантом на груди и алой лентой в волосах (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "四宮かぐやの非公式 VRM 1.0 ファンモデル（白襟・赤胸リボンの黒の秀知院制服・赤と黒の髪リボン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-lucy",
+      "kind": "vrm",
+      "name": "Lucy",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Elfen Lied (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Lucy.vrm",
+      "files": [
+        {
+          "path": "Lucy.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Lucy.vrm",
+          "sha256": "7ac81286bcdb8171e6f0548b4f1190dbd1cc4d5d30eef6530b2fb50ff9b2caee",
+          "size_bytes": 15257740
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Lucy mit blassrosa Haar, cremefarbenem Sommerkleid und elfenbeinweißen Diclonius-Hörnchen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Lucy with pastel-pink hair, cream sleeveless dress and ivory Diclonius horns (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Люси с нежно-розовыми волосами, кремовым платьем и белыми рожками диклониуса (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ルーシーの非公式 VRM 1.0 ファンモデル（淡いピンク髪・クリーム色のワンピース・白いディクロニウスの角、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",

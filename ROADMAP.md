@@ -2,7 +2,7 @@
 
 > **Stand (18.12.2026):** Fertig und verifiziert (alle **CC BY 4.0** / *Snowwhite Oakheart*; Fan-Modelle mit Hinweis):
 > - Im App-Bundle (`OtakuSoul/assets/vrm/`): `Shiori Amane.vrm`, `Sota Minase.vrm`, `Lirwen.vrm`, `Faelion.vrm` (plus `Seed-san.vrm` als CC0-Testmodell).
-> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`), `Snowwhite Oakheart.vrm` (`vrm-snowwhite-oakheart`), `Mira Falk.vrm` (`vrm-mira-falk`), `Jonas Berg.vrm` (`vrm-jonas-berg`), `Leo Winter.vrm` (`vrm-leo-winter`), `Elias Hartmann.vrm` (`vrm-elias-hartmann`), `Noah Sommer.vrm` (`vrm-noah-sommer`), `Sami Rahman.vrm` (`vrm-sami-rahman`), `Vera Lenz.vrm` (`vrm-vera-lenz`), `Oskar Reed.vrm` (`vrm-oskar-reed`), `Nia Quill.vrm` (`vrm-nia-quill`), `Ada Kern.vrm` (`vrm-ada-kern`), `Ben Ortiz.vrm` (`vrm-ben-ortiz`), `Ruth Seidel.vrm` (`vrm-ruth-seidel`), `Mara Venn.vrm` (`vrm-mara-venn`), `Juno Serrat.vrm` (`vrm-juno-serrat`), `Saeli.vrm` (`vrm-saeli`), `Kian Rook.vrm` (`vrm-kian-rook`), `Dr. Idris Vale.vrm` (`vrm-idris-vale`), `IVO.vrm` (`vrm-ivo`), `Liora Sonnenfaden.vrm` (`vrm-liora-sonnenfaden`), `Vaelis Morgenpfad.vrm` (`vrm-vaelis-morgenpfad`), `Mira Dämmerfrost.vrm` (`vrm-mira-daemmerfrost`).
+> - Im Daten-Repo (`avatars/vrm/`): `Hinata Sakurai.vrm` (`vrm-hinata-sakurai`), `Aoi Mizuno.vrm` (`vrm-aoi-mizuno`), `Ren Takahashi.vrm` (`vrm-ren-takahashi`), `Althea Sonnwind.vrm` (`vrm-althea-sonnwind`), `Lyra Sternenhain.vrm` (`vrm-lyra-sternenhain`), `Finn Flinkfuß.vrm` (`vrm-finn-flinkfuss`), `Thorin Eisenbart.vrm` (`vrm-thorin-eisenbart`), `Snowwhite Oakheart.vrm` (`vrm-snowwhite-oakheart`), `Mira Falk.vrm` (`vrm-mira-falk`), `Jonas Berg.vrm` (`vrm-jonas-berg`), `Leo Winter.vrm` (`vrm-leo-winter`), `Elias Hartmann.vrm` (`vrm-elias-hartmann`), `Noah Sommer.vrm` (`vrm-noah-sommer`), `Sami Rahman.vrm` (`vrm-sami-rahman`), `Vera Lenz.vrm` (`vrm-vera-lenz`), `Oskar Reed.vrm` (`vrm-oskar-reed`), `Nia Quill.vrm` (`vrm-nia-quill`), `Ada Kern.vrm` (`vrm-ada-kern`), `Ben Ortiz.vrm` (`vrm-ben-ortiz`), `Ruth Seidel.vrm` (`vrm-ruth-seidel`), `Mara Venn.vrm` (`vrm-mara-venn`), `Juno Serrat.vrm` (`vrm-juno-serrat`), `Saeli.vrm` (`vrm-saeli`), `Kian Rook.vrm` (`vrm-kian-rook`), `Dr. Idris Vale.vrm` (`vrm-idris-vale`), `IVO.vrm` (`vrm-ivo`), `Liora Sonnenfaden.vrm` (`vrm-liora-sonnenfaden`), `Vaelis Morgenpfad.vrm` (`vrm-vaelis-morgenpfad`), `Mira Dämmerfrost.vrm` (`vrm-mira-daemmerfrost`), `Frieren.vrm` (`vrm-frieren`), `Marin Kitagawa.vrm` (`vrm-marin-kitagawa`), `Hayase Nagatoro.vrm` (`vrm-hayase-nagatoro`), `Megumin.vrm` (`vrm-megumin`), `Kaguya Shinomiya.vrm` (`vrm-kaguya-shinomiya`), `Lucy.vrm` (`vrm-lucy`).
 > - Nachladen fehlender Hub-VRMs sowie Update-Fallback für bereits bearbeitete Starter-Karten in `OtakuSoul` steht unter **`B8`** in `OtakuSoul/roadmap.md`.
 
 ### Empfohlener Produktions-Workflow (Sammlungs-Batches à 3–5 Figuren)
@@ -49,13 +49,13 @@
 
 *58 gut mit VRoid Studio + Blender umsetzbare Figuren + 7 Sonder-/Kinder-/Skelett-Modelle (`Beatrice`, `Anya Forger`, `Senshi`, `Shiro`, `Izuna Hatsuse`, `Ainz Ooal Gown`, plus Non-Human-Details):*
 
-- [ ] **Beliebte Einzel-Favoriten (6):**
-  - [ ] `Frieren` *(Elfenohren + Zöpfe + Magierrobe/Stab in Blender)*
-  - [ ] `Marin Kitagawa` *(Schuluniform, Ohrringe/Choker)*
-  - [ ] `Hayase Nagatoro` *(Schuluniform; existiert bereits als Inochi2D-Puppe)*
-  - [ ] `Megumin` *(Hexenhut + Umhang + Augenklappe + Stab in Blender)*
-  - [ ] `Kaguya Shinomiya` *(Schuluniform + rote Haarschleife)*
-  - [ ] `Lucy` *(Kaede/Nyu — Diclonius-Hörnchen in Blender)*
+- [x] **Beliebte Einzel-Favoriten (6):**
+  - [x] `Frieren` *(Elfenohren + Zöpfe + Magierrobe & Rubinschließen in Blender)*
+  - [x] `Marin Kitagawa` *(Schuluniform, Ohrringe/Choker & Strickjacke)*
+  - [x] `Hayase Nagatoro` *(Schuluniform + weiße Haarspangen & Ohrstecker; existiert bereits als Inochi2D-Puppe)*
+  - [x] `Megumin` *(Hexenhut + Umhang + Augenklappe in Blender)*
+  - [x] `Kaguya Shinomiya` *(Schuluniform + rote Haarschleife & Brustschleife)*
+  - [x] `Lucy` *(Kaede/Nyu — Diclonius-Hörnchen in Blender)*
 - [ ] **`quintessential-quintuplets` (6 — sehr effizienter Batch dank gemeinsamer Schul-/Schwestern-Basis):**
   - [ ] `Futaro Uesugi`, `Ichika Nakano`, `Nino Nakano`, `Miku Nakano` *(Kopfhörer)*, `Yotsuba Nakano` *(Haarband)*, `Itsuki Nakano` *(Haarsterne)*
 - [ ] **`lycoris-recoil` (4):** `Chisato Nishikigi`, `Takina Inoue`, `Kurumi`, `Mizuki Nakahara`

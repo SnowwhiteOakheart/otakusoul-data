@@ -156,7 +156,8 @@
         },
         "favorite": "apple",
         "disliked": "tea"
-      }
+      },
+      "custom_vrm": "vrm/Lucy.vrm"
     }
   }
 }

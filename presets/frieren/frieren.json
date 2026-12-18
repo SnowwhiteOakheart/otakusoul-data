@@ -141,7 +141,8 @@
         },
         "favorite": "cake",
         "disliked": "apple"
-      }
+      },
+      "custom_vrm": "vrm/Frieren.vrm"
     }
   }
 }
