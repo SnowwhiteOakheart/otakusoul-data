@@ -417,3 +417,28 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (stacheligem rostbraunem Haar, Kinnbart-Stoppeln, rotem Hachimaki-Stirnband mit weißem Streifen, oliv-anthrazitfarbenem Kosode, roter Samurai-Rüstung mit Rautenwappen und Katana in Blender).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+
+60. **Tifa Lockhart.vrm** (VRM 1.0 — inoffizielles *Final Fantasy VII*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem dunkelbraunem Haar, rubinroten Augen, weißem Crop-Top, schwarzem Faltenrock, ledernen Hosenträgern, karmesinroten Armschützern und Tropfen-Ohrringen in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+61. **Aerith Gainsborough.vrm** (VRM 1.0 — inoffizielles *Final Fantasy VII*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (karamellbraunem Haar mit geflochtenem Zopf, großer rosa Haarschleife, pastellrosa Kleid, karmesinroter Bolero-Jacke, Ärmelriemen und Blumen-Choker in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+62. **Cloud Strife.vrm** (VRM 1.0 — inoffizielles *Final Fantasy VII*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (blondem Stachelhaar, Mako-blauen Augen, dunkelblauem SOLDIER-Rollkragen-Top, verschraubter linker Schulterplatte, Ledergurten und Buster Sword mit Materia auf dem Rücken in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+63. **Sephiroth.vrm** (VRM 1.0 — inoffizielles *Final Fantasy VII*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem silbernem Haar, smaragdgrünen Mako-Augen, offenem schwarzem Mantel mit Kreuzgurten, mehrlagigen silbernen Schulterplatten, Gürtelschnalle und langer Masamune-Klinge in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).

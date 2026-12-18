@@ -124,7 +124,8 @@
         },
         "favorite": "onigiri",
         "disliked": "cake"
-      }
+      },
+      "custom_vrm": "vrm/Cloud Strife.vrm"
     }
   }
 }

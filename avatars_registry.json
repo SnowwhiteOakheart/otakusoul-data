@@ -1798,6 +1798,110 @@
       }
     },
     {
+      "id": "vrm-tifa-lockhart",
+      "kind": "vrm",
+      "name": "Tifa Lockhart",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Final Fantasy VII (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Tifa Lockhart.vrm",
+      "files": [
+        {
+          "path": "Tifa Lockhart.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Tifa%20Lockhart.vrm",
+          "sha256": "32acf2c5b27266f0ad5864b4ab641b1e1af339942bb14ebd0cebb290a2ae2f36",
+          "size_bytes": 15312416
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Tifa Lockhart mit langem dunkelbraunem Haar, rubinroten Augen, weißem Tank-Top mit schwarzer Borte, schwarzem Faltenrock, Hosenträgern, karmesinroten Kampfhandschuhen und Tropfen-Ohrringen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Tifa Lockhart with long dark-chestnut hair, ruby eyes, crisp white black-trimmed top, dark pleated skirt, leather suspenders, crimson gauntlet cuffs and silver drop earrings (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Тифы Локхарт с длинными тёмно-каштановыми волосами, рубиновыми глазами, белым топом, чёрной юбкой, подтяжками, алыми наручами и серьгами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ティファ・ロックハートの非公式 VRM 1.0 ファンモデル（黒茶のロングヘア・赤い瞳・白トップス・黒プリーツスカート・サスペンダー・紅の籠手・イヤリング付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-aerith-gainsborough",
+      "kind": "vrm",
+      "name": "Aerith Gainsborough",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Final Fantasy VII (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Aerith Gainsborough.vrm",
+      "files": [
+        {
+          "path": "Aerith Gainsborough.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Aerith%20Gainsborough.vrm",
+          "sha256": "818b4521ba8967c1ee8829ace4cd419ae5971fb080c199770c9e6bf82b89aa59",
+          "size_bytes": 15834092
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Aerith Gainsborough mit karamellbraunem Haar, großem geflochtenem Zopf und rosa Schleife, pastellrosa Kleid, roter Bolero-Jacke, Schnallenriemen und Choker mit goldener Blüte (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Aerith Gainsborough with caramel-chestnut braided ponytail and large pink satin ribbon, pastel pink dress, crimson bolero jacket, buckled sleeve straps and gold-flower choker (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Айрис Гейнсборо с каштановой косой и розовым бантом, нежно-розовым платьем, бордовым болеро, ремешками на рукавах и чокером (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "エアリス・ゲインズブールの非公式 VRM 1.0 ファンモデル（三つ編みとピンクのリボン・淡いピンクのワンピース・紅のボレロジャケット・チョーカー付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-cloud-strife",
+      "kind": "vrm",
+      "name": "Cloud Strife",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Final Fantasy VII (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Cloud Strife.vrm",
+      "files": [
+        {
+          "path": "Cloud Strife.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Cloud%20Strife.vrm",
+          "sha256": "41285ba489adb8e5abed1ef6eb9cdc45e652b4f93223c2fe06ce44a89ccf6868",
+          "size_bytes": 13797628
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Cloud Strife mit blondem Stachelhaar, blauen Mako-Augen, marineblauem SOLDIER-Shirt, verschraubtem linkem Schulterschutz, Ledergeschirr und Buster Sword samt Materia auf dem Rücken (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Cloud Strife with spiky blond hair, Mako-blue eyes, dark navy SOLDIER sleeveless turtleneck, bolted left shoulder pauldron, leather suspenders and Buster Sword with materia slots on his back (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Клауда Страйфа со светлыми шипастыми волосами, глазами Мако, формой SOLDIER, наплечником с болтами и мечом Бастер за спиной (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "クラウド・ストライフの非公式 VRM 1.0 ファンモデル（金色のツンツン髪・マコウの青い瞳・SOLDIER衣装・左肩の鋲付き肩当て・背中のバスターソード付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-sephiroth",
+      "kind": "vrm",
+      "name": "Sephiroth",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Final Fantasy VII (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Sephiroth.vrm",
+      "files": [
+        {
+          "path": "Sephiroth.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Sephiroth.vrm",
+          "sha256": "a1ca31424556026437f5b23a7191a0d80ec7e5ba4affc9c946e6fda77cde3070",
+          "size_bytes": 17759452
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Sephiroth mit langem silbernem Haar, grünen Mako-Augen, tiefschwarzem Mantel samt gekreuzten Brustriemen, doppellagigen silbernen Schulterpanzern und langer Masamune an der Hüfte (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Sephiroth with long flowing silver hair, Mako-green eyes, sleek black coat with crossed chest straps, layered silver shoulder pauldrons, medallion belt and elongated Masamune odachi at his hip (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Сефирота с длинными серебристыми волосами, зелёными глазами Мако, чёрным плащом с перекрещёнными ремнями, серебряными наплечниками и длинной катаной Масамунэ (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "セフィロスの非公式 VRM 1.0 ファンモデル（銀色のロングヘア・緑の瞳・黒コートとクロスベルト・重厚な銀の肩鎧・長大な正宗付き、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",
