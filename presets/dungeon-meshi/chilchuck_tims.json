@@ -136,7 +136,8 @@
         },
         "favorite": "apple",
         "disliked": "cake"
-      }
+      },
+      "custom_vrm": "vrm/Chilchuck Tims.vrm"
     }
   }
 }

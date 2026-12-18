@@ -566,3 +566,28 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem schwarzem Haar mit karmesinrotem Unterglanz, facettierten Drachenhörnern, spitzen Ohren, Drachenschwanz sowie offener weißer Kampfjacke mit schwarzem Bandeau und roten Shorts in Blender).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+
+84. **Marcille Donato.vrm** (VRM 1.0 — inoffizielles *Dungeon Meshi*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem goldenem Haar mit Flechtkrone und zwei dünnen Zöpfen, langen spitzen Elfenohren, rotem Halsband und Schleife sowie dunkelblauer Magierrobe mit cremefarbenem Saum-Schulterkragen in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+85. **Laios Touden.vrm** (VRM 1.0 — inoffizielles *Dungeon Meshi*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem stacheligem blondem Haar, silbernem Plattenharnisch über dunklem Kettenhemd, hohem Kragen-Ringkragen, geschichteten Schulterpanzern, Ledergurten und Schwertgriff in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+86. **Chilchuck Tims.vrm** (VRM 1.0 — inoffizielles *Dungeon Meshi*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kompakter Halblings-Statur (~142 cm), rotbraunem Haar, großen Halblings-Ohren, dunklem Halstuch sowie olivgrüner Schurkenweste mit Ledergurten und Gürteltaschen in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+87. **Senshi.vrm** (VRM 1.0 — inoffizielles *Dungeon Meshi*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (stämmiger Zwergen-Statur (~138 cm), stählernem Hörnerhelm, buschigem braunem Vollbart und Schnurrbart, pelzbesetzter Lederweste, breitem Schnallengürtel und Suppenkelle in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).

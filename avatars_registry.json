@@ -2422,6 +2422,110 @@
       }
     },
     {
+      "id": "vrm-marcille-donato",
+      "kind": "vrm",
+      "name": "Marcille Donato",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Dungeon Meshi (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Marcille Donato.vrm",
+      "files": [
+        {
+          "path": "Marcille Donato.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Marcille%20Donato.vrm",
+          "sha256": "43a55d536d016766b4332606cd77c27c7d666c0e02850b4dcd5b978aa0d59eb9",
+          "size_bytes": 16490492
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Marcille Donato aus Dungeon Meshi mit langem blondem Zopfhaar, spitzen Elfenohren, roter Halsschleife und dunkelblauer Magierrobe mit Schulterkragen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Marcille Donato from Dungeon Meshi with long golden hair, crown braid and twin thin braids, long pointed elf ears, red choker/bow, and navy mage robe with cream-trimmed shoulder capelet (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Марсиль Донато (Dungeon Meshi) с длинными золотистыми косами, острыми ушами эльфа, красным бантом и тёмно-синей мантией мага (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ダンジョン飯のマルシル・ドナトーの非公式 VRM 1.0 ファンモデル（長い金髪三つ編み・尖ったエルフ耳・赤いリボン・クリーム色縁取りの青い魔術師ローブ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-laios-touden",
+      "kind": "vrm",
+      "name": "Laios Touden",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Dungeon Meshi (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Laios Touden.vrm",
+      "files": [
+        {
+          "path": "Laios Touden.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Laios%20Touden.vrm",
+          "sha256": "9f2d246093848fae82bf2cc69bbedabd781f891ce5f1788bf1a9dbd23eb59182",
+          "size_bytes": 15028076
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Laios Touden aus Dungeon Meshi mit kurzem blondem Haar, silberner Plattenrüstung, hohem Ringkragen, geschichteten Schulterplatten und Schwertgürtel (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Laios Touden from Dungeon Meshi with short spiky blond hair, steel breastplate over dark mail, tall neck gorget, layered steel pauldrons, leather straps, and sword hilt at belt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Лайоса Тоудэна (Dungeon Meshi) с короткими светлыми волосами, стальными латами, высоким воротником, наплечниками и мечом на поясе (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ダンジョン飯のライオス・トーデンの非公式 VRM 1.0 ファンモデル（短い金髪・銀のプレートアーマーと多層ショルダーガード・腰ベルトと剣の柄、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-chilchuck-tims",
+      "kind": "vrm",
+      "name": "Chilchuck Tims",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Dungeon Meshi (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Chilchuck Tims.vrm",
+      "files": [
+        {
+          "path": "Chilchuck Tims.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Chilchuck%20Tims.vrm",
+          "sha256": "1834bdb8e88350f954a23d7aed305d28470306505645e51dd7496cbaa9ff7e0c",
+          "size_bytes": 15083824
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Chilchuck Tims aus Dungeon Meshi mit kompakter Halblings-Statur, kastanienbraunem Haar, dunklem Halstuch, olivgrüner Tunika und Leder-Brustgurten (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Chilchuck Tims from Dungeon Meshi with ~142 cm half-foot proportions, auburn hair, large rounded ears, dark scarf, olive tunic over cream sleeves, leather harness, and belt pouches (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Чилчака Тимса (Dungeon Meshi) с компактными пропорциями полурослика, каштановыми волосами, шарфом, оливковым жилетом и кожаными ремнями (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ダンジョン飯のチルチャック・ティムズの非公式 VRM 1.0 ファンモデル（約142cmのハーフフット体型・赤茶髪・大きな耳・黒いスカーフ・オリーブ色のベストと革ベルト、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-senshi",
+      "kind": "vrm",
+      "name": "Senshi",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Dungeon Meshi (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Senshi.vrm",
+      "files": [
+        {
+          "path": "Senshi.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Senshi.vrm",
+          "sha256": "d29e6925d09bd90c8b4a39717065942721c4dacb259076d3f5ffddb463845459",
+          "size_bytes": 14021924
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Senshi aus Dungeon Meshi mit stämmiger Zwergenstatur, gehörntem Stahlhelm, dichtem braunem Vollbart, pelzverzierter Lederweste und eiserner Schöpfkelle (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Senshi from Dungeon Meshi with stout ~138 cm dwarf proportions, horned steel helmet, lush sculpted brown full beard and mustache, fur-trimmed brown leather vest, wide belt, and cooking ladle (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Сэнси (Dungeon Meshi) с коренастой фигурой гнома, рогатым шлемом, густой бородой, кожаным жилетом с мехом и половником (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ダンジョン飯のセンシの非公式 VRM 1.0 ファンモデル（約138cmのドワーフ体型・角付き兜・豊かな茶色の髭・毛皮縁取りの革ベストとお玉、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",
