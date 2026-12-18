@@ -304,6 +304,43 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kräftiger Statur, struppigem braunem Haar, eckiger Brille, senfgelber Baseballcap mit Roboter-Emblem, olivgrünem T-Shirt und dunkler Cargohose in Blender).
     - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
+
+50. **Emilia.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem silberweißem Haar, Halbelfen-Ohren, weißer Rose mit lila Bändern, grünem Kristall-Anhänger und weiß-violettem Gewand in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+51. **Rem.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (himmelblauem Bob, einseitigem Pony, rosa X-Haarspangen, rosa Schleife, Rüschen-Maid-Haarreif und schwarz-weißer Maid-Uniform in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+52. **Ram.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (pastellrosa Bob, spiegelbildlichem Pony, lavendelfarbenen X-Haarspangen und Schleife, Rüschen-Haarreif und Maid-Uniform in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+53. **Subaru Natsuki.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem schwarzem Haar, bernsteinfarbenen Augen, weiß-schwarz-orangem Trainingsanzug mit Brust-Emblem N und High-Top-Sneakern).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+54. **Echidna.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem schneeweißem Haar, dunklen Augen, schwarzem Schmetterlings-Haarclip, weißer Kreuzbrosche und schwarzem Kleid mit silbernen Zierlinien in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
+55. **Beatrice.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
+    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
+    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (petiten Proportionen, doppelten Korkenzieherlocken, rosa gestreiften Haarschleifen, Mini-Krone und karmesinrotem Rüschenkleid in Blender).
+    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+
 ---
 
 ## Community-Modelle (VRoid Hub)

@@ -1538,6 +1538,162 @@
       }
     },
     {
+      "id": "vrm-emilia",
+      "kind": "vrm",
+      "name": "Emilia",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Re:Zero - Starting Life in Another World (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Emilia.vrm",
+      "files": [
+        {
+          "path": "Emilia.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Emilia.vrm",
+          "sha256": "c4a0c477de41529e2819f22ceaa1d09a85e54fe6db7aaba0a8c7b50d40f29e6c",
+          "size_bytes": 16316536
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Emilia mit langem silberweißem Haar, Halbelfen-Ohren, weißer Rose mit violetten Bändern, grünem Puck-Kristall und weiß-lila Magiergewand (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Emilia with long silver-white hair, half-elf pointed ears, white rose hair ornament, emerald Puck crystal pendant and white-lavender ornate gown (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Эмилии с длинными серебристо-белыми волосами, заострёнными ушами полуэльфа, белой розой с фиолетовыми лентами, кристаллом Пака и бело-сиреневым нарядом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "エミリアの非公式 VRM 1.0 ファンモデル（銀白のロングヘア・ハーフエルフ耳・白い薔薇の髪飾り・緑の結晶ペンダント・白と薄紫の衣装、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-rem",
+      "kind": "vrm",
+      "name": "Rem",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Re:Zero - Starting Life in Another World (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Rem.vrm",
+      "files": [
+        {
+          "path": "Rem.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Rem.vrm",
+          "sha256": "b977067993ea2ada8e4dd79a9f4f39e41ebccb648a4159457a2c71bc58db0677",
+          "size_bytes": 16121552
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Rem mit himmelblauem Bob über dem rechten Auge, rosa X-Spangen und Schleife, Rüschen-Haarreif und Roswaal-Maid-Uniform (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Rem with sky-blue bob covering her right eye, pink X-clips and ribbon bow, frilly maid headdress and Roswaal manor maid uniform (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Рем с небесно-голубым каре, розовыми заколками и бантом, ободком горничной с оборками и формой особняка Розвааля (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "レムの非公式 VRM 1.0 ファンモデル（水色ボブ・ピンクのXピンとリボン・フリル付きカチューシャ・メイド服、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-ram",
+      "kind": "vrm",
+      "name": "Ram",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Re:Zero - Starting Life in Another World (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Ram.vrm",
+      "files": [
+        {
+          "path": "Ram.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Ram.vrm",
+          "sha256": "d10002c759c0cbc19d1cba72c5446f783826bfca43e87d78eeb26ca5478aa230",
+          "size_bytes": 15876580
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Ram mit pastellrosa Bob über dem linken Auge, violetten X-Spangen und Schleife, Rüschen-Haarreif und Roswaal-Maid-Uniform (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Ram with pastel-pink bob covering her left eye, lavender X-clips and ribbon bow, frilly maid headdress and Roswaal manor maid uniform (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Рам с нежно-розовым каре, сиреневыми заколками и бантом, ободком горничной с оборками и формой особняка Розвааля (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ラムの非公式 VRM 1.0 ファンモデル（桃色ボブ・薄紫のXピンとリボン・フリル付きカチューシャ・メイド服、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-subaru-natsuki",
+      "kind": "vrm",
+      "name": "Subaru Natsuki",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Re:Zero - Starting Life in Another World (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Subaru Natsuki.vrm",
+      "files": [
+        {
+          "path": "Subaru Natsuki.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Subaru%20Natsuki.vrm",
+          "sha256": "0d63ca15083eb1adfe05816afa10718b9625a82563c69d5dc04880fc60644654",
+          "size_bytes": 14150872
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Subaru Natsuki mit kurzem dunklem Haar, bernsteinfarbenen Augen und dem ikonischen weiß-schwarz-orangen Trainingsanzug (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Subaru Natsuki with short charcoal-black hair, amber eyes and his signature white, black and orange tracksuit (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Субару Нацуки с короткими тёмными волосами, карими глазами и культовым бело-чёрно-оранжевым спортивным костюмом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ナツキ・スバルの非公式 VRM 1.0 ファンモデル（黒短髪・茶色の瞳・白黒オレンジのジャージ上下、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-echidna",
+      "kind": "vrm",
+      "name": "Echidna",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Re:Zero - Starting Life in Another World (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Echidna.vrm",
+      "files": [
+        {
+          "path": "Echidna.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Echidna.vrm",
+          "sha256": "8c43f9668a56b82b1599b99042e4fa65bc7a3095c9e8dd89d90dfe75489173be",
+          "size_bytes": 15294140
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Echidna mit langem schneeweißem Haar, rauchgrauen Augen, schwarzem Schmetterlings-Haarschmuck und gotisch-schwarzem Kleid mit Kreuzbrosche (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Echidna with long snow-white hair, smoky dark eyes, black butterfly hair clip and gothic black gown with white cross brooch (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Ехидны с длинными белоснежными волосами, дымчатыми глазами, чёрной заколкой-бабочкой и готическим чёрным платьем с брошью-крестом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "エキドナの非公式 VRM 1.0 ファンモデル（白雪ロングヘア・黒い瞳・黒蝶の髪飾り・白い十字ブローチ付き黒ゴシックドレス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-beatrice",
+      "kind": "vrm",
+      "name": "Beatrice",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Re:Zero - Starting Life in Another World (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Beatrice.vrm",
+      "files": [
+        {
+          "path": "Beatrice.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Beatrice.vrm",
+          "sha256": "7f2a1739c72b873a4155fe2c5eba273633c50a48bfcd8cb745b350f65434cb92",
+          "size_bytes": 16166824
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Beatrice mit cremeblonden Korkenzieherlocken, rosaroten Schleifen, Mini-Krone, karmesinrotem Kleid mit Glockensaumärmeln und Rüschenpetti (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Beatrice with cream-blonde twin drill curls, striped pink hair bows, mini royal crown and crimson bell-sleeve ruffled dress (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Беатрис с кремово-светлыми спиральными локонами, полосатыми розовыми бантами, мини-короной и малиновым платьем с оборками (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "ベアトリスの非公式 VRM 1.0 ファンモデル（縦ロールツインテール・縞模様のピンクのリボン・ミニ王冠・真紅のフリルドレス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",

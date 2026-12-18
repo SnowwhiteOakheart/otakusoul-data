@@ -128,7 +128,8 @@
         },
         "favorite": "tea",
         "disliked": "apple"
-      }
+      },
+      "custom_vrm": "vrm/Echidna.vrm"
     }
   }
 }

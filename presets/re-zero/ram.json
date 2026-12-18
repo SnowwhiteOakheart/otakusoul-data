@@ -124,7 +124,8 @@
         },
         "favorite": "tea",
         "disliked": "cake"
-      }
+      },
+      "custom_vrm": "vrm/Ram.vrm"
     }
   }
 }

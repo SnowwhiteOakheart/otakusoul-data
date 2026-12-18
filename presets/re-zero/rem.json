@@ -129,7 +129,8 @@
         },
         "favorite": "apple",
         "disliked": "onigiri"
-      }
+      },
+      "custom_vrm": "vrm/Rem.vrm"
     }
   }
 }
