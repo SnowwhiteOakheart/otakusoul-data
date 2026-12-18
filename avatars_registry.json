@@ -1330,6 +1330,110 @@
       }
     },
     {
+      "id": "vrm-chisato-nishikigi",
+      "kind": "vrm",
+      "name": "Chisato Nishikigi",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Lycoris Recoil (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Chisato Nishikigi.vrm",
+      "files": [
+        {
+          "path": "Chisato Nishikigi.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Chisato%20Nishikigi.vrm",
+          "sha256": "94885067e74046fb2a33c2ce2a2ecc393586312b9b2dfbe122b1b06a30ef82f7",
+          "size_bytes": 15468492
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Chisato Nishikigi mit platinblondem Bob, roter Haarschleife an der Schläfe, roter Lycoris-Uniform mit Goldknöpfen und dunkelblauer Schleife (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Chisato Nishikigi with platinum-blonde bob, red temple ribbon bow, crimson Lycoris uniform with gold buttons and navy chest ribbon (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Тисато Нисикиги с платиново-светлым каре, красным бантом на виске, алой формой Ликорис с золотыми пуговицами и тёмно-синей лентой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "錦木千束の非公式 VRM 1.0 ファンモデル（プラチナブロンドボブ・赤いリボン・金ボタン付き赤いリコリス制服・紺リボン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-takina-inoue",
+      "kind": "vrm",
+      "name": "Takina Inoue",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Lycoris Recoil (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Takina Inoue.vrm",
+      "files": [
+        {
+          "path": "Takina Inoue.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Takina%20Inoue.vrm",
+          "sha256": "3cdd82a86f26a4ed760dd581946eb0ab619ec971d67c68e77952775b92ed1e9e",
+          "size_bytes": 15183808
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Takina Inoue mit langem tiefschwarzem Haar, violetten Augen, marineblauer Lycoris-Uniform mit weiß-grauer Borte, weißem Rock und weißer Schleife (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Takina Inoue with long jet-black hair, violet eyes, navy Lycoris uniform with silver piping, white pleated skirt and crisp white chest ribbon (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Такины Иноуэ с длинными чёрными волосами, фиолетовыми глазами, тёмно-синей формой Ликорис с серебристым кантом, белой юбкой и белым бантом (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "井ノ上たきなの非公式 VRM 1.0 ファンモデル（黒髪ロング・紫色の瞳・白縁取り付き紺色リコリス制服・白いプリーツスカートと白リボン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-kurumi",
+      "kind": "vrm",
+      "name": "Kurumi",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Lycoris Recoil (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Kurumi.vrm",
+      "files": [
+        {
+          "path": "Kurumi.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Kurumi.vrm",
+          "sha256": "02c1c67f21361358ba4df42b5d9ff43d9235516d02c7fc72e24eb9cd7e53529a",
+          "size_bytes": 17197836
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Kurumi (Walnut) mit silberblondem Twin-Tail-Haar, großen blauen Augen, Übergroß-Kapuzenpullover, kurzem Jeansrock und gelb-weißem Walnuss-Haarschmuck (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Kurumi (Walnut) with twin-tail ash-blonde hair, large blue eyes, oversized dark slate hoodie, denim mini-skirt and yellow-white walnut hair ornament (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Куруми (Уолнат) с пепельно-светлыми хвостиками, большими синими глазами, объёмным тёмно-серым худи, джинсовой мини-юбкой и жёлто-белым украшением для волос (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "クルミの非公式 VRM 1.0 ファンモデル（アッシュブロンドのツインテール・大きな青い瞳・オーバーサイズパーカー・デニムミニスカート・黄白色の髪飾り、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-mizuki-nakahara",
+      "kind": "vrm",
+      "name": "Mizuki Nakahara",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu Lycoris Recoil (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Mizuki Nakahara.vrm",
+      "files": [
+        {
+          "path": "Mizuki Nakahara.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Mizuki%20Nakahara.vrm",
+          "sha256": "c4e11b3b3e8ae7de89605a469b7b1fd312e508718696f2529086e832d7e4d49c",
+          "size_bytes": 15474352
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Mizuki Nakahara mit leicht welligem braunem Haar, runder roter Brille, weißem Hemd und brauner LycoReco-Caféschürze (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Mizuki Nakahara with wavy warm brown hair, round crimson glasses, crisp cream-white blouse and espresso-brown LycoReco café apron (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Мидзуки Накахары с волнистыми каштановыми волосами, круглыми красными очками, светлой рубашкой и коричневым фартуком кафе LycoReco (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "中原ミズキの非公式 VRM 1.0 ファンモデル（ウェーブのかかった茶髪・赤い丸眼鏡・白シャツ・ブラウンの喫茶リコリコエプロン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",
@@ -1457,5 +1561,6 @@
         "ja": "VRoid Hub でのみ入手可能(ログインが必要)。再配布不可、改変可、クレジット表記必須。"
       }
     }
-  ]
+  ],
+  "updated": "2026-12-18"
 }
