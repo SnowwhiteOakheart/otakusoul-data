@@ -132,7 +132,8 @@
         },
         "favorite": "tea",
         "disliked": "cake"
-      }
+      },
+      "custom_vrm": "vrm/Miku Nakano.vrm"
     }
   }
 }

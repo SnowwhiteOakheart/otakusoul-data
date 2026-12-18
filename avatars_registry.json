@@ -1174,6 +1174,162 @@
       }
     },
     {
+      "id": "vrm-futaro-uesugi",
+      "kind": "vrm",
+      "name": "Futaro Uesugi",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu The Quintessential Quintuplets (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Futaro Uesugi.vrm",
+      "files": [
+        {
+          "path": "Futaro Uesugi.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Futaro%20Uesugi.vrm",
+          "sha256": "d73e3fabf010b051abab4d8da4f762d45365b7234db6c7de793933f27413152d",
+          "size_bytes": 15075432
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Futaro Uesugi mit dunklem Haar samt geschwungenem Ahoge, blauen Augen und marineblauem Schulblazer mit silberner Reversborte (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Futaro Uesugi with tousled dark navy hair and curved ahoge, calm blue eyes and silver-piped navy school blazer over white shirt (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Футаро Уэсуги с тёмно-синими волосами и ахогэ, голубыми глазами и школьным пиджаком с серебристой окантовкой (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "上杉風太郎の非公式 VRM 1.0 ファンモデル（アホ毛付きの黒紺ショートヘア・青い瞳・銀縁の紺色ブレザー制服、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-ichika-nakano",
+      "kind": "vrm",
+      "name": "Ichika Nakano",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu The Quintessential Quintuplets (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Ichika Nakano.vrm",
+      "files": [
+        {
+          "path": "Ichika Nakano.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Ichika%20Nakano.vrm",
+          "sha256": "5f31cbe20dc3b9f10cc5061ee25f0717d952c7a1fd135ba9e8d10edf0f13c11c",
+          "size_bytes": 15365912
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Ichika Nakano mit kurzem pastellrosa Bob, pastellgelbem Cardigan, olivgrüner Krawatte, Faltenrock und kleinem Ohrstecker links (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Ichika Nakano with short pastel-pink bob, pastel-yellow cardigan, olive-green necktie, pleated skirt and left silver ear stud (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Итики Накано с коротким нежно-розовым каре, пастельно-жёлтым кардиганом, оливковым галстуком и серьгой-гвоздиком слева (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "中野一花の非公式 VRM 1.0 ファンモデル（淡いピンクのショートボブ・パステルイエローのカーディガン・オリーブ色のネクタイ・左耳ピアス、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-nino-nakano",
+      "kind": "vrm",
+      "name": "Nino Nakano",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu The Quintessential Quintuplets (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Nino Nakano.vrm",
+      "files": [
+        {
+          "path": "Nino Nakano.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Nino%20Nakano.vrm",
+          "sha256": "fd1fa2a2c641fd7746790bffe7e55e1ef02f0de838e191e35a95053c3195668a",
+          "size_bytes": 15808216
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Nino Nakano mit langem korallenrosa Haar, fliederfarbenem Cardigan über offenem Hemd und zwei schwarz-türkisen Schmetterlingsschleifen (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Nino Nakano with long coral-pink hair, dusty-lavender cardigan over open white collar and twin black-and-teal butterfly ribbons (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Нино Накано с длинными кораллово-розовыми волосами, сиреневым кардиганом и двумя чёрно-бирюзовыми бантами-бабочками (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "中野二乃の非公式 VRM 1.0 ファンモデル（コーラルピンクのロングヘア・ラベンダー色のカーディガン・黒と青緑の蝶リボン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-miku-nakano",
+      "kind": "vrm",
+      "name": "Miku Nakano",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu The Quintessential Quintuplets (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Miku Nakano.vrm",
+      "files": [
+        {
+          "path": "Miku Nakano.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Miku%20Nakano.vrm",
+          "sha256": "81ff7e7b08edd1488976193c349ab7aad3415c35956fdd6002311db8ae840b55",
+          "size_bytes": 15639444
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Miku Nakano mit kastanienbraunem Haar, schieferblauem V-Pullunder und blauen Bügelkopfhörern mit Dreiecks-Logo um den Hals (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Miku Nakano with chestnut-brown hair sweeping over one eye, slate-blue sweater vest and cobalt-blue over-ear headphones around her neck (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Мику Накано с каштановыми волосами, голубым свитером-жилетом и синими накладными наушниками на шее (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "中野三玖の非公式 VRM 1.0 ファンモデル（栗色のミディアムヘア・青系ベスト制服・三角ロゴ入り青いヘッドホン、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-yotsuba-nakano",
+      "kind": "vrm",
+      "name": "Yotsuba Nakano",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu The Quintessential Quintuplets (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Yotsuba Nakano.vrm",
+      "files": [
+        {
+          "path": "Yotsuba Nakano.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Yotsuba%20Nakano.vrm",
+          "sha256": "76d0ea1e6d69ffaf4f16c8c3917fc7ecc791f8b2e9303f7c3aecb673cbdfd6ae",
+          "size_bytes": 16369636
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Yotsuba Nakano mit orangerotem Bob, cremefarbener Strickweste, grüner Karo-Schleife und limettengrünem Hasenohr-Haarband (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Yotsuba Nakano with tangerine-orange bob, cream knit vest, green plaid chest bow and lime-green bunny-ear ribbon headband (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Ёцубы Накано с рыжим каре, кремовым вязаным жилетом, зелёным бантом и ободком с ушками-лентами (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "中野四葉の非公式 VRM 1.0 ファンモデル（オレンジボブ・クリーム色のニットベスト・緑リボンタイ・うさ耳風の緑リボンカチューシャ、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
+      "id": "vrm-itsuki-nakano",
+      "kind": "vrm",
+      "name": "Itsuki Nakano",
+      "author": "Snowwhite Oakheart",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "license_note": "Inoffizielles Fan-Modell zu The Quintessential Quintuplets (keine offizielle Lizenzfigur); Urheber- und Markenrechte liegen bei den jeweiligen Rechteinhabern. Modellgeometrie und Texturen selbst erstellt (VRoid Studio & Blender, CC BY 4.0).",
+      "source_url": "https://github.com/SnowwhiteOakheart/otakusoul-data/tree/main/avatars/vrm",
+      "nsfw": false,
+      "entry": "Itsuki Nakano.vrm",
+      "files": [
+        {
+          "path": "Itsuki Nakano.vrm",
+          "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Itsuki%20Nakano.vrm",
+          "sha256": "ef55fd2e7492fc44bad15be7e81d0a97a951caea05acb41153ab29e45d8a2635",
+          "size_bytes": 15886472
+        }
+      ],
+      "description": {
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Itsuki Nakano mit langem korallenrotem Haar, weinroter Strickweste, grüner Karo-Schleife, goldenen Stern-Haarspangen und Ahoge (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Itsuki Nakano with long coral-red hair, burgundy knit vest, green plaid chest bow, twin gold star hairpins and curved ahoge (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель VRM 1.0 Ицуки Накано с длинными кораллово-красными волосами, бордовым жилетом, зелёным бантом, золотыми звёздочками в волосах и ахогэ (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "中野五月の非公式 VRM 1.0 ファンモデル（赤珊瑚色のロングヘア・えんじ色ベスト・緑リボンタイ・金色の星形ヘアピン・アホ毛、VRoid Studio & Blender、CC BY 4.0）。"
+      }
+    },
+    {
       "id": "vroid-yuri",
       "kind": "vrm",
       "name": "Yuri",
