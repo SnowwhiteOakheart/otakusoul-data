@@ -29,16 +29,17 @@ collections_registry.json        Sammlungen: Lorebooks, Szenen und Figuren einer
 stages_gateway/*.json            veröffentlichte Szenen
 recommended_models.json         Startmodelle für den Einrichtungsassistenten, keine Modellgewichte
 recommended_models_mobile.json  Modell-Katalog der Android-App (OtakuSoul-Android), keine Modellgewichte
-inochi2d_registry.json          Inochi2D-Puppen zum Laden (nur Quelle + SHA-256, keine Modelldateien)
 motion_packs_registry.json      Bewegungspakete (VRMA) zum Laden, Dateien in avatars/motions/ (SHA-256)
 accessories_registry.json       Zubehör (GLB, Halo, Hut …) fürs Desktop-Pet, Dateien in avatars/accessories/ (SHA-256)
+music_registry.json             CC0-Musik-Starterpaket (externe OpenGameArt-Downloads, SHA-256)
+music/                          vorgerenderte Story-Musik (MP3) je Set und Stimmung
 games_registry.json             Minispiele (JavaScript für die Sandbox der App), Dateien in games/ (SHA-256, LF-Zeilenenden)
 avatars_registry.json           Hub-Kategorie „Avatare“: VRM- und Live2D-Modelle (Dateien + SHA-256 oder Link zur Quellseite)
-locales/de.json / ru.json        Spieltexte der App (Schlüssel = englischer Text)
+locales/de.json / ru.json / ja.json  Spieltexte der App (Schlüssel = englischer Text)
 locales/ui_registry.json         Index der Oberflächensprachen (id, Name, version)
 locales/ui/<kürzel>.json         Oberflächensprachen der App (Schlüssel wie im App-Code)
 avatars/                        zusätzliche Avatar-Dateien
-avatars/vrm/lizenzen.txt         Herkunft und Bedingungen der VRM-Modelle
+avatars/vrm/                    eigene und Fan-VRM-1.0-Modelle (CC BY 4.0 für eigene Geometrie/Texturen) mit lizenzen.txt
 avatars/live2d/                  Live2D-Modelle (Mao Pro, Shizuku) mit lizenzen.txt
 avatars/motions/                 Bewegungen (VRMA) der Bewegungspakete mit lizenzen.txt
 avatars/accessories/             Zubehör (GLB), erzeugt von tools/make_accessories.py, mit lizenzen.txt
@@ -167,19 +168,6 @@ zeigt die App in der Rückfallsprache.
 - Neue Sprache oder Korrektur: Datei anlegen/ändern, `__meta.version` erhöhen und denselben Wert in `ui_registry.json` eintragen
   (`id`, `name`, `english_name`, `version`). Eigene Dateien der Nutzer (`<Daten>/locales/ui/`) haben immer Vorrang.
 
-### Inochi2D-Puppen (`inochi2d_registry.json`)
-
-Puppen (`.inp`/`.inx`), die die App in der Avatar-Bibliothek zum Laden anbietet. Wie beim Modellkatalog bringt die App eine
-Kopie mit (`presets/inochi2d_registry.json` im App-Repository) und lädt beim Start diese Datei; es gilt die höhere `version`.
-
-- Eintrag: `id` (Dateiname, unter dem die Puppe gespeichert wird; Charakterkarten nennen ihn in `custom_inochi2d`), `name`,
-  `author`, `license` (+ optional `license_url`), `url` (https, direkt zur Datei an der Quelle), `sha256` (64 Kleinbuchstaben-Hex),
-  `size_bytes`, `nsfw` (nur mit 18+-Freigabe sichtbar), `description` mit `de`, `en`, `ru`, `ja`.
-- Keine Puppendateien ins Repository; nur weiterverteilbare Lizenzen eintragen und Namensnennung im Eintrag führen.
-- Nennt eine Hub-Karte eine Puppe aus dieser Liste, bietet der Chat an, sie zu laden.
-- Die App überspringt Einträge mit Pfad im Namen, ohne https oder mit fehlerhafter SHA-256; `tools/validate_content.py` prüft mit.
-
-
 ### Live2D-Modelle (`avatars/live2d/`)
 
 Live2D Cubism-Modelle (`.moc3`, `.model3.json`), bereitgestellt unter dem **Live2D Free Material License Agreement**.
@@ -189,7 +177,7 @@ Live2D Cubism-Modelle (`.moc3`, `.model3.json`), bereitgestellt unter dem **Live
 
 ### Avatare im Hub (`avatars_registry.json`)
 
-Die Hub-Kategorie „Avatare“ der App zeigt diese Einträge zusammen mit den Inochi2D-Puppen aus `inochi2d_registry.json`. Die App
+Die Hub-Kategorie „Avatare“ der App zeigt diese Einträge. Die App
 bringt eine Kopie mit (`presets/avatars_registry.json`) und lädt beim Start diese Datei; es gilt die höhere `version`.
 
 - Eintrag: `id` (Kleinbuchstaben, Ziffern, `-`), `kind` (`vrm` oder `live2d`), `name`, `author`, `license` (+ `license_url`,
@@ -199,13 +187,6 @@ bringt eine Kopie mit (`presets/avatars_registry.json`) und lädt beim Start die
   Prüfsumme gilt für den eingecheckten Inhalt (Zeilenenden!); VRMs möglichst direkt von der Quelle (z. B. vrm-c auf GitHub).
 - Nur verlinkt (keine Weitergabe erlaubt, z. B. VRoid Hub): `files` leer, `page_url` auf die Download-Seite.
 - `tools/validate_content.py` prüft Pfade, Prüfsummen und Größen der Dateien in diesem Repository.
-
-### Sprechende Porträts (Release `talking-head-anime-3`, `avatars/talking_portrait/`)
-
-Talking Head Anime 3 (CC BY 4.0, Pramook Khungurn) liegt als ONNX-Datei im GitHub-Release `talking-head-anime-3`
-(zu groß fürs Repository); die App lädt sie zusammen mit `isnetis.onnx` (anime-seg, Apache-2.0, direkt von Hugging Face) und
-prüft beide per SHA-256 (`talking_portrait.rs`). Umwandlung mit `tools/tha3_to_onnx.py`; Herkunft, Lizenz und Prüfsumme in
-`avatars/talking_portrait/lizenzen.txt`. Bei einer neuen Fassung: neues Release-Asset, URL/SHA-256/Größe in der App anpassen.
 
 ### Bewegungspakete (`motion_packs_registry.json`, `avatars/motions/`)
 

@@ -4,9 +4,9 @@
 
 # OtakuSoul Content Library
 
-Characters to talk to, stories to step into, and worlds to explore in [OtakuSoul](https://github.com/SnowwhiteOakheart/OtakuSoul). This repository supplies the app's Hub with ready-to-install character cards, Soul Stage stories, lorebooks, artwork and avatar resources.
+Characters to talk to, stories to step into, and worlds to explore in [OtakuSoul](https://github.com/SnowwhiteOakheart/OtakuSoul). This repository supplies the app's Hub with ready-to-install character cards, Soul Stage stories, lorebooks, artwork, music, mini-games and avatar resources.
 
-**94 characters · 80 stories · 46 lorebooks · 23 collections**
+**94 characters · 80 stories · 46 lorebooks · 23 collections · 107 avatars**
 
 [Get started](#get-started) · [Stories and characters](#stories-and-characters) · [Avatars and motions](#avatars-and-motions) · [Licenses and credits](#licenses-and-credits) · [Contributing](#contributing)
 
@@ -18,11 +18,12 @@ Characters to talk to, stories to step into, and worlds to explore in [OtakuSoul
 
 ## What's included
 
-- **Character cards:** Character Card V2 profiles with personalities, opening messages, dialogue examples and expression portraits. Importable PNG cards contain their profile data; editable JSON copies live in the corresponding preset folders.
+- **Character cards:** Character Card V2 profiles with personalities, opening messages, dialogue examples and expression portraits, plus optional desktop-pet traits and VRM avatar links (the app automatically fetches linked Hub VRMs on install). Importable PNG cards contain their profile data; editable JSON copies live in the corresponding preset folders.
 - **Soul Stages:** Interactive stories spanning fantasy, science fiction, mystery, comedy, everyday life, romance and atmospheric horror. Scenes define their cast, setting, opening and guidance for the AI narrator.
 - **Lorebooks:** World knowledge, character relationships, clues and scenario rules that supply context during play.
-- **Artwork and audio settings:** Character portraits, backgrounds and collection covers, plus voice descriptions and music prompts. Portrait sets vary by character; the supported six base expressions can be extended to fifteen slots.
-- **Avatar resources:** VRM and Live2D entries, Inochi2D puppets, VRMA motion packs and talking-portrait model notices, with their own sources and terms.
+- **Artwork and audio settings:** Character portraits, backgrounds and collection covers, plus voice descriptions and music prompts, 33 pre-rendered story music tracks in [`music/`](music/) and a CC0 fantasy starter music pack ([`music_registry.json`](music_registry.json), 8 public-domain tracks). Portrait sets vary by character; the supported six base expressions can be extended to fifteen slots.
+- **Avatar resources:** 107 VRM and Live2D avatar entries (96 repository-hosted VRM 1.0 models, Seed-san CC0, 2 Live2D sample models and 8 linked VRoid Hub pages), a VRMA motion pack (8 motions) and 9 desktop-pet accessories, with their own sources and terms.
+- **Mini-games:** Sandboxed JavaScript two-player board games ([`games_registry.json`](games_registry.json), [`games/`](games/)) that run inside the app.
 - **Languages:** Character and story content is maintained in English, German, Russian and Japanese. App-interface translations are provided separately through `locales/ui/`. This README is maintained in English.
 
 This is the content repository. The app, installation instructions and application source code are in [OtakuSoul](https://github.com/SnowwhiteOakheart/OtakuSoul).
@@ -30,7 +31,7 @@ This is the content repository. The app, installation instructions and applicati
 ## Get started
 
 1. Open the **Hub** in OtakuSoul and refresh its catalog.
-2. Choose a collection and select **Install all** to install its linked characters, stories and lorebooks.
+2. Choose a collection and select **Install all** to install its linked characters, stories and lorebooks. Linked Hub VRM avatars are downloaded automatically along with their characters.
 3. Open an installed story in Soul Stage, or start a conversation with an installed character.
 
 For individual imports, download the original PNG from [`cards_gateway/`](cards_gateway/) or a story JSON from [`stages_gateway/`](stages_gateway/). A story may require additional character cards and lorebooks; installing its Hub collection brings these together. Keep PNG cards as original files so their embedded profile data is preserved.
@@ -532,14 +533,13 @@ These cards are available for conversation without a dedicated story collection.
 
 ## Avatars and motions
 
-The Hub also lists **11 VRM/Live2D avatar entries**, **3 Inochi2D puppets** and a **Quaternius starter pack with 8 motions**: idle, talking, walking, sitting, jumping, falling, landing and dancing. Some entries download files; others link to a creator's model page. Availability in the Hub does not give every asset the same license.
+The Hub also lists **107 VRM/Live2D avatar entries** (96 repository-hosted VRM 1.0 models — 25 original designs and 71 unofficial fan models — plus Seed-san CC0, 2 Live2D sample models and 8 linked VRoid Hub pages), a **Quaternius starter pack with 8 VRMA motions** (idle, talking, walking, sitting, jumping, falling, landing and dancing), **9 desktop-pet accessories**, **2 sandboxed mini-games** and a **CC0 fantasy starter music pack** (8 tracks). Some entries download files directly; others link to a creator's model page or external source. Availability in the Hub does not give every asset the same license.
 
-- [VRM and Live2D catalog](avatars_registry.json)
-- [Inochi2D puppet catalog](inochi2d_registry.json)
-- [Motion-pack catalog](motion_packs_registry.json)
-- [Accessory catalog](accessories_registry.json) (halo, cat and bunny ears, witch hat, round glasses, crown, horns, hair bow, flower crown for the desktop pet)
-- [Mini-game catalog](games_registry.json): board games for two as JavaScript (Dots and Boxes, Matchsticks); the app runs them in a sandbox. Contribute your own from the app (Games → Own games → Contribute to the hub).
-- [Talking-portrait models and conversion notices](avatars/talking_portrait/lizenzen.txt)
+- [VRM and Live2D catalog](avatars_registry.json) ([VRM notices](avatars/vrm/lizenzen.txt), [Live2D notices](avatars/live2d/lizenzen.txt))
+- [Motion-pack catalog](motion_packs_registry.json) (8 VRMA motions in [`avatars/motions/`](avatars/motions/))
+- [Accessory catalog](accessories_registry.json) (9 head accessories in [`avatars/accessories/`](avatars/accessories/): halo, cat and bunny ears, witch hat, round glasses, crown, horns, hair bow, flower crown)
+- [Music-pack catalog](music_registry.json) (8 public-domain fantasy tracks from OpenGameArt, plus 33 pre-rendered story tracks in [`music/`](music/))
+- [Mini-game catalog](games_registry.json) (board games for two as JavaScript in [`games/`](games/): Dots and Boxes, Matchsticks; the app runs them in a sandbox)
 
 ## Licenses and credits
 
@@ -553,15 +553,14 @@ The repository's [LICENSE](LICENSE) specifies **GNU GPL v3.0 only (`GPL-3.0-only
 |---|---|---|
 | Original repository contributions | GPL-3.0-only, within the scope described above | SnowwhiteOakheart; [full repository license](LICENSE) |
 | Hatsune Miku, Kagamine Rin and Megurine Luka character adaptations | Character-specific non-commercial terms; the official character illustrations are offered under CC BY-NC 3.0 | Crypton Future Media, Inc.; [Piapro creator guidelines](https://piapro.net/intl/en_for_creators.html), [Studio 39 notices](presets/studio-39/README.md) |
+| Repository-hosted VRM 1.0 avatars (25 original designs and 71 unofficial fan models) | CC BY 4.0 for original 3D geometry and textures; underlying third-party character and franchise rights excluded | Snowwhite Oakheart (VRoid Studio & Blender); [per-model notices](avatars/vrm/lizenzen.txt), [catalog](avatars_registry.json) |
 | Seed-san VRM sample | CC0 1.0 | VRM Consortium / pixiv Inc.; [upstream sample](https://github.com/vrm-c/vrm-specification/tree/master/samples/Seed-san), [catalog entry](avatars_registry.json) |
 | Niziiro Mao (PRO) and Shizuku (PRO) | Live2D Free Material License Agreement and sample-specific terms; not relicensed under GPL | Live2D Inc.; [license agreement](https://www.live2d.com/eula/live2d-free-material-license-agreement_en.html), [local notices](avatars/live2d/lizenzen.txt), [Mao readme](avatars/live2d/mao_pro/ReadMe.txt), [Shizuku readme](avatars/live2d/shizuku/ReadMe.txt) |
-| Aka and Midori Inochi2D models | CC BY 4.0 | seagetch; [puppet catalog and source URLs](inochi2d_registry.json) |
-| Hayase Nagatoro Inochi2D fan puppet | CC BY-NC 4.0 for original contributions; underlying character rights excluded | SnowwhiteOakheart, AI-assisted artwork and rigging; [asset-specific license](https://github.com/SnowwhiteOakheart/otakusoul-data/releases/download/nagatoro-inochi2d-v14/NAGATORO-LICENSE.md) |
 | Quaternius Universal Animation Library motions | CC0 1.0 | Quaternius; [upstream library](https://quaternius.itch.io/universal-animation-library), [attribution and VRMA conversion notes](avatars/motions/lizenzen.txt) |
 | Accessories (halo, cat and bunny ears, witch hat, round glasses, crown, horns, hair bow, flower crown) | CC0 1.0 | OtakuSoul, generated by [tools/make_accessories.py](tools/make_accessories.py); [notes](avatars/accessories/lizenzen.txt) |
+| Fantasy starter music pack (8 tracks) | CC0 1.0 (external OpenGameArt downloads; not stored in Git) | RandomMind, Indieteur, qubodup, cynicmusic, CleytonKauffman; [music catalog](music_registry.json) |
+| Pre-rendered story music in [music/](music/) (33 MP3 tracks) | Generated with ACE-Step 1.5 XL (acestep.cpp); repository license applies to original contributions | SnowwhiteOakheart; see [LICENSE](LICENSE) |
 | Mini-games in [games/](games/) (Dots and Boxes, Matchsticks) | CC0 1.0 | OtakuSoul; contributed games carry their own licence in [games_registry.json](games_registry.json) |
-| Talking Head Anime 3 model / ONNX conversion | CC BY 4.0 for model weights; upstream demo code is MIT | Pramook Khungurn; [source project](https://github.com/pkhungurn/talking-head-anime-3-demo), [attribution, conversion and release details](avatars/talking_portrait/lizenzen.txt) |
-| anime-seg ISNet model | Apache-2.0, as recorded in the model notice | skytnt; [source model](https://huggingface.co/skytnt/anime-seg), [local notice](avatars/talking_portrait/lizenzen.txt) |
 | Recommended language models | Per-model terms, separate from this repository; weights are not included | [Desktop catalog](recommended_models.json), [mobile catalog](recommended_models_mobile.json); consult each linked model card |
 | Optional 5e rule references | The app's SRD 5.1 material is attributed under CC BY 4.0 | Wizards of the Coast LLC; see [repository notices](LICENSE) and the [app's SRD data](https://github.com/SnowwhiteOakheart/OtakuSoul/tree/main/presets/srd5) |
 
@@ -618,9 +617,9 @@ For a rights or attribution issue, [open an issue](https://github.com/SnowwhiteO
 
 ## Contributing
 
-Contributions can add original characters, stories, lorebooks, artwork or app-interface translations. This repository accepts SFW content with age-appropriate character portrayals. Include accurate authorship, sources, generation prompts and applicable licenses; do not treat third-party character rights as your own to license.
+Contributions can add original characters, stories, lorebooks, mini-games, artwork or app-interface translations. This repository accepts SFW content with age-appropriate character portrayals. Include accurate authorship, sources, generation prompts and applicable licenses; do not treat third-party character rights as your own to license.
 
-**From the app:** use the character sharing action or a story's **Contribute to the hub** action. Attach the exported ZIP to the prefilled GitHub issue. The package carries its own license declaration; the submission checker accepts CC0-1.0, CC-BY-4.0 and CC-BY-SA-4.0. Automated checks are followed by maintainer review.
+**From the app:** use the character sharing action, a story's or lorebook's **Contribute to the hub** action, or **Games → Own games → Contribute to the hub** for mini-games. Attach the exported ZIP to the prefilled GitHub issue. The package carries its own license declaration; the submission checker accepts CC0-1.0, CC-BY-4.0 and CC-BY-SA-4.0. Automated checks are followed by maintainer review.
 
 **Through a pull request:** follow [AI.md](AI.md) for card formats, translations, image sizes, registries and asset notices. Character and story contributions retain the four content languages even though this README is English-only. Validate the content before submitting:
 
@@ -639,7 +638,9 @@ For app-interface translations, see [`locales/ui/`](locales/ui/) and [`locales/u
 | [`lorebooks_registry.json`](lorebooks_registry.json) / [`lorebooks_gateway/`](lorebooks_gateway/) | Lorebook catalog and world/context entries |
 | [`collections_registry.json`](collections_registry.json) | Collections linking characters, stories, lorebooks and covers |
 | [`presets/`](presets/) | Package artwork, editable cards, prompt records and package documentation |
-| [`avatars/`](avatars/) | Avatar and motion assets, provenance and asset-specific license notices |
+| [`avatars/`](avatars/) / [`avatars_registry.json`](avatars_registry.json) / [`motion_packs_registry.json`](motion_packs_registry.json) / [`accessories_registry.json`](accessories_registry.json) | Avatar, motion and accessory catalogs, assets, provenance and license notices |
+| [`music_registry.json`](music_registry.json) / [`music/`](music/) | CC0 starter music catalog and pre-rendered story music tracks (MP3) |
+| [`games_registry.json`](games_registry.json) / [`games/`](games/) | Sandboxed JavaScript mini-game catalog and game scripts |
 | [`locales/`](locales/) | Story-system text and app-interface translations |
 | [`recommended_models.json`](recommended_models.json) / [`recommended_models_mobile.json`](recommended_models_mobile.json) | Model metadata and download recommendations; no language-model weights |
 | [`tools/`](tools/) | Content validation, submission and maintenance tools |

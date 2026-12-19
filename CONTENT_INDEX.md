@@ -2,7 +2,7 @@
 
 > **Zweck für AI-Agenten:** Dieses Dokument dient als tokensparende Schnellreferenz für den gesamten Inhaltsbestand (`otakusoul-data`) sowie für die Aufrufe und Validierungs-Checks in der OtakuSoul-App (`OtakuSoul`). Anstatt ~180 KB JSON-Dateien zu parsen, enthält dieser Index alle Verknüpfungen auf einen Blick.
 >
-> **Stand:** 93 Charaktere · 80 Soul Stages (Szenen) · 46 Lorebooks · 31 Presets (23 Sammlungen).
+> **Stand:** 94 Charaktere · 80 Soul Stages (Szenen) · 46 Lorebooks · 31 Presets (23 Sammlungen).
 
 ---
 
@@ -116,11 +116,10 @@ Hier wird beschrieben, an welchen Stellen im OtakuSoul-Codebase (`OtakuSoul/src-
 * **Registry-Abruf & Download:**
   * `src-tauri/src/modules/hub.rs`: Lädt `soul_registry.json`, `stages_registry.json`, `lorebooks_registry.json` und `collections_registry.json` (Sammlungen je Geschichte) über GitHub Raw.
   * Lädt beim Szenenimport verknüpfte Hintergrundbilder aus `extensions.otakusoul_assets.backgrounds` automatisch herunter.
-  * `src-tauri/src/modules/avatar_hub.rs`: Lädt `avatars_registry.json` (Hub-Kategorie „Avatare“: VRM/Live2D mit Dateien + SHA-256 oder nur `page_url`); zusammen mit `inochi2d_registry.json` im Hub-Tab `HubAvatarsTab.tsx`.
+  * `src-tauri/src/modules/avatar_hub.rs`: Lädt `avatars_registry.json` (Hub-Kategorie „Avatare“: VRM/Live2D mit Dateien + SHA-256 oder nur `page_url`).
   * `src-tauri/src/modules/motion_packs.rs`: Lädt `motion_packs_registry.json` (Bewegungspakete, VRMA aus `avatars/motions/` mit SHA-256) beim Start; höhere `version` gewinnt. Beim Laden bekommen die Bewegungen ihre Rolle (Leerlauf, Gehen, Sitzen, Sprechen, Tanzen …).
   * `src-tauri/src/modules/accessories.rs`: Lädt `accessories_registry.json` (Zubehör als GLB aus `avatars/accessories/` mit SHA-256, `anchor: head`) beim Start; höhere `version` gewinnt. Erzeugt werden die Dateien von `tools/make_accessories.py` (Kopfeinheiten: Ursprung Kopfknochen, 1 = bis zum Scheitel). Nach einer Formänderung Skript laufen lassen, `sha256`/`size_bytes` in der Registry nachziehen und die Kopie in der App (`presets/accessories_registry.json`) angleichen.
   * `src-tauri/src/modules/hub_games.rs`: Lädt `games_registry.json` (Minispiele als JavaScript aus `games/` mit SHA-256) beim Start; höhere `version` gewinnt. Die App führt die Skripte nur in ihrer QuickJS-Sandbox aus (`src/games/script/`). Eingereichte Spiele übernimmt `tools/check_submission.py` (Art `game`: Skript plus `games/<id>.json` mit Namen; liest das Skript nur, führt es nie aus) und zählt `version` hoch. Nach einer Änderung an einem Spiel `sha256`/`size_bytes` nachziehen, `version` erhöhen und die Kopie in der App (`presets/games_registry.json`) angleichen. `games/*.js` stehen mit LF in `.gitattributes`, sonst stimmt die Prüfsumme nicht.
-  * `src-tauri/src/modules/inochi2d.rs`: Lädt `inochi2d_registry.json` (Inochi2D-Puppen mit Quelle + SHA-256) beim Start; höhere `version` als die mitgelieferte Kopie gewinnt. Karten verweisen per `extensions.custom_inochi2d` auf den Dateinamen. Katalog v6: Aka, Midori und Hayase Nagatoro v14 (fünf Ansichten, artikulierte Dreiviertel-Gelenke) (Release-Download; keine Puppendateien im Git-Baum).
 * **Revisionsabgleich & Updates:**
   * `src-tauri/src/modules/hub_installed.rs`: Vergleicht lokale `revision` mit der Registry-`revision`. Höhere Zahl = Update verfügbar.
 
