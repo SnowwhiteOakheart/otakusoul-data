@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "avatars": [
     {
       "id": "vrm-seed-san",
@@ -2722,15 +2722,16 @@
         {
           "path": "Albedo.vrm",
           "url": "https://raw.githubusercontent.com/SnowwhiteOakheart/otakusoul-data/main/avatars/vrm/Albedo.vrm",
-          "sha256": "9087cec013b5070b8153da2cd0bfb8bd1243dfa4fa5e978e69b2fbf7e250a6aa",
-          "size_bytes": 15597556
+          "sha256": "02919c9b406f812bbbc05d60ab58023db081c8b7b9c4f9918f1a867c90a023b8",
+          "replaces_sha256": "9087cec013b5070b8153da2cd0bfb8bd1243dfa4fa5e978e69b2fbf7e250a6aa",
+          "size_bytes": 17704144
         }
       ],
       "description": {
-        "de": "Inoffizielles VRM-1.0-Fan-Modell von Albedo aus Overlord mit langem tiefschwarzem Haar, geschwungenen Hörnern, goldenem Spinnennetz-Kragen, schwarzen Gefieder-Hüftflügeln und weißem Satin-Kleid (VRoid Studio & Blender, CC BY 4.0).",
-        "en": "Unofficial VRM 1.0 fan model of Albedo from Overlord with waist-length jet-black hair and ahoge, curved ivory horns, gold spiderweb shoulder mantle, sweeping jet-black feathered hip wings, and pure-white satin gown (VRoid Studio & Blender, CC BY 4.0).",
-        "ru": "Неофициальная фан-модель VRM 1.0 Альбедо (Overlord) с длинными чёрными волосами, изогнутыми рогами, золотой паутинкой на плечах, чёрными перьевыми крыльями на бёдрах и белым шёлковым платьем (VRoid Studio и Blender, CC BY 4.0).",
-        "ja": "オーバーロードのアルベドの非公式 VRM 1.0 ファンモデル（黒髪ロングとアホ毛・象牙色の角・黄金の蜘蛛の巣襟飾り・腰の黒い羽根・純白のサテンドレス、VRoid Studio & Blender、CC BY 4.0）。"
+        "de": "Inoffizielles VRM-1.0-Fan-Modell von Albedo aus Overlord mit hüftlangem schwarzem Haar, geschwungenen Hörnern und einem weißen Kleid mit goldenem Netzkragen. In OtakuSoul schlägt Albedo im Stand gelegentlich sanft mit den schwarzen Federflügeln (VRoid Studio & Blender, CC BY 4.0).",
+        "en": "Unofficial VRM 1.0 fan model of Albedo from Overlord with waist-length black hair, curved horns and a white gown with a gold web collar. In OtakuSoul, she occasionally flaps her black feathered wings gently while idle (VRoid Studio & Blender, CC BY 4.0).",
+        "ru": "Неофициальная фан-модель Альбедо из Overlord в формате VRM 1.0 с чёрными волосами до бёдер, изогнутыми рогами и белым платьем с золотым воротником в виде паутины. В OtakuSoul Альбедо в покое иногда плавно взмахивает чёрными перьевыми крыльями (VRoid Studio и Blender, CC BY 4.0).",
+        "ja": "『オーバーロード』のアルベドの非公式ファンモデル（VRM 1.0）。腰まで届く黒髪と湾曲した角が特徴で、金の蜘蛛の巣模様の襟飾りが付いた白いドレスをまとっています。OtakuSoulでは待機中に時折、黒い翼をゆっくりと羽ばたかせます（VRoid Studio & Blender、CC BY 4.0）。"
       }
     },
     {
