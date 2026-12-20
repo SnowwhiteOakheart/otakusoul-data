@@ -24,3 +24,40 @@
 | `ual_dance.vrma` | `Dance_Loop` | Tanzen (zur Musik) |
 
 Danke an Quaternius für die freie Bibliothek. / Thanks to Quaternius for the free library.
+
+## CMU Graphics Lab Motion Capture Database – Tänze / Dances (`avatars/motions/cmu-dances/`)
+
+* **Urheber / Author:** Carnegie Mellon University Graphics Lab (http://mocap.cs.cmu.edu); BVH-Umwandlung / BVH conversion:
+  Bruce Hahne (cgspeed)
+* **Quelle / Source:** https://github.com/meshula/cmu-mocap, Commit `09a07f54f3bbb58797325f009282d0b2048a2871`
+* **Bedingungen / Terms** (Startseite der Datenbank, gelesen am 20.12.2026 in der Archivkopie von 2022 / home page, archived copy):
+  “This dataset of motions is free for all uses.” Die Daten dürfen Teil verkaufter Produkte sein, aber nicht selbst
+  weiterverkauft werden, auch nicht umgewandelt. / The data may be part of products that are sold, but must not be resold
+  itself, not even in converted form. **Nicht CC0. / Not CC0.** Bruce Hahne stellt keine weiteren Bedingungen / adds no
+  further terms.
+* **Danksagung / Acknowledgment:** The data used in this project was obtained from mocap.cs.cmu.edu. The database was
+  created with funding from NSF EIA-0196217.
+* **Bearbeitung / Changes:** Mit `tools/cmu_to_vrma.py` auf VRM-Animationen (VRMA 1.0) übertragen: ein Ausschnitt je Datei, 30 Bilder/s,
+  ohne Finger, Drehung und Weg über eine Runde ausgeglichen, Ende in den Anfang übergeblendet, auf die Stelle und zum
+  Betrachter gedreht. / Transferred to VRM animations: one stretch each, 30 fps, no fingers, drift and net turn removed,
+  end blended into the start, centred and turned to the viewer.
+* **SHA-256 der Quelldateien / of the source files:**
+  * `143_35.bvh`: `eff9576d050c59a1adbfe09319bd6ff3b1f747542ea269d94675ba0d9baa8a83`
+  * `15_04.bvh`: `3f51a5b19f9b54fdb0d046dac46ab85e4fb13a9e89365500c97c360468c2c55d`
+  * `20_01.bvh`: `bc200ceee9cd238c6b9d507d428dc09e8dce69dda30924e2eb7f9b988032ae70`
+  * `60_14.bvh`: `9c2051127621e3b1f4c0abf2113539ce983b9e35cd2b14fc10188587fb1b79ca`
+  * `93_08.bvh`: `be4f6dceaf98a89ac101b011593aa60e140b6a4452a2e4a8928fd297f3b04fa0`
+  * `94_09.bvh`: `23980067e45c0d532d069d80fa1d3fd7c574f42f21f90df72068eeea186f6f84`
+
+| Datei | Aufnahme / Trial | Ausschnitt / Stretch |
+|---|---|---|
+| `Macarena.vrma` | `143_35` | 1,2-9,0s |
+| `Twist.vrma` | `15_04` | 110,9-114,0s |
+| `Cabbage_Patch.vrma` | `15_04` | 117,9-120,4s |
+| `Egyptian_Walk.vrma` | `15_04` | 100,9-103,4s |
+| `Charleston.vrma` | `93_08` | 0,0-4,0s |
+| `Chicken_Dance.vrma` | `20_01` | 5,3-10,3s |
+| `Indian_Dance.vrma` | `94_09` | 6,8-12,2s |
+| `Salsa.vrma` | `60_14` | 3,0-5,6s |
+
+Alle Dateien haben die Rolle Tanzen. / All files have the role "dance".
