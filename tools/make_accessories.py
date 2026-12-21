@@ -6,6 +6,7 @@ the head. The app scales and turns it to each figure. Colours are unlit (KHR_mat
 so they look the same under the toon shader and without a studio environment.
 
     python tools/make_accessories.py            # writes avatars/accessories/*.glb
+    python tools/make_accessories.py --app DIR  # writes the pieces shipped with the app to DIR
 """
 
 from __future__ import annotations
@@ -13,6 +14,7 @@ from __future__ import annotations
 import json
 import math
 import struct
+import sys
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "avatars" / "accessories"
@@ -338,6 +340,27 @@ def flower_crown() -> bytes:
     return glb(parts, "flower_crown")
 
 
+def blossom() -> bytes:
+    """A single cherry blossom at the side of the head (the desktop pet's, shipped with the app)."""
+    petals: list[Tri] = []
+    inner: list[Tri] = []
+    for n in range(5):
+        turn = 2 * math.pi * n / 5
+
+        def put(tris: list[Tri], a: float = turn) -> list[Tri]:
+            # Leaning a little out of the plane, like an open blossom.
+            return move(move(tris, lambda p: rot_x(p, math.radians(16))), lambda p: rot_z(p, a))
+
+        petals += put(offset(stretch(ball(1.0, 12, 6), 0.082, 0.1, 0.018), (0.0, 0.105, 0.0)))
+        inner += put(offset(stretch(ball(1.0, 8, 5), 0.034, 0.055, 0.012), (0.0, 0.065, 0.014)))
+    heart = offset(ball(0.032, 10, 6), (0.0, 0.0, 0.028))
+    place = lambda tris: offset(move(stretch(tris, 1.15, 1.15, 1.15), lambda p: rot_y(p, math.radians(46))), (0.42, 0.73, 0.29))  # noqa: E731
+    return glb(
+        [(place(petals), srgb("#f9b8cf")), (place(inner), srgb("#ec6f9c")), (place(heart), srgb("#f6d365"))],
+        "blossom",
+    )
+
+
 ITEMS = {
     "halo.glb": halo,
     "cat_ears.glb": cat_ears,
@@ -350,7 +373,12 @@ ITEMS = {
     "flower_crown.glb": flower_crown,
 }
 
+# Not in the hub: shipped with the app (`src/assets/pet/`).
+APP_ITEMS = {"blossom.glb": blossom}
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["--app"]:
+        OUT, ITEMS = Path(sys.argv[2]), APP_ITEMS
     OUT.mkdir(parents=True, exist_ok=True)
     for file, build in ITEMS.items():
         (OUT / file).write_bytes(build())
