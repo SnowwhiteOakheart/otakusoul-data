@@ -25,6 +25,22 @@
 
 Danke an Quaternius für die freie Bibliothek. / Thanks to Quaternius for the free library.
 
+## Quaternius – Universal Animation Library 2 (`avatars/motions/quaternius-ual2/`)
+
+* **Urheber / Author:** Quaternius (https://quaternius.com, https://www.patreon.com/quaternius)
+* **Quelle / Source:** https://quaternius.itch.io/universal-animation-library-2 („Universal Animation Library 2[Standard].zip“,
+  Datei `Unreal-Godot/UAL2_Standard.glb`, SHA-256 des Archivs
+  `4008ea208a604773a2b2177d965f0f5d3195498b5bf838c3f5785d68e95f2a68`)
+* **Lizenz / License:** CC0 1.0 Universal (Public Domain Dedication) –
+  https://creativecommons.org/publicdomain/zero/1.0/
+* **Bearbeitung / Changes:** wie oben mit `tools/ual_to_vrma.py` umgewandelt, keine Bewegungsdaten verändert. / Converted as above.
+
+| Datei | Clip in der Bibliothek | Rolle in OtakuSoul |
+|---|---|---|
+| `ual_thumbs_up.vrma` | `Yes` | Zustimmen |
+| `ual_shake_head.vrma` | `Idle_No_Loop` | Ärger |
+| `ual_fold_arms.vrma` | `Idle_FoldArms_Loop` | Nachdenken |
+
 ## CMU Graphics Lab Motion Capture Database – Tänze / Dances (`avatars/motions/cmu-dances/`)
 
 * **Urheber / Author:** Carnegie Mellon University Graphics Lab (http://mocap.cs.cmu.edu); BVH-Umwandlung / BVH conversion:

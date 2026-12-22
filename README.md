@@ -536,7 +536,7 @@ These cards are available for conversation without a dedicated story collection.
 The Hub also lists **107 VRM/Live2D avatar entries** (96 repository-hosted VRM 1.0 models — 25 original designs and 71 unofficial fan models — plus Seed-san CC0, 2 Live2D sample models and 8 linked VRoid Hub pages), a **Quaternius starter pack with 8 VRMA motions** (idle, talking, walking, sitting, jumping, falling, landing and dancing), **9 desktop-pet accessories**, **2 sandboxed mini-games** and a **CC0 fantasy starter music pack** (8 tracks). Some entries download files directly; others link to a creator's model page or external source. Availability in the Hub does not give every asset the same license.
 
 - [VRM and Live2D catalog](avatars_registry.json) ([VRM notices](avatars/vrm/lizenzen.txt), [Live2D notices](avatars/live2d/lizenzen.txt))
-- [Motion-pack catalog](motion_packs_registry.json) (16 VRMA motions in [`avatars/motions/`](avatars/motions/))
+- [Motion-pack catalog](motion_packs_registry.json) (19 VRMA motions in [`avatars/motions/`](avatars/motions/))
 - [Accessory catalog](accessories_registry.json) (9 head accessories in [`avatars/accessories/`](avatars/accessories/): halo, cat and bunny ears, witch hat, round glasses, crown, horns, hair bow, flower crown)
 - [Music-pack catalog](music_registry.json) (8 public-domain fantasy tracks from OpenGameArt, plus 33 pre-rendered story tracks in [`music/`](music/))
 - [Mini-game catalog](games_registry.json) (board games for two as JavaScript in [`games/`](games/): Dots and Boxes, Matchsticks; the app runs them in a sandbox)

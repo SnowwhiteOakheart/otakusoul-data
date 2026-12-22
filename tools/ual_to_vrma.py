@@ -2,7 +2,8 @@
 
 Each output holds the skeleton (no mesh), one animation and the VRMC_vrm_animation humanoid
 map. The rest pose is set to the first frame of the library's own `A_TPose` clip, because VRMA
-expects a T-pose at rest. Usage: python -I ual_to_vrma.py <UAL1_Standard.glb> <out dir>
+expects a T-pose at rest. Usage: python -I ual_to_vrma.py <UAL1_Standard.glb | UAL2_Standard.glb> <out dir>
+The clips of the given library are picked by its file name.
 """
 import json
 import struct
@@ -26,7 +27,7 @@ for side, s in (('l', 'left'), ('r', 'right')):
         for i, seg in enumerate(('Proximal', 'Intermediate', 'Distal'), 1):
             BONES[f'{ue}_0{i}_{side}'] = f'{s}{vrm}{seg}'
 
-# Clip in the library -> file name in the pack.
+# Clip in the library -> file name in the pack, for the first and the second library.
 CLIPS = {
     'Idle_Loop': 'idle',
     'Idle_Talking_Loop': 'talk',
@@ -36,6 +37,11 @@ CLIPS = {
     'Jump_Loop': 'fall',
     'Jump_Land': 'land',
     'Dance_Loop': 'dance',
+}
+CLIPS_2 = {
+    'Yes': 'thumbs_up',
+    'Idle_No_Loop': 'shake_head',
+    'Idle_FoldArms_Loop': 'fold_arms',
 }
 
 COMPONENTS = {'SCALAR': 1, 'VEC2': 2, 'VEC3': 3, 'VEC4': 4}
@@ -141,7 +147,8 @@ if __name__ == '__main__':
     doc, binary = read_glb(sys.argv[1])
     out_dir = Path(sys.argv[2])
     out_dir.mkdir(parents=True, exist_ok=True)
-    for clip, name in CLIPS.items():
+    clips = CLIPS_2 if Path(sys.argv[1]).name.startswith('UAL2') else CLIPS
+    for clip, name in clips.items():
         vrma, data = convert(doc, binary, clip)
         target = out_dir / f'ual_{name}.vrma'
         write_glb(target, vrma, data)
