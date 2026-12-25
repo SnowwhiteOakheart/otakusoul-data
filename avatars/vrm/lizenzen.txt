@@ -8,338 +8,342 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
 
 ## Eigene VRM-Modelle (im Repository versioniert)
 
+Alle Modelle dieses Abschnitts stehen unter der [OtakuSoul Avatar License 1.0](OTAKUSOUL-AVATAR-LICENSE.md): Nutzung nur in den von Snowwhite Oakheart veröffentlichten Apps (OtakuSoul, OtakuSoul für Android, Nudgeling), nicht in Forks oder selbst gebauten Fassungen, keine Veröffentlichungen mit Einnahmen. `tools/avatar_license.py` schreibt diese Angaben und das Geschlecht (`asset.extras.otakusoul.gender`) in die Dateien. Bei Hatsune Miku, Kagamine Rin und Megurine Luka gehen die Bedingungen der [Piapro Character License](https://piapro.net/intl/en_for_creators.html) vor.
+
+All models in this section are covered by the [OtakuSoul Avatar License 1.0](OTAKUSOUL-AVATAR-LICENSE.md): use only in the apps published by Snowwhite Oakheart, not in forks or self-built versions, no publications that generate revenue. For Hatsune Miku, Kagamine Rin and Megurine Luka the Piapro Character License takes precedence.
+
 1. **Hinata Sakurai.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio unter Verwendung offizieller Standard-Presets von pixiv Inc. (https://vroid.com/en/studio/guidelines).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModification`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 2. **Aoi Mizuno.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Haarspange, eingesteckte Hemdkante).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 3. **Ren Takahashi.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Kamera-Reverspin).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 4. **Althea Sonnwind.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (weißer Sonnen-Wappenrock, Schultermantel und goldenes Sonnenamulett).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 5. **Lyra Sternenhain.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Sternenrobe, Elfenohren, Saphir-Ohrhänger und Sternbrosche).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 6. **Finn Flinkfuß.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Schnürlederweste, Ausrüstungsgürtel, Diebeswerkzeug-Tasche und Zwillingsdolche).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 7. **Thorin Eisenbart.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (geflochtener Kupferbart, Nasalhelm, Schulterplatten, Ledergürtel und doppelschneidige Rückenaxt).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 8. **Snowwhite Oakheart.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (türkis-goldene Korsett-Rüstung, Sommersprossen und Gesichtsbemalung, Federflügel, Schulterfedern und Kristallschmuck).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 9. **Mira Falk.vrm** (VRM 1.0)
    - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-   - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+   - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (weinroter Rippen-Cardigan, Sommersprossen, runde Messingbrille, Medaillon und Ohrhänger).
-   - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+   - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 10. **Jonas Berg.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (olivgrünes Hemd, Bartschatten, graue Schläfen und zimtbraune Barista-Schürze mit Messingschnallen).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 11. **Leo Winter.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (3D-Lockenkrone, gelber Bleistift am linken Ohr, Leberfleck, Bartschatten, senfgelbes Überhemd und marineblaues Shirt).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 12. **Elias Hartmann.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (tiefer Nackendutt, kurzer Vollbart, indigoblaue Arbeitsjacke mit Brusttasche, Stechbeitel & Messing-Anreißer, haferfarbenes Henley und braune Werkstattschürze).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 13. **Noah Sommer.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Studio-Kopfhörer um den Hals mit Audiokabel, silberner Kreolen-Ohrring links, Dreitagebart, Leberfleck, pflaumenrotes Überhemd und Anthrazit-Shirt).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 14. **Sami Rahman.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (rechteckige Brille, kurzer dunkler Bart, elfenbeinfarbener Zopfmuster-Pullover und salbeigrüne Feldjacke mit Brusttaschen und Messing-Druckknöpfen).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 15. **Vera Lenz.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
-    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (feine Halbbrille, silbergraue Schläfensträhne, moosgrüne Strickweste über cremeweißem Stehkragenhemd und Messing-Schlüsselbund am Gürtel).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
+    - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silbergraue Schläfensträhne, silberne Creolen, brauner Trenchcoat mit Ledergürtel über petrolfarbenem Rollkragenpullover).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 16. **Oskar Reed.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (runde Nickelbrille, silbergraue Schläfenwellen, braune Zweireiher-Weste mit silberner Taschenuhr-Kette und Brusttaschen-Füller).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 17. **Nia Quill.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (asymmetrische Lockenkrone mit Undercut, Gold-Creolen, gelb-marineblaue Regenjacke mit Reflektorstreifen sowie Kurier-Umhängetasche).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 18. **Ada Kern.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzes stahlgraues Stufenhaar, reife Gesichtslinien, marineblaue Uniformjacke mit goldener Paspelierung, Schulter-Epauletten und Messing-Gürtelschnalle).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 19. **Ben Ortiz.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzes schwarzes Haar, Dreitagebart, dunkle Arbeitsjacke mit orangefarbenen Sicherheitsnähten, grauem Henley sowie Prüfwerkzeugen in der Brusttasche).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 20. **Ruth Seidel.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silberweißer Seitenzopf, dezente Lachfalten, weinrote Zopfmuster-Strickjacke über olivgrauem Oberteil, dunkler Blumenschal und kleine Gold-Creolen).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 21. **Mara Venn.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (dunkles Kurzhaar mit silberner Schläfensträhne, petrolfarbene Kommandanten-Bordjacke, Bronzekragen-Rangpins und magnetische Bordstiefel).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 22. **Juno Serrat.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kupferrote Locken, Sommersprossen, senfgelbe Fliegerjacke mit Crew-Abzeichen, Fluggeschirr mit Funkmodul und schwerer Werkzeuggürtel).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 23. **Saeli.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (perlmuttgraue Haut, irisierende Schläfenfächer, goldbestickte tiefviolette Robe, gefaltete Schalkrause und durchbrochenes Messing-Astrolabium).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 24. **Kian Rook.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (dunkles Technikhemd, Leder-Brustgeschirr mit Werkzeugtasche sowie olivgrüne bionische Unterarm-Prothese mit Stahlhydraulik und Handrücken-Panzerung).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 25. **Dr. Idris Vale.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (Stoppelbart, cremeweiße Mediziner-Tunika, umgehängtes Stethoskop mit Edelstahl-Bruststück sowie Diagnose-Lichtstift).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 26. **IVO.vrm** (VRM 1.0)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (elfenbeinhelle Kunsthaut mit Graphit- und Cyan-Gesichtsnähten, heller Trenchcoat, leuchtender cyanfarbener Kragenring und Bronze-Sternkompass-Anstecker).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 27. **Liora Sonnenfaden.vrm** (VRM 1.0 — inoffizielles *World-of-Warcraft*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kupferrote Wellen, lange Blutelfen-Ohren, smaragdgrüne Augen, karmesinrot-goldene Magierrobe, Rubinkragen und geflügelte Schulterplatten).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 28. **Vaelis Morgenpfad.vrm** (VRM 1.0 — inoffizielles *World-of-Warcraft*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langes goldenes Haar, lange Blutelfen-Ohren, smaragdgrüne Augen, rot-goldener Waldläufer-Waffenrock mit Smaragd-Broschen und Rückenköcher).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 29. **Mira Dämmerfrost.vrm** (VRM 1.0 — inoffizielles *World-of-Warcraft*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Marken-/Weltrechte an World of Warcraft verbleiben bei Blizzard Entertainment)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (aschgraue Untotenhaut mit eingefallenen Wangen, kurze menschliche Ohren, gelbe Augen, strähnig-violettes Haar, gezackte Bronze-Schulterplatten mit Saphir-Orbs, hoher Kragen und Stern-Brosche).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 30. **Frieren.vrm** (VRM 1.0 — inoffizielles *Sousou no Frieren*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Frieren verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Frieren verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silberne Zöpfe, breite horizontale Elfenohren, rote Tropfenohrringe, weiß-goldener Magiermantel mit Rubinkragen-Schließen und braune Stiefel).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 31. **Marin Kitagawa.vrm** (VRM 1.0 — inoffizielles *My Dress-Up Darling*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an My Dress-Up Darling verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an My Dress-Up Darling verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (blondes Haar mit pinken Spitzen, braun-marineblaues Schuloutfit mit blauer Krawatte, schwarzer O-Ring-Choker und silberne Ohrringe).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 32. **Hayase Nagatoro.vrm** (VRM 1.0 — inoffizielles *Don't Toy with Me, Miss Nagatoro*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Nagatoro verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Nagatoro verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (gebräunte Haut, bernsteinfarbene Augen, kurzes dunkles Haar mit Zwillings-Haarspangen, weiße Sommerbluse mit blauem Kragenrand und Faltenrock).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 33. **Megumin.vrm** (VRM 1.0 — inoffizielles *KonoSuba*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an KonoSuba verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an KonoSuba verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (karmesinrote Zauberer-Robe mit Goldborte, brauner Schulterumhang, goldener Nackenchoker, rotes Augenklappen-Emblem und gebogener Hexenhut mit gelbem Kreuz-Muster).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 34. **Kaguya Shinomiya.vrm** (VRM 1.0 — inoffizielles *Kaguya-sama: Love Is War*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Kaguya-sama verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Kaguya-sama verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (tiefschwarzes Shuchiin-Schulkleid mit weißen Manschetten und V-Kragen, roter Brustschleife und roter Zopf-Haarschleife mit schwarzen Streifen).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 35. **Lucy.vrm** (VRM 1.0 — inoffizielles *Elfen-Lied*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Elfen Lied verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Elfen Lied verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (blassrosa Haar, zarte Haut, cremefarbenes Sommerkleid und elfenbeinweiße Diclonius-Hörnchen in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 36. **Futaro Uesugi.vrm** (VRM 1.0 — inoffizielles *The-Quintessential-Quintuplets*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio und Blender-Verfeinerung (dunkelblaues kurzes Haar mit geschwungenem Ahoge, wache blaue Augen und marineblauer Schulblazer mit silberner Borte über weißem Hemd).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 37. **Ichika Nakano.vrm** (VRM 1.0 — inoffizielles *The-Quintessential-Quintuplets*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (pastellrosa Bob, pastellgelber Cardigan, olivegrüne Krawatte, Faltenrock und kleiner Ohrstecker links).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 38. **Nino Nakano.vrm** (VRM 1.0 — inoffizielles *The-Quintessential-Quintuplets*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langes korallenrosa Haar mit geradem Pony, fliederfarbener Cardigan, offenes weißes Hemd und zwei schwarz-türkise Schmetterlingsschleifen in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 39. **Miku Nakano.vrm** (VRM 1.0 — inoffizielles *The-Quintessential-Quintuplets*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kastanienbraunes Haar mit diagonaler Strähne über dem Auge, schieferblauer V-Pullunder und blaue Bügelkopfhörer mit weißem Dreiecks-Logo um den Hals).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 40. **Yotsuba Nakano.vrm** (VRM 1.0 — inoffizielles *The-Quintessential-Quintuplets*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (orangeroter Bob, cremefarbene Strickweste, grün karierte Brustschleife und grünes Hasenohr-Haarband in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 41. **Itsuki Nakano.vrm** (VRM 1.0 — inoffizielles *The-Quintessential-Quintuplets*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an The Quintessential Quintuplets verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langes dichtes korallenrotes Haar, weinrote Strickweste, grün karierte Brustschleife, zwei goldene Stern-Haarspangen und geschwungener Ahoge in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 42. **Chisato Nishikigi.vrm** (VRM 1.0 — inoffizielles *Lycoris-Recoil*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Lycoris Recoil verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Lycoris Recoil verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (platinblondem Bob, leuchtend roten Augen, seitlicher roter Haarschleife, karmesinroter Lycoris-Uniform mit Goldknöpfen und dunkelblauer Schleife in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 43. **Takina Inoue.vrm** (VRM 1.0 — inoffizielles *Lycoris-Recoil*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Lycoris Recoil verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Lycoris Recoil verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem tiefschwarzem Haar, violett-blauen Augen, marineblauer Second-Class-Lycoris-Uniform mit silbergrauer Borte, weißem Faltenrock und weißer Brustschleife in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 44. **Kurumi.vrm** (VRM 1.0 — inoffizielles *Lycoris-Recoil*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Lycoris Recoil verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Lycoris Recoil verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silberblondem Twin-Tail-Haar, blauen Augen, Übergroß-Kapuzenpullover, Jeans-Minirock und gelb-weißer Walnuss-Haarspange in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 45. **Mizuki Nakahara.vrm** (VRM 1.0 — inoffizielles *Lycoris-Recoil*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Lycoris Recoil verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Lycoris Recoil verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (warmbraunem welligem Haar, runder roter Brille, cremefarbenem Hemd und espressobrauner LycoReco-Caféschürze in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 46. **Okabe Rintarou.vrm** (VRM 1.0 — inoffizielles *Steins;Gate*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (hochgekämmtem zerzaustem dunkelbraunem Haar, leichtem Kinnbart, grauem T-Shirt, weißem Laborkittel mit rotem Kugelschreiber in der Brusttasche und dunkler Stoffhose in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 47. **Mayuri Shiina.vrm** (VRM 1.0 — inoffizielles *Steins;Gate*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem abgestuftem schwarzem Haar, himmelblauen Augen, hellblauem Sommerkleid mit Puffärmeln, Taillenschleife und breitem Sonnenhut mit Band und Blüte in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 48. **Suzuha Amane.vrm** (VRM 1.0 — inoffizielles *Steins;Gate*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kastanienbraunen geflochtenen Vorderzöpfen, offener Khaki-Jacke mit Ärmeltasche, schwarzem Shirt, dunklen Shorts und Ledergürtel in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 49. **Itaru Hashida.vrm** (VRM 1.0 — inoffizielles *Steins;Gate*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Steins;Gate verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kräftiger Statur, struppigem braunem Haar, eckiger Brille, senfgelber Baseballcap mit Roboter-Emblem, olivgrünem T-Shirt und dunkler Cargohose in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 50. **Emilia.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem silberweißem Haar, Halbelfen-Ohren, weißer Rose mit lila Bändern, grünem Kristall-Anhänger und weiß-violettem Gewand in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 51. **Rem.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (himmelblauem Bob, einseitigem Pony, rosa X-Haarspangen, rosa Schleife, Rüschen-Maid-Haarreif und schwarz-weißer Maid-Uniform in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 52. **Ram.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (pastellrosa Bob, spiegelbildlichem Pony, lavendelfarbenen X-Haarspangen und Schleife, Rüschen-Haarreif und Maid-Uniform in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 53. **Subaru Natsuki.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem schwarzem Haar, bernsteinfarbenen Augen, weiß-schwarz-orangem Trainingsanzug mit Brust-Emblem N und High-Top-Sneakern).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 54. **Echidna.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem schneeweißem Haar, dunklen Augen, schwarzem Schmetterlings-Haarclip, weißer Kreuzbrosche und schwarzem Kleid mit silbernen Zierlinien in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 55. **Beatrice.vrm** (VRM 1.0 — inoffizielles *Re:Zero*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Re:Zero verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (petiten Proportionen, doppelten Korkenzieherlocken, rosa gestreiften Haarschleifen, Mini-Krone und karmesinrotem Rüschenkleid in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 ---
 
@@ -396,254 +400,254 @@ The following VRM models are not tracked in the git repository (`.gitignore`) du
 
 56. **Asuna Yuuki.vrm** (VRM 1.0 — inoffizielles *Sword Art Online*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem kastanienbraunem Haar mit geflochtener Halbkronen-Tresse, rot-weißer Ritter-des-Blutschwurs-Uniform mit Goldborte, Kreuz-Armbändern und Rapier Lambent Light an der Hüfte in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 57. **Kirito.vrm** (VRM 1.0 — inoffizielles *Sword Art Online*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zerzaustem schwarzem Haar, mattschwarzem Mantel mit silberweißer Paspelierung, diagonalem Brustgurt mit Dreiring-Schnalle und dem Breitschwert Elucidator auf dem Rücken in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 58. **Lisbeth.vrm** (VRM 1.0 — inoffizielles *Sword Art Online*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem rosa Bob mit weißer Haarspange, weinrotem Puffärmel-Kleid mit weißer Schürze, rot-goldener Halsschleife, Armband und braunem Schmiede-Werkzeuggürtel in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 59. **Klein.vrm** (VRM 1.0 — inoffizielles *Sword Art Online*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sword Art Online verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (stacheligem rostbraunem Haar, Kinnbart-Stoppeln, rotem Hachimaki-Stirnband mit weißem Streifen, oliv-anthrazitfarbenem Kosode, roter Samurai-Rüstung mit Rautenwappen und Katana in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 60. **Tifa Lockhart.vrm** (VRM 1.0 — inoffizielles *Final Fantasy VII*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem dunkelbraunem Haar, rubinroten Augen, weißem Crop-Top, schwarzem Faltenrock, ledernen Hosenträgern, karmesinroten Armschützern und Tropfen-Ohrringen in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 61. **Aerith Gainsborough.vrm** (VRM 1.0 — inoffizielles *Final Fantasy VII*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (karamellbraunem Haar mit geflochtenem Zopf, großer rosa Haarschleife, pastellrosa Kleid, karmesinroter Bolero-Jacke, Ärmelriemen und Blumen-Choker in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 62. **Cloud Strife.vrm** (VRM 1.0 — inoffizielles *Final Fantasy VII*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (blondem Stachelhaar, Mako-blauen Augen, dunkelblauem SOLDIER-Rollkragen-Top, verschraubter linker Schulterplatte, Ledergurten und Buster Sword mit Materia auf dem Rücken in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 63. **Sephiroth.vrm** (VRM 1.0 — inoffizielles *Final Fantasy VII*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Final Fantasy VII verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem silbernem Haar, smaragdgrünen Mako-Augen, offenem schwarzem Mantel mit Kreuzgurten, mehrlagigen silbernen Schulterplatten, Gürtelschnalle und langer Masamune-Klinge in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 64. **Yor Forger.vrm** (VRM 1.0 — inoffizielles *Spy x Family*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Spy x Family verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Spy x Family verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (schwarzem Haar mit geflochtenem Chignon, goldenem Rosen-Haarreif samt Stilett-Nadeln, Tropfen-Ohrringen und schwarzem Dornenprinzessin-Kleid mit Goldzier und roter Futterkante in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 65. **Loid Forger.vrm** (VRM 1.0 — inoffizielles *Spy x Family*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Spy x Family verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Spy x Family verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem gestuftem blondem Haar, eisblauen Augen, salbeigrünem Dreiteiler-Anzug mit Weste, weißem Einstecktuch, roter Krawatte und goldener WISE-Anstecknadel in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 66. **Anya Forger.vrm** (VRM 1.0 — inoffizielles *Spy x Family*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Spy x Family verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Spy x Family verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (pastellrosa Bob-Frisur mit kleinen schwarzen Gold-Hütchen und Ahoge, großen smaragdgrünen Augen sowie schwarzer Eden-Akademie-Schuluniform mit Goldborte und roter Schleife in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 67. **Hatsune Miku.vrm** (VRM 1.0 — inoffizielles *Studio 39 / Vocaloid*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (türkisfarbenen langen Twin-Tails mit schwarz-pinken Haarspangen, Studio-Headset mit Mikrofon, ärmelloser silbergrauer Bluse, türkisfarbener Krawatte, Faltenrock und langen Stulpenärmeln in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 68. **Kagamine Rin.vrm** (VRM 1.0 — inoffizielles *Studio 39 / Vocaloid*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem blondem Bob mit großer weißer Kopfschleife, weiß-gelbem Studio-Headset und zwei Haarspangen sowie ärmellosem Matrosentop mit gelber Krawatte und schwarzen Shorts in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 69. **Megurine Luka.vrm** (VRM 1.0 — inoffizielles *Studio 39 / Vocaloid*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Studio 39 / Vocaloid verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem pastellrosa Haar, gold-cyanfarbenen Studio-Kopfhörern, goldberandetem schwarzem Neckholder-Kleid mit türkiser Oval-Brosche, Stulpenärmeln und goldverzierten Stiefeln in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 70. **Cosmos.vrm** (VRM 1.0 — inoffizielles *Sakura Succubus 3*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (rosafarbenem Bob, flauschigen pink-weißen Katzenohren, weißem Rüschen-Haarreif, Pfoten-Haarspange mit schwarzer Schleife sowie klassischem schwarz-weißem Maid-Kleid in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 71. **Ayu Ikue.vrm** (VRM 1.0 — inoffizielles *Sakura Succubus 3*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (blonden Zwillingszöpfen mit rosa Schleifen, geschwungenen elfenbeinfarbenen Widderhörnern und rosa Dessert-Idol-Kleid mit hellblauer Brustschleife in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 72. **Marina Wakatsuki.vrm** (VRM 1.0 — inoffizielles *Sakura Succubus 3*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem dunklem Haar, bernsteingoldenen Augen, glänzend schwarzen Dämonenhörnern und schwarzem Business-Blazer über cremefarbener Bluse in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 73. **Hazel Williams.vrm** (VRM 1.0 — inoffizielles *Sakura Succubus 3*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (sonnengebräunter Haut, honigbraunem Pferdeschwanz, smaragdgrünen Augen, elfenbeinfarbenen Hörnern sowie weißem Tennis-Polo mit Marine-Streifen und weißem Faltenrock in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 74. **Hifumi Yamamoto.vrm** (VRM 1.0 — inoffizielles *Sakura Succubus 3*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (glattem schwarzem Langhaar, nach oben gerichteten elfenbeinfarbenen Oni-Hörnern sowie karmesinrot-goldenem Sakura-Kimono mit dunkelgrünem Obi und Goldkordel in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 75. **Yue.vrm** (VRM 1.0 — inoffizielles *Sakura Succubus 3*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Sakura Succubus 3 verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem silbernem Wellenhaar, geschwungenen Obsidians-Hörnern mit Goldbändern und Rubin-Tropfen, Gold-Rubin-Tiara sowie schwarz-goldenem Gotik-Kleid mit Brustrubin in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 76. **Mint.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem türkisfarbenem Pferdeschwanz, schwarzen Katzenohren mit Katzen-Abzeichen, goldener Glöckchen-Kette, ärmelloser weißer Korsettbluse, Faltenrock und Katzen-Umhängetasche in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 77. **Iroi.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (minzgrün-silbernem Langhaar, geschwungenen schwarzen Widderhörnern mit Magenta-Innenseite, langen hängenden Ziegenohren und weiß-magentafarbenem Futurismus-Kleid in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 78. **Lacrimosa.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zweigeteiltem schwarz-weißem Bob, kleinem rotem Hörnchen, roter X-Spange, weißen Schleifen sowie kurzer roter Bomberjacke über weißer Rüschenbluse mit Korsett und schwarzem Faltenrock in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 79. **Nanally Colucci.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (leuchtend magentapinkem Langhaar, runder Brille, schwarzen Katzenohren und Katzenschwanz sowie schwarz-pinker Kurzjacke über weißer Bluse mit Krawatte und pinkem Faltenrock in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 80. **Linko.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem pinkem Haar mit Seitendutt, rundem schwarz-magentafarbenem Ohren-Haarreif mit Kopfhörern, türkis-weiß-pinker Streetwear-Jacke über schwarzem Top und schwarzen Shorts in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 81. **Esper Zero (Female).vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silbergrauem Bob mit schwarzem Haarreif und Ahoge, weißem Hemd mit Lavendel-Krawatte, kurzem schwarzem Bolero, Faltenrock und Beinriemen in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 82. **Esper Zero (Male).vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zerzaustem Silberhaar, offenem dunklem Einsatzmantel über weißem Hemd mit Lavendel-Krawatte, taktischen Brustgurten und schwarzer Einsatzhose in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 83. **Shinku.vrm** (VRM 1.0 — inoffizielles *Neverness to Everness*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Neverness to Everness verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem schwarzem Haar mit karmesinrotem Unterglanz, facettierten Drachenhörnern, spitzen Ohren, Drachenschwanz sowie offener weißer Kampfjacke mit schwarzem Bandeau und roten Shorts in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 84. **Marcille Donato.vrm** (VRM 1.0 — inoffizielles *Dungeon Meshi*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem goldenem Haar mit Flechtkrone und zwei dünnen Zöpfen, langen spitzen Elfenohren, rotem Halsband und Schleife sowie dunkelblauer Magierrobe mit cremefarbenem Saum-Schulterkragen in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 85. **Laios Touden.vrm** (VRM 1.0 — inoffizielles *Dungeon Meshi*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kurzem stacheligem blondem Haar, silbernem Plattenharnisch über dunklem Kettenhemd, hohem Kragen-Ringkragen, geschichteten Schulterpanzern, Ledergurten und Schwertgriff in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 86. **Chilchuck Tims.vrm** (VRM 1.0 — inoffizielles *Dungeon Meshi*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (kompakter Halblings-Statur (~142 cm), rotbraunem Haar, großen Halblings-Ohren, dunklem Halstuch sowie olivgrüner Schurkenweste mit Ledergurten und Gürteltaschen in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 87. **Senshi.vrm** (VRM 1.0 — inoffizielles *Dungeon Meshi*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Dungeon Meshi verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (stämmiger Zwergen-Statur (~138 cm), stählernem Hörnerhelm, buschigem braunem Vollbart und Schnurrbart, pelzbesetzter Lederweste, breitem Schnallengürtel und Suppenkelle in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 88. **Sora.vrm** (VRM 1.0 — inoffizielles *No Game No Life*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (stacheligem weinrotem Haar, gekippter goldener Mini-Königskrone, goldgelbem T-Shirt über lila Langarm-Untershirt und rotem Königs-Armband in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 89. **Stephanie Dola.vrm** (VRM 1.0 — inoffizielles *No Game No Life*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (magentapinkem Langhaar, großem weiß-violettem Blumen-Haarschmuck mit Edelstein, weißem Prinzessinnen-Kleid mit Goldborte, roter Brustschleife und blauer Brosche in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 90. **Chlammy Zell.vrm** (VRM 1.0 — inoffizielles *No Game No Life*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (glattem schwarzem Bob, violetten Augen, königsblau-bordeauxroter Adelsweste mit Goldverzierung, weißem Rüschen-Jabot und leuchtender Rubin-Brosche in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 91. **Fiel Nirvalen.vrm** (VRM 1.0 — inoffizielles *No Game No Life*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem goldblondem Wellenhaar, langen Elfenohren, irisierendem Stirnkristall sowie schulterfreiem weiß-fliederfarbenem Elfenkleid mit Goldakzenten in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 92. **Jibril.vrm** (VRM 1.0 — inoffizielles *No Game No Life*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (langem rosa Haar, leuchtend geometrischem Flügel-Heiligenschein, gefiederten Kopfflügeln, großem Hüft-Flügelpaar und weiß-violettem Gewand in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 93. **Shiro.vrm** (VRM 1.0 — inoffizielles *No Game No Life*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zierlichem Kinderkörper (~118 cm), bodenlangem weiß-pastellblauem Haar mit Farbübergang, schräger Goldkrone und violetter Matrosen-Schuluniform mit gelbem Halstuch in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 94. **Izuna Hatsuse.vrm** (VRM 1.0 — inoffizielles *No Game No Life*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an No Game No Life verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (zierlichem Kinderkörper (~116 cm), violett-schwarzem Stufenbob, großen Kitsune-Fuchsohren, flauschigem Fuchsschwanz und weiß-karmesinrotem Miko-Kimono in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 
 95. **Albedo.vrm** (VRM 1.0 — inoffizielles *Overlord*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Overlord verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Overlord verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, eigenen Texturen und Blender. In Version 05 wurden das hüftlange schwarze Haar, die beweglichen Federflügel an der Hüfte und das weiße Kleid mit goldenem Netzkragen überarbeitet.
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
 
 96. **Shalltear Bloodfallen.vrm** (VRM 1.0 — inoffizielles *Overlord*-Fan-Modell)
     - Urheber / Author: Snowwhite Oakheart (`(C) 2026 Snowwhite Oakheart`)
-    - Lizenz / License: Creative Commons Attribution 4.0 International (CC BY 4.0) — https://creativecommons.org/licenses/by/4.0/ *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Overlord verbleiben bei den jeweiligen Rechteinhabern)*
+    - Lizenz / License: OtakuSoul Avatar License 1.0 — OTAKUSOUL-AVATAR-LICENSE.md *(eigene 3D-Geometrie & Texturen; Urheber- und Markenrechte an Overlord verbleiben bei den jeweiligen Rechteinhabern)*
     - Herkunft / Source: Erstellt mit VRoid Studio, benutzerdefinierten Texturen und Blender-Verfeinerung (silber-lavendelfarbenem Pferdeschwanz mit großer schwarz-karmesinrot gestreifter Schleife, viktorianischer Spitzenhaube, Rüschenkragen mit Bandschleife und schwarz-karmesinrotem Gotik-Ballkleid in Blender).
-    - Bedingungen / Terms: Weitergabe und Bearbeitung erlaubt (`allowRedistribution: true`, `modification: allowModificationRedistribution`, `creditNotation: required`, `commercialUsage: personalNonProfit`).
+    - Bedingungen / Terms: Nur in den veröffentlichten Apps OtakuSoul, OtakuSoul für Android und Nudgeling; keine Weitergabe, keine Bearbeitung, keine Einnahmen (`avatarPermission: onlySeparatelyLicensedPerson`, `allowRedistribution: false`, `modification: prohibited`, `creditNotation: required`, `commercialUsage: personalNonProfit`).

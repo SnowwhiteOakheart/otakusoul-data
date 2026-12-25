@@ -59,6 +59,10 @@ Nutzung — sind erforderliche Rechte separat zu klären.
 - VRM-Modelle: Community-VRM-Modelle werden aus lizenzrechtlichen Gründen nicht
   im Git-Repository versioniert (`.gitignore`) und unterliegen ihren jeweiligen
   VRoid-Hub-Bedingungen; siehe `avatars/vrm/lizenzen.txt`.
+- Eigene VRM-Figuren von Snowwhite Oakheart (`avatars/vrm/`): nicht unter der
+  GPL, sondern unter der OtakuSoul Avatar License 1.0
+  (`avatars/vrm/OTAKUSOUL-AVATAR-LICENSE.md`). Nutzung nur in den von Snowwhite
+  Oakheart veröffentlichten Apps, nicht in Forks oder selbst gebauten Fassungen.
 - Modellempfehlungen (`recommended_models.json`): Enthält ausschließlich
   Metadaten und Prüfwerte frei lizenzierter Sprachmodelle (Apache-2.0, MIT, BSD)
   auf Hugging Face, keine Modellgewichte.
@@ -128,6 +132,10 @@ permissions, particularly for commercial use, must be obtained separately.
 - VRM models: Community VRM models are not tracked in the git repository
   (`.gitignore`) for licensing reasons and remain subject to their respective
   VRoid Hub terms; see `avatars/vrm/lizenzen.txt`.
+- Original VRM avatars by Snowwhite Oakheart (`avatars/vrm/`): not under the GPL
+  but under the OtakuSoul Avatar License 1.0
+  (`avatars/vrm/OTAKUSOUL-AVATAR-LICENSE.md`). Use only in the apps published by
+  Snowwhite Oakheart, not in forks or self-built versions.
 - Model recommendations (`recommended_models.json`): Contains only metadata and
   checksums for freely licensed language models (Apache-2.0, MIT, BSD) on
   Hugging Face, no model weights.
@@ -198,6 +206,10 @@ https://github.com/SnowwhiteOakheart/otakusoul-data/issues
 - VRM-модели: пользовательские VRM-модели по лицензионным причинам не хранятся в
   git-репозитории (`.gitignore`) и подчиняются условиям VRoid Hub; см.
   `avatars/vrm/lizenzen.txt`.
+- Собственные VRM-фигуры Snowwhite Oakheart (`avatars/vrm/`): не под GPL, а под
+  OtakuSoul Avatar License 1.0 (`avatars/vrm/OTAKUSOUL-AVATAR-LICENSE.md`).
+  Использование только в приложениях, опубликованных Snowwhite Oakheart, но не в
+  форках и самостоятельно собранных версиях.
 - Рекомендации моделей (`recommended_models.json`): файл содержит только
   метаданные и контрольные суммы свободно лицензированных языковых моделей
   (Apache-2.0, MIT, BSD) на Hugging Face, без весов моделей.

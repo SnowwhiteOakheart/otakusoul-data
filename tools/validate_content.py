@@ -417,6 +417,9 @@ def check_avatars():
             errors.append(f'{label}: kind muss vrm oder live2d sein')
         if set((a.get('description') or {})) != LANGS:
             warnings.append(f'{label}: description nicht in {sorted(LANGS)}')
+        if a.get('gender') not in (('female', 'male', 'androgynous') if a.get('author') == 'Snowwhite Oakheart'
+                                   else ('female', 'male', 'androgynous', None)):
+            errors.append(f'{label}: gender muss female, male oder androgynous sein')
         files = a.get('files') or []
         if not files:
             if not str(a.get('page_url', '')).startswith('https://'):

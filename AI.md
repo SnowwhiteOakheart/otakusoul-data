@@ -39,7 +39,7 @@ locales/de.json / ru.json / ja.json  Spieltexte der App (Schlüssel = englischer
 locales/ui_registry.json         Index der Oberflächensprachen (id, Name, version)
 locales/ui/<kürzel>.json         Oberflächensprachen der App (Schlüssel wie im App-Code)
 avatars/                        zusätzliche Avatar-Dateien
-avatars/vrm/                    eigene und Fan-VRM-1.0-Modelle (CC BY 4.0 für eigene Geometrie/Texturen) mit lizenzen.txt
+avatars/vrm/                    eigene und Fan-VRM-1.0-Modelle (OtakuSoul Avatar License 1.0: nur in den eigenen Apps) mit lizenzen.txt
 avatars/live2d/                  Live2D-Modelle (Mao Pro, Shizuku) mit lizenzen.txt
 avatars/motions/                 Bewegungen (VRMA) der Bewegungspakete mit lizenzen.txt
 avatars/accessories/             Zubehör (GLB), erzeugt von tools/make_accessories.py, mit lizenzen.txt
@@ -186,6 +186,13 @@ bringt eine Kopie mit (`presets/avatars_registry.json`) und lädt beim Start die
   `size_bytes`, und `entry` (die Datei, die die App öffnet: `.vrm` oder `.model3.json`). Dateien hier im Repository: die
   Prüfsumme gilt für den eingecheckten Inhalt (Zeilenenden!); VRMs möglichst direkt von der Quelle (z. B. vrm-c auf GitHub).
 - Nur verlinkt (keine Weitergabe erlaubt, z. B. VRoid Hub): `files` leer, `page_url` auf die Download-Seite.
+- `gender` (`female`, `male`, `androgynous`): Pflicht bei eigenen Figuren. VRM 1.0 kennt kein Feld dafür; damit auch Kopien es
+  behalten, steht es zusätzlich in der Datei unter `asset.extras.otakusoul.gender`.
+- Eigene Figuren (`author` „Snowwhite Oakheart“) stehen unter der `avatars/vrm/OTAKUSOUL-AVATAR-LICENSE.md`. Nach jeder Änderung an
+  einer VRM `python tools/avatar_license.py` ausführen: Das schreibt Lizenz und Geschlecht in die Datei und setzt `sha256`, `size_bytes`
+  und `replaces_sha256`. Danach `version` erhöhen. `license_note` bekommen nur Fan-Figuren (Nudgeling erkennt sie daran).
+- Snowwhites Flügel: Knochen `Snowwhite_Wing_{Root,Mid,Tip,End}.{L,R}` und die glTF-Animationen `Wings_Fold`, `Wings_Unfold`,
+  `Wings_Folded_Idle`, `Wings_Flap`, `Wings_Glide` stecken in der VRM; abspielen muss sie die App.
 - `tools/validate_content.py` prüft Pfade, Prüfsummen und Größen der Dateien in diesem Repository.
 
 ### Bewegungspakete (`motion_packs_registry.json`, `avatars/motions/`)
